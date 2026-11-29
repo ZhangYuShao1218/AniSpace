@@ -16326,11 +16326,9 @@
     "reason": "no_bgm_id"
   },
   "anilist-6954": {
-    "zh": false,
-    "ja": false,
-    "en": false,
-    "failed": true,
-    "reason": "no_bgm_id"
+    "zh": true,
+    "ja": true,
+    "en": true
   },
   "anilist-10794": {
     "zh": false,
@@ -19242,9 +19240,9 @@
     "en": false
   },
   "anilist-213457": {
-    "zh": false,
-    "ja": false,
-    "en": false
+    "zh": true,
+    "ja": true,
+    "en": true
   },
   "anilist-190054": {
     "zh": true,
@@ -20055,5 +20053,15 @@
     "zh": true,
     "ja": true,
     "en": true
+  },
+  "anilist-217011": {
+    "zh": false,
+    "ja": false,
+    "en": false
+  },
+  "anilist-195448": {
+    "zh": false,
+    "ja": false,
+    "en": false
   }
 }

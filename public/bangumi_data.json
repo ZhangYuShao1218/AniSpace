@@ -3776,6 +3776,12 @@
         {
           "site": "aniList",
           "id": "2252"
+        },
+        {
+          "site": "abema",
+          "id": "5-85",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -4033,6 +4039,12 @@
         {
           "site": "anidb",
           "id": "950"
+        },
+        {
+          "site": "abema",
+          "id": "5-86",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -18801,6 +18813,9 @@
       "titleTranslate": {
         "zh-Hans": [
           "哆啦A梦：大雄的魔界大冒险"
+        ],
+        "zh-Hant": [
+          "電影 哆啦A夢 大雄在魔界大冒險"
         ]
       },
       "type": "movie",
@@ -18851,6 +18866,12 @@
         {
           "site": "anidb",
           "id": "6595"
+        },
+        {
+          "site": "gamer",
+          "id": "32211",
+          "begin": "2026-11-18T04:00:00.000Z",
+          "broadcast": "R/2026-11-18T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -20573,6 +20594,9 @@
       "titleTranslate": {
         "zh-Hans": [
           "哆啦A梦：大雄的宇宙小战争"
+        ],
+        "zh-Hant": [
+          "電影 哆啦A夢 大雄與宇宙小戰爭"
         ]
       },
       "type": "movie",
@@ -20629,6 +20653,12 @@
         {
           "site": "anidb",
           "id": "6594"
+        },
+        {
+          "site": "gamer",
+          "id": "32219",
+          "begin": "2026-11-18T04:00:00.000Z",
+          "broadcast": "R/2026-11-18T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -22950,7 +22980,7 @@
         },
         {
           "site": "prime",
-          "id": "B0H4HZZ7FW",
+          "id": "B0HKDNWB2Q",
           "begin": "",
           "broadcast": ""
         }
@@ -23071,6 +23101,9 @@
       "titleTranslate": {
         "zh-Hans": [
           "哆啦A梦：大雄与铁人兵团"
+        ],
+        "zh-Hant": [
+          "電影 哆啦A夢 大雄與鐵人兵團"
         ]
       },
       "type": "movie",
@@ -23120,6 +23153,12 @@
         {
           "site": "anidb",
           "id": "4674"
+        },
+        {
+          "site": "gamer",
+          "id": "32220",
+          "begin": "2026-11-18T04:00:00.000Z",
+          "broadcast": "R/2026-11-18T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -25582,6 +25621,9 @@
       "titleTranslate": {
         "zh-Hans": [
           "哆啦A梦：大雄与龙之骑士"
+        ],
+        "zh-Hant": [
+          "電影 哆啦A夢 大雄與恐龍騎士"
         ]
       },
       "type": "movie",
@@ -25637,6 +25679,12 @@
         {
           "site": "anidb",
           "id": "6593"
+        },
+        {
+          "site": "gamer",
+          "id": "32222",
+          "begin": "2026-11-18T04:00:00.000Z",
+          "broadcast": "R/2026-11-18T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -39298,6 +39346,12 @@
         {
           "site": "aniList",
           "id": "2099"
+        },
+        {
+          "site": "abema",
+          "id": "25-334",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -41836,6 +41890,12 @@
         {
           "site": "aniList",
           "id": "2100"
+        },
+        {
+          "site": "abema",
+          "id": "25-335",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -54125,7 +54185,7 @@
         },
         {
           "site": "prime",
-          "id": "B0FZJPZL66",
+          "id": "B0G3QR3KHY",
           "begin": "",
           "broadcast": "",
           "comment": "警察学校編 Wild Police Story: B0GMYLNYWL"
@@ -54280,7 +54340,7 @@
         },
         {
           "site": "prime",
-          "id": "B0B6SDHMJT",
+          "id": "B0HJ87YD5W",
           "begin": "",
           "broadcast": ""
         },
@@ -54570,8 +54630,7 @@
           "site": "abema",
           "id": "5-31",
           "begin": "",
-          "broadcast": "",
-          "comment": "悟空外伝！ 勇気の証しは四星球: 5-32"
+          "broadcast": ""
         },
         {
           "site": "unext",
@@ -54583,8 +54642,7 @@
           "site": "danime",
           "id": "25217",
           "begin": "2022-01-20T15:00:00.000Z",
-          "broadcast": "R/2022-01-20T15:00:00.000Z/P7D",
-          "comment": "悟空外伝！ 勇気の証しは四星球: 25220"
+          "broadcast": "R/2022-01-20T15:00:00.000Z/P7D"
         },
         {
           "site": "tmdb",
@@ -58734,6 +58792,18 @@
         {
           "site": "tmdb",
           "id": "movie/18095"
+        },
+        {
+          "site": "abema",
+          "id": "5-32",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "danime",
+          "id": "25220",
+          "begin": "2022-01-20T15:00:00.000Z",
+          "broadcast": "R/2022-01-20T15:00:00.000Z/P7D"
         }
       ]
     },
@@ -59533,6 +59603,12 @@
         {
           "site": "aniList",
           "id": "110"
+        },
+        {
+          "site": "abema",
+          "id": "482-94",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -69172,6 +69248,12 @@
         {
           "site": "aniList",
           "id": "245"
+        },
+        {
+          "site": "abema",
+          "id": "26-186",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -70503,7 +70585,7 @@
         },
         {
           "site": "viu",
-          "id": "2246520",
+          "id": "2270344",
           "begin": "2018-10-08T16:00:00.000Z",
           "broadcast": "R/2018-10-08T16:00:00.000Z/P7D"
         },
@@ -87822,7 +87904,7 @@
         },
         {
           "site": "prime",
-          "id": "B0GVLFPWVH",
+          "id": "B0HN4R5ZLB",
           "begin": "",
           "broadcast": ""
         },
@@ -91018,6 +91100,9 @@
           "万花筒之星",
           "星梦美少女",
           "卡莱多之星"
+        ],
+        "en": [
+          "Kaleido Star"
         ]
       },
       "type": "tv",
@@ -91068,6 +91153,12 @@
         {
           "site": "aniList",
           "id": "427"
+        },
+        {
+          "site": "crunchyroll",
+          "id": "G609ZVNW6",
+          "begin": "2017-09-15T06:59:00.000Z",
+          "broadcast": "R/2017-09-15T06:59:00.000Z/P7D"
         }
       ]
     },
@@ -94247,7 +94338,7 @@
         },
         {
           "site": "prime",
-          "id": "B0D8DDCM81",
+          "id": "B0GZ8NWF66",
           "begin": "",
           "broadcast": ""
         }
@@ -102336,6 +102427,12 @@
         {
           "site": "aniList",
           "id": "1524"
+        },
+        {
+          "site": "unext",
+          "id": "SID0016581",
+          "begin": "2026-11-14T03:00:00.000Z",
+          "broadcast": "R/2026-11-14T03:00:00.000Z/P7D"
         }
       ]
     },
@@ -114420,6 +114517,12 @@
         {
           "site": "aniList",
           "id": "590"
+        },
+        {
+          "site": "unext",
+          "id": "SID0318211",
+          "begin": "2026-11-14T03:00:00.000Z",
+          "broadcast": "R/2026-11-14T03:00:00.000Z/P7D"
         }
       ]
     },
@@ -115045,6 +115148,12 @@
         {
           "site": "anidb",
           "id": "9094"
+        },
+        {
+          "site": "abema",
+          "id": "482-234",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -117939,7 +118048,7 @@
         },
         {
           "site": "prime",
-          "id": "B0DPY4PNX8",
+          "id": "B0BZJRFQ1G",
           "begin": "",
           "broadcast": ""
         },
@@ -120870,6 +120979,12 @@
         {
           "site": "aniList",
           "id": "1243"
+        },
+        {
+          "site": "unext",
+          "id": "SID0027221",
+          "begin": "2026-11-27T03:00:00.000Z",
+          "broadcast": "R/2026-11-27T03:00:00.000Z/P7D"
         }
       ]
     },
@@ -122023,6 +122138,12 @@
         {
           "site": "aniList",
           "id": "1857"
+        },
+        {
+          "site": "unext",
+          "id": "SID0015545",
+          "begin": "2026-11-14T03:00:00.000Z",
+          "broadcast": "R/2026-11-14T03:00:00.000Z/P7D"
         }
       ]
     },
@@ -137249,10 +137370,30 @@
           "id": "4932"
         },
         {
+          "site": "mal",
+          "id": "3782"
+        },
+        {
+          "site": "aniList",
+          "id": "3782"
+        },
+        {
           "site": "danime",
           "id": "29373",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "prime",
+          "id": "B0H88WGLQZ",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -137290,10 +137431,30 @@
           "id": "4932"
         },
         {
+          "site": "mal",
+          "id": "2593"
+        },
+        {
+          "site": "aniList",
+          "id": "2593"
+        },
+        {
           "site": "danime",
           "id": "29372",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "prime",
+          "id": "B0H88JXBGG",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -138863,10 +139024,30 @@
           "id": "4932"
         },
         {
+          "site": "mal",
+          "id": "3783"
+        },
+        {
+          "site": "aniList",
+          "id": "3783"
+        },
+        {
           "site": "danime",
           "id": "29374",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "prime",
+          "id": "B0H85YM72M",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -142277,10 +142458,30 @@
           "id": "4932"
         },
         {
+          "site": "mal",
+          "id": "4280"
+        },
+        {
+          "site": "aniList",
+          "id": "4280"
+        },
+        {
           "site": "danime",
           "id": "29375",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "prime",
+          "id": "B0H85HJYJX",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -142915,7 +143116,7 @@
         },
         {
           "site": "prime",
-          "id": "B07DVCKWBR",
+          "id": "B0H4C3S699",
           "begin": "",
           "broadcast": ""
         },
@@ -142958,6 +143159,12 @@
           "id": "16376",
           "begin": "2026-09-21T04:00:00.000Z",
           "broadcast": "R/2026-09-21T04:00:00.000Z/P7D"
+        },
+        {
+          "site": "muse_tw",
+          "id": "PLL1scbx1bl80",
+          "begin": "2026-11-20T13:30:06.000Z",
+          "broadcast": "R/2026-11-20T13:30:06.000Z/P7D"
         }
       ]
     },
@@ -144289,10 +144496,30 @@
           "id": "4932"
         },
         {
+          "site": "mal",
+          "id": "4282"
+        },
+        {
+          "site": "aniList",
+          "id": "4282"
+        },
+        {
           "site": "danime",
           "id": "29376",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "prime",
+          "id": "B0H88L4YJ7",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -146255,6 +146482,18 @@
         {
           "site": "aniList",
           "id": "3958"
+        },
+        {
+          "site": "gamer",
+          "id": "17937",
+          "begin": "2026-11-25T04:00:00.000Z",
+          "broadcast": "R/2026-11-25T04:00:00.000Z/P7D"
+        },
+        {
+          "site": "gamer_hk",
+          "id": "17937",
+          "begin": "2026-11-25T04:00:00.000Z",
+          "broadcast": "R/2026-11-25T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -148198,10 +148437,30 @@
           "id": "4932"
         },
         {
+          "site": "mal",
+          "id": "5204"
+        },
+        {
+          "site": "aniList",
+          "id": "5204"
+        },
+        {
           "site": "danime",
           "id": "29377",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "prime",
+          "id": "B0HKPF9366",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -151038,7 +151297,7 @@
         },
         {
           "site": "prime",
-          "id": "B0D5J8Q11V",
+          "id": "B0CKJB2J1X",
           "begin": "",
           "broadcast": "",
           "comment": "OVA: B0DHYFM7HM"
@@ -156111,10 +156370,28 @@
           "id": "movie/23167"
         },
         {
+          "site": "anidb",
+          "id": "4932"
+        },
+        {
+          "site": "mal",
+          "id": "5205"
+        },
+        {
+          "site": "aniList",
+          "id": "5205"
+        },
+        {
           "site": "danime",
           "id": "29378",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -160085,6 +160362,12 @@
         {
           "site": "acgnx",
           "id": "士異|Dura"
+        },
+        {
+          "site": "abema",
+          "id": "25-56",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -162709,6 +162992,12 @@
           "id": "30413",
           "begin": "2026-11-11T04:00:00.000Z",
           "broadcast": "R/2026-11-11T04:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-3dmfnknmgdw",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -171293,10 +171582,34 @@
           "id": "movie/47747"
         },
         {
+          "site": "anidb",
+          "id": "4932"
+        },
+        {
+          "site": "mal",
+          "id": "6954"
+        },
+        {
+          "site": "aniList",
+          "id": "6954"
+        },
+        {
           "site": "danime",
           "id": "29379",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "prime",
+          "id": "B0H875M3RK",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -175449,6 +175762,12 @@
         {
           "site": "acgnx",
           "id": "電波女"
+        },
+        {
+          "site": "abema",
+          "id": "19-304",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -175795,6 +176114,12 @@
         {
           "site": "acgnx",
           "id": "steins gate"
+        },
+        {
+          "site": "prime",
+          "id": "B0GTDW6QW4",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -179432,6 +179757,12 @@
           "id": "44655",
           "begin": "2026-09-21T04:00:00.000Z",
           "broadcast": "R/2026-09-21T04:00:00.000Z/P7D"
+        },
+        {
+          "site": "muse_tw",
+          "id": "PLL1scbx1bl80",
+          "begin": "2026-11-20T13:30:06.000Z",
+          "broadcast": "R/2026-11-20T13:30:06.000Z/P7D"
         }
       ]
     },
@@ -181261,6 +181592,12 @@
           "id": "45733",
           "begin": "2026-11-11T04:00:00.000Z",
           "broadcast": "R/2026-11-11T04:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-4bfwzbcaeea",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -185750,6 +186087,12 @@
           "id": "夏目 肆|四|4季"
         },
         {
+          "site": "muse_hk",
+          "id": "PLdqrWuC56ggU",
+          "begin": "2026-08-26T13:00:06.000Z",
+          "broadcast": "R/2026-08-26T13:00:06.000Z/P7D"
+        },
+        {
           "site": "gamer_hk",
           "id": "52001",
           "begin": "2026-09-21T04:00:00.000Z",
@@ -185762,10 +186105,10 @@
           "broadcast": "R/2026-09-21T04:00:00.000Z/P7D"
         },
         {
-          "site": "muse_hk",
-          "id": "PLdqrWuC56ggU",
-          "begin": "2026-08-26T13:00:06.000Z",
-          "broadcast": "R/2026-08-26T13:00:06.000Z/P7D"
+          "site": "muse_tw",
+          "id": "PLL1scbx1bl80",
+          "begin": "2026-11-20T13:30:06.000Z",
+          "broadcast": "R/2026-11-20T13:30:06.000Z/P7D"
         }
       ]
     },
@@ -200136,6 +200479,9 @@
       "titleTranslate": {
         "zh-Hans": [
           "头文字D Fifth Stage"
+        ],
+        "zh-Hant": [
+          "頭文字 D 5th stage"
         ]
       },
       "type": "tv",
@@ -200194,6 +200540,12 @@
         {
           "site": "dmhy",
           "id": "头文|Initial"
+        },
+        {
+          "site": "gamer",
+          "id": "57082",
+          "begin": "2026-11-13T04:00:00.000Z",
+          "broadcast": "R/2026-11-13T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -205478,7 +205830,8 @@
         },
         {
           "site": "ani_one_asia",
-          "id": "PLMOpy267mfMU",
+          "id": "PLLBIRNTs1jPM",
+          "url": "https://www.youtube.com/show/VLPLLBIRNTs1jPM?season=1&sbp=CgExGgBAAUoNUFNUdzNvU3BwaW84Yw%253D%253D",
           "begin": "",
           "broadcast": ""
         },
@@ -205910,6 +206263,12 @@
         {
           "site": "acgnx",
           "id": "工吧|Hataraku"
+        },
+        {
+          "site": "abema",
+          "id": "25-3069dr7nb-uc",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -206437,7 +206796,7 @@
         },
         {
           "site": "prime",
-          "id": "B0F7FPVKGR",
+          "id": "B0HBNP8NJL",
           "begin": "",
           "broadcast": ""
         },
@@ -208216,6 +208575,12 @@
         {
           "site": "abema",
           "id": "25-8",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "prime",
+          "id": "B0H8KPNKG5",
           "begin": "",
           "broadcast": ""
         }
@@ -210422,6 +210787,18 @@
         {
           "site": "acgnx",
           "id": "SERVANT"
+        },
+        {
+          "site": "gamer",
+          "id": "60985",
+          "begin": "2026-11-25T04:00:00.000Z",
+          "broadcast": "R/2026-11-25T04:00:00.000Z/P7D"
+        },
+        {
+          "site": "gamer_hk",
+          "id": "60985",
+          "begin": "2026-11-25T04:00:00.000Z",
+          "broadcast": "R/2026-11-25T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -211036,6 +211413,12 @@
         {
           "site": "acgnx",
           "id": "喪女"
+        },
+        {
+          "site": "abema",
+          "id": "25-96",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -212277,7 +212660,7 @@
         },
         {
           "site": "prime",
-          "id": "B08DRJTXNY",
+          "id": "B0GZZWQJV4",
           "begin": "",
           "broadcast": ""
         },
@@ -212986,6 +213369,12 @@
         {
           "site": "anidb",
           "id": "9565"
+        },
+        {
+          "site": "abema",
+          "id": "746-31",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -214683,6 +215072,18 @@
           "id": "29381",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "prime",
+          "id": "B0H87LNF2G",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -214732,6 +215133,12 @@
           "id": "29380",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-36",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -219756,7 +220163,7 @@
         },
         {
           "site": "tmdb",
-          "id": "movie/1810957"
+          "id": "tv/45782/season/0/episode/10"
         },
         {
           "site": "mal",
@@ -226311,7 +226718,7 @@
         },
         {
           "site": "prime",
-          "id": "B0DRB3PG37",
+          "id": "B0H4CRQKN3",
           "begin": "",
           "broadcast": ""
         },
@@ -228146,6 +228553,12 @@
         {
           "site": "acgnx",
           "id": "漆 子"
+        },
+        {
+          "site": "abema",
+          "id": "25-19",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -230408,6 +230821,9 @@
       "titleTranslate": {
         "zh-Hans": [
           "头文字D Final Stage"
+        ],
+        "zh-Hant": [
+          "頭文字 D Final stage"
         ]
       },
       "type": "tv",
@@ -230466,6 +230882,12 @@
         {
           "site": "dmhy",
           "id": "头文|Initial"
+        },
+        {
+          "site": "gamer",
+          "id": "63155",
+          "begin": "2026-11-13T04:00:00.000Z",
+          "broadcast": "R/2026-11-13T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -233289,6 +233711,12 @@
         {
           "site": "acgnx",
           "id": "女野"
+        },
+        {
+          "site": "abema",
+          "id": "25-11ijxdyytjnx",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -235839,7 +236267,8 @@
         ],
         "zh-Hant": [
           "新劇場版 頭文字D Legend1 -覺醒-",
-          "頭文字D Legend1 -覺醒-"
+          "頭文字D Legend1 -覺醒-",
+          "頭文字 D Legend1 -覺醒-"
         ],
         "en": [
           "Initial D the Movie (Legend 1)"
@@ -235900,6 +236329,12 @@
         {
           "site": "anidb",
           "id": "9987"
+        },
+        {
+          "site": "gamer",
+          "id": "63156",
+          "begin": "2026-11-20T04:00:00.000Z",
+          "broadcast": "R/2026-11-20T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -238997,6 +239432,12 @@
         {
           "site": "acgnx",
           "id": "Grande Road"
+        },
+        {
+          "site": "prime",
+          "id": "B0FCN16B9N",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -244487,6 +244928,12 @@
         {
           "site": "acgnx",
           "id": "士異|Dura 承"
+        },
+        {
+          "site": "abema",
+          "id": "25-56",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -247199,7 +247646,8 @@
         },
         {
           "site": "ani_one_asia",
-          "id": "PLcQazmUNKvRQ",
+          "id": "PLLBIRNTs1jPM",
+          "url": "https://www.youtube.com/show/VLPLLBIRNTs1jPM?season=2&sbp=CgEyGgBAAUoNUFNQSjU2dVZwVWhzbw%253D%253D",
           "begin": "2026-09-10T13:00:07.000Z",
           "broadcast": "R/2026-09-10T13:00:07.000Z/P7D"
         },
@@ -248145,7 +248593,8 @@
         },
         {
           "site": "ani_one_asia",
-          "id": "PLxSscENEp7JiQ5eGN9KP8g6v8fEG7k6Ab",
+          "id": "PLNqloInla5LA",
+          "url": "https://www.youtube.com/show/VLPLNqloInla5LA?season=1&sbp=CgExGgBAAUoNUFNSb0FONUVzcDFYRQ%253D%253D",
           "begin": "2022-11-11T16:00:00.000Z",
           "broadcast": "R/2022-11-11T16:00:00.000Z/P7D"
         },
@@ -249907,7 +250356,7 @@
         },
         {
           "site": "prime",
-          "id": "B0GCNVNVLK",
+          "id": "B0H3LR35T9",
           "begin": "",
           "broadcast": ""
         },
@@ -252486,6 +252935,9 @@
       "titleTranslate": {
         "zh-Hans": [
           "头文字D Legend2 -斗走-"
+        ],
+        "zh-Hant": [
+          "頭文字 D Legend2 -鬥走-"
         ]
       },
       "type": "movie",
@@ -252538,6 +252990,12 @@
         {
           "site": "aniList",
           "id": "20990"
+        },
+        {
+          "site": "gamer",
+          "id": "72410",
+          "begin": "2026-11-27T04:00:00.000Z",
+          "broadcast": "R/2026-11-27T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -254547,6 +255005,12 @@
           "id": "72071",
           "begin": "2026-11-11T04:00:00.000Z",
           "broadcast": "R/2026-11-11T04:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-35",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -254655,6 +255119,12 @@
         {
           "site": "acgnx",
           "id": "士異|Dura 轉|Ten"
+        },
+        {
+          "site": "abema",
+          "id": "25-56",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -258827,6 +259297,12 @@
         {
           "site": "anidb",
           "id": "11154"
+        },
+        {
+          "site": "prime",
+          "id": "B0GXFKJL5L",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -260574,6 +261050,12 @@
         {
           "site": "acgnx",
           "id": "戰都"
+        },
+        {
+          "site": "abema",
+          "id": "26-271",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -267693,6 +268175,12 @@
         {
           "site": "acgnx",
           "id": "士異|Dura 結"
+        },
+        {
+          "site": "abema",
+          "id": "25-56",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -270584,6 +271072,9 @@
       "titleTranslate": {
         "zh-Hans": [
           "头文字D Legend3 -梦现-"
+        ],
+        "zh-Hant": [
+          "頭文字 D Legend3 -夢現-"
         ]
       },
       "type": "movie",
@@ -270631,6 +271122,12 @@
         {
           "site": "aniList",
           "id": "21289"
+        },
+        {
+          "site": "gamer",
+          "id": "77880",
+          "begin": "2026-11-27T04:00:00.000Z",
+          "broadcast": "R/2026-11-27T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -273082,6 +273579,12 @@
         {
           "site": "acgnx",
           "id": "RE 0096"
+        },
+        {
+          "site": "prime",
+          "id": "B0DVLN5DXH",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -279964,6 +280467,12 @@
         {
           "site": "acgnx",
           "id": "NEW GAME"
+        },
+        {
+          "site": "abema",
+          "id": "25-43zr98hyeb55",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -298202,7 +298711,7 @@
         },
         {
           "site": "prime",
-          "id": "B0CH9BNXWK",
+          "id": "B0FLDMCJ6W",
           "begin": "",
           "broadcast": ""
         },
@@ -300839,6 +301348,12 @@
         {
           "site": "acgnx",
           "id": "末日時"
+        },
+        {
+          "site": "abema",
+          "id": "25-63",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -307620,7 +308135,7 @@
         },
         {
           "site": "prime",
-          "id": "B073S26RH6",
+          "id": "B0GYGJWF2H",
           "begin": "",
           "broadcast": ""
         },
@@ -309993,6 +310508,12 @@
         {
           "site": "acgnx",
           "id": "NEW GAME"
+        },
+        {
+          "site": "abema",
+          "id": "25-43zr98hyeb55",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -316899,6 +317420,12 @@
           "id": "29382",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-65",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -317357,6 +317884,12 @@
         {
           "site": "anidb",
           "id": "14114"
+        },
+        {
+          "site": "unext",
+          "id": "SID0325428",
+          "begin": "2026-11-27T03:00:00.000Z",
+          "broadcast": "R/2026-11-27T03:00:00.000Z/P7D"
         }
       ]
     },
@@ -320181,7 +320714,8 @@
         },
         {
           "site": "ani_one",
-          "id": "PLByqFjYQImUs",
+          "id": "PLFoowl1JkGK8",
+          "url": "https://www.youtube.com/show/VLPLFoowl1JkGK8?season=1&sbp=CgExGgBAAUoNUFNYNGtIUjIwd0ZIdw%253D%253D",
           "begin": "2026-10-31T12:00:07.000Z",
           "broadcast": "R/2026-10-31T12:00:07.000Z/P7D"
         },
@@ -320818,6 +321352,12 @@
         {
           "site": "acgnx",
           "id": "FRANXX"
+        },
+        {
+          "site": "abema",
+          "id": "26-37",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -320918,6 +321458,12 @@
         {
           "site": "acgnx",
           "id": "飆速 Glory Line"
+        },
+        {
+          "site": "prime",
+          "id": "B0DMW38FHR",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -323028,6 +323574,12 @@
         {
           "site": "aniList",
           "id": "100855"
+        },
+        {
+          "site": "abema",
+          "id": "26-40",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -327105,6 +327657,12 @@
         {
           "site": "dmhy",
           "id": "Steins"
+        },
+        {
+          "site": "prime",
+          "id": "B0GX85ND2R",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -327342,7 +327900,7 @@
         },
         {
           "site": "prime",
-          "id": "B07C5BD6BG",
+          "id": "B0DRLMYB97",
           "begin": "",
           "broadcast": ""
         },
@@ -333864,7 +334422,7 @@
         },
         {
           "site": "prime",
-          "id": "B07THCMBDK",
+          "id": "B0H33GZ2TW",
           "begin": "",
           "broadcast": ""
         },
@@ -337338,6 +337896,12 @@
         {
           "site": "aniList",
           "id": "101213"
+        },
+        {
+          "site": "crunchyroll",
+          "id": "GMTE00309876",
+          "begin": "2018-07-27T06:59:00.000Z",
+          "broadcast": "R/2018-07-27T06:59:00.000Z/P7D"
         }
       ]
     },
@@ -339369,7 +339933,7 @@
         },
         {
           "site": "prime",
-          "id": "B0DZFL583R",
+          "id": "B0DZFPT9BS",
           "begin": "",
           "broadcast": ""
         },
@@ -340501,6 +341065,12 @@
         {
           "site": "dmhy",
           "id": "兔女郎"
+        },
+        {
+          "site": "prime",
+          "id": "B0DWR3P7HK",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -348826,6 +349396,12 @@
         {
           "site": "dmhy",
           "id": "不吉波普不笑"
+        },
+        {
+          "site": "abema",
+          "id": "25-110",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -349869,6 +350445,18 @@
           "id": "29383",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-92",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "prime",
+          "id": "B0FGFL8V51",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -350762,6 +351350,12 @@
         {
           "site": "aniList",
           "id": "166051"
+        },
+        {
+          "site": "unext",
+          "id": "SID0044433",
+          "begin": "2026-11-27T03:00:00.000Z",
+          "broadcast": "R/2026-11-27T03:00:00.000Z/P7D"
         }
       ]
     },
@@ -352830,6 +353424,12 @@
         {
           "site": "dmhy",
           "id": "鬼滅之刃"
+        },
+        {
+          "site": "prime",
+          "id": "B0GR2LW3J3",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -356839,7 +357439,7 @@
         },
         {
           "site": "prime",
-          "id": "B0CVRLG5ZG",
+          "id": "B0GG3KNT49",
           "begin": "",
           "broadcast": ""
         },
@@ -373893,7 +374493,7 @@
         },
         {
           "site": "prime",
-          "id": "B0DYJLMWFP",
+          "id": "B0H4HN48QF",
           "begin": "",
           "broadcast": ""
         },
@@ -374189,6 +374789,12 @@
         {
           "site": "aniList",
           "id": "100643"
+        },
+        {
+          "site": "abema",
+          "id": "25-173",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -381286,7 +381892,8 @@
         },
         {
           "site": "ani_one_asia",
-          "id": "PLds4eowQSRI8",
+          "id": "PLLBIRNTs1jPM",
+          "url": "https://www.youtube.com/show/VLPLLBIRNTs1jPM?season=3&sbp=CgEzGgBAAUoNUFNLZG55UFBqQU5ZUQ%253D%253D",
           "begin": "2026-09-21T13:00:08.000Z",
           "broadcast": "R/2026-09-21T13:00:08.000Z/P7D"
         }
@@ -381382,6 +381989,12 @@
         {
           "site": "dmhy",
           "id": "Alicization"
+        },
+        {
+          "site": "prime",
+          "id": "B0FPBWVJRQ",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -383962,6 +384575,18 @@
           "id": "29384",
           "begin": "2026-10-29T15:00:00.000Z",
           "broadcast": "R/2026-10-29T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "26-145",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "prime",
+          "id": "B0FLDLPBDN",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -395254,6 +395879,12 @@
         {
           "site": "dmhy",
           "id": "碧藍航線"
+        },
+        {
+          "site": "abema",
+          "id": "210-6",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -397070,6 +397701,12 @@
         {
           "site": "acgnx",
           "id": "天竺鼠車車"
+        },
+        {
+          "site": "abema",
+          "id": "35-49",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -407930,6 +408567,12 @@
         {
           "site": "acgnx",
           "id": "藥師 異世界"
+        },
+        {
+          "site": "prime",
+          "id": "B0GZJCCPD2",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -412811,6 +413454,12 @@
         {
           "site": "acgnx",
           "id": "見子|看得見"
+        },
+        {
+          "site": "abema",
+          "id": "25-331",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -415197,6 +415846,12 @@
         {
           "site": "acgnx",
           "id": "國王排名"
+        },
+        {
+          "site": "prime",
+          "id": "B0DYVSHH3Z",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -416426,7 +417081,7 @@
         },
         {
           "site": "prime",
-          "id": "B0H3341BYM",
+          "id": "B0HLPMCMXT",
           "begin": "",
           "broadcast": ""
         },
@@ -416681,7 +417336,7 @@
         },
         {
           "site": "prime",
-          "id": "B0D57F7DJR",
+          "id": "B0FM831WX4",
           "begin": "",
           "broadcast": ""
         },
@@ -432301,7 +432956,7 @@
         },
         {
           "site": "prime",
-          "id": "B0DWFDYQTP",
+          "id": "B0HLCFG679",
           "begin": "",
           "broadcast": ""
         },
@@ -432324,6 +432979,12 @@
         {
           "site": "acgnx",
           "id": "來自深淵"
+        },
+        {
+          "site": "abema",
+          "id": "25-213",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -433149,6 +433810,12 @@
         {
           "site": "acgnx",
           "id": "打工 魔王"
+        },
+        {
+          "site": "abema",
+          "id": "25-242",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -434591,6 +435258,12 @@
         {
           "site": "acgnx",
           "id": "黑之召喚士"
+        },
+        {
+          "site": "prime",
+          "id": "B0DSCFHX9K",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -438499,6 +439172,12 @@
         {
           "site": "dmhy",
           "id": "飆速宅男"
+        },
+        {
+          "site": "prime",
+          "id": "B0B8TSGTR4",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -440557,7 +441236,7 @@
         },
         {
           "site": "prime",
-          "id": "B0FBSFLWW5",
+          "id": "B0B69K1QDT",
           "begin": "",
           "broadcast": ""
         },
@@ -441065,7 +441744,7 @@
         },
         {
           "site": "prime",
-          "id": "B0DL1C6BR2",
+          "id": "B0H14ZG726",
           "begin": "",
           "broadcast": ""
         },
@@ -442887,6 +443566,12 @@
         {
           "site": "acgnx",
           "id": "天竺鼠車車"
+        },
+        {
+          "site": "abema",
+          "id": "35-56",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -443822,6 +444507,12 @@
           "id": "25873",
           "begin": "2022-10-27T15:00:00.000Z",
           "broadcast": "R/2022-10-27T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "unext",
+          "id": "SID0092818",
+          "begin": "2026-11-19T15:00:00.000Z",
+          "broadcast": "R/2026-11-19T15:00:00.000Z/P7D"
         }
       ]
     },
@@ -459132,6 +459823,12 @@
         {
           "site": "mal",
           "id": "55757"
+        },
+        {
+          "site": "unext",
+          "id": "SID0092819",
+          "begin": "2026-11-19T15:00:00.000Z",
+          "broadcast": "R/2026-11-19T15:00:00.000Z/P7D"
         }
       ]
     },
@@ -463892,6 +464589,12 @@
         {
           "site": "dmhy",
           "id": "打工 魔王"
+        },
+        {
+          "site": "abema",
+          "id": "25-242",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -466862,6 +467565,12 @@
         {
           "site": "dmhy",
           "id": "足球小將"
+        },
+        {
+          "site": "abema",
+          "id": "397-28",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -470376,6 +471085,12 @@
         {
           "site": "prime",
           "id": "B0CJS1MVLT",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "26-207",
           "begin": "",
           "broadcast": ""
         }
@@ -480402,6 +481117,12 @@
         {
           "site": "aniList",
           "id": "171030"
+        },
+        {
+          "site": "abema",
+          "id": "5-65",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -485599,6 +486320,12 @@
         {
           "site": "acgnx",
           "id": "狼與香辛料"
+        },
+        {
+          "site": "abema",
+          "id": "25-259",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -489579,7 +490306,7 @@
         },
         {
           "site": "prime",
-          "id": "B0D3KWZS76",
+          "id": "B0FJ5TB6CN",
           "begin": "",
           "broadcast": ""
         },
@@ -494292,6 +495019,12 @@
         {
           "site": "acgnx",
           "id": "妻子 沒有 感情"
+        },
+        {
+          "site": "netflix",
+          "id": "81907753",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -504537,15 +505270,9 @@
     {
       "title": "BanG Dream! Ave Mujica",
       "titleTranslate": {
-        "en": [
-          "BanG Dream! Ave Mujica"
-        ],
         "zh-Hans": [
           "颂乐人偶",
           "BanG Dream! 颂乐人偶"
-        ],
-        "zh-Hant": [
-          "BanG Dream! Ave Mujica"
         ]
       },
       "type": "tv",
@@ -504645,6 +505372,12 @@
         {
           "site": "acgnx",
           "id": "頌樂人偶|mujica"
+        },
+        {
+          "site": "abema",
+          "id": "283-26",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -504956,6 +505689,12 @@
         {
           "site": "acgnx",
           "id": "翹掉太子妃"
+        },
+        {
+          "site": "abema",
+          "id": "564-18",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -507777,7 +508516,7 @@
         },
         {
           "site": "prime",
-          "id": "B0DCQY6NSQ",
+          "id": "B0FXGB778L",
           "begin": "",
           "broadcast": ""
         },
@@ -516367,6 +517106,12 @@
         {
           "site": "dmhy",
           "id": "小小光之美少女"
+        },
+        {
+          "site": "abema",
+          "id": "5-81",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -516925,6 +517670,12 @@
         {
           "site": "aniList",
           "id": "188131"
+        },
+        {
+          "site": "abema",
+          "id": "622-5",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -518864,6 +519615,9 @@
       "titleTranslate": {
         "zh-Hans": [
           "咒术回战 怀玉·玉折 总集篇"
+        ],
+        "zh-Hant": [
+          "劇場版 咒術迴戰 懷玉・玉折"
         ]
       },
       "type": "movie",
@@ -518917,6 +519671,18 @@
           "id": "B0G4W28B1P",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "gamer",
+          "id": "155660",
+          "begin": "2026-11-24T04:00:00.000Z",
+          "broadcast": "R/2026-11-24T04:00:00.000Z/P7D"
+        },
+        {
+          "site": "gamer_hk",
+          "id": "155660",
+          "begin": "2026-11-24T04:00:00.000Z",
+          "broadcast": "R/2026-11-24T04:00:00.000Z/P7D"
         }
       ]
     },
@@ -521824,6 +522590,12 @@
         {
           "site": "dmhy",
           "id": "費馬的料理"
+        },
+        {
+          "site": "abema",
+          "id": "568-36",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -522082,7 +522854,8 @@
         },
         {
           "site": "ani_one",
-          "id": "PLC18xlbCdwtSRTmUJDJPiNwycvvjVEzVG",
+          "id": "PLH_WxmyAaiD4",
+          "url": "https://www.youtube.com/show/VLPLH_WxmyAaiD4?season=1&sbp=CgExGgBAAUoNUFNlSWxzaWYxZHJ6cw%253D%253D",
           "begin": "2026-02-26T04:00:07.000Z",
           "broadcast": "R/2026-02-26T04:00:07.000Z/P7D",
           "comment": "會員限定: PLC18xlbCdwtTblQr7CwyeQDBNUTvjtB3H"
@@ -522108,7 +522881,8 @@
         },
         {
           "site": "ani_one_asia",
-          "id": "PLxSscENEp7JihSS6ypHUEKS1n_6afn-X0",
+          "id": "PLOG2iuz68qDk",
+          "url": "https://www.youtube.com/show/VLPLOG2iuz68qDk?season=1&sbp=CgExGgBAAUoNUFNSaVNxbU50M0ZnWQ%253D%253D",
           "begin": "",
           "broadcast": ""
         },
@@ -526327,6 +527101,12 @@
         {
           "site": "dmhy",
           "id": "銀河特急"
+        },
+        {
+          "site": "abema",
+          "id": "35-136",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -527500,6 +528280,45 @@
         {
           "site": "prime",
           "id": "B0GMS2BX7D",
+          "begin": "",
+          "broadcast": ""
+        }
+      ]
+    },
+    {
+      "title": "映画 おでかけ子ザメ とかいのおともだち",
+      "titleTranslate": {
+        "zh-Hans": [
+          "电影 小鲨鱼去郊游"
+        ]
+      },
+      "type": "movie",
+      "lang": "ja",
+      "officialSite": "https://odekake-kozame.com/cinema/",
+      "begin": "2025-08-21T16:00:00.000Z",
+      "broadcast": "",
+      "end": "2025-08-21T16:00:00.000Z",
+      "comment": "",
+      "sites": [
+        {
+          "site": "bangumi",
+          "id": "494044"
+        },
+        {
+          "site": "danime",
+          "id": "29389",
+          "begin": "2026-11-15T12:00:00.000Z",
+          "broadcast": "R/2026-11-15T12:00:00.000Z/P7D"
+        },
+        {
+          "site": "unext",
+          "id": "SID0325002",
+          "begin": "2026-11-15T12:00:00.000Z",
+          "broadcast": "R/2026-11-15T12:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "25-342",
           "begin": "",
           "broadcast": ""
         }
@@ -530530,7 +531349,7 @@
         },
         {
           "site": "prime",
-          "id": "B0FMNV574M",
+          "id": "B0FTWPD9Y2",
           "begin": "",
           "broadcast": ""
         },
@@ -535728,6 +536547,12 @@
         {
           "site": "anibt",
           "id": "534907"
+        },
+        {
+          "site": "danime",
+          "id": "29398",
+          "begin": "2026-11-13T03:00:00.000Z",
+          "broadcast": "R/2026-11-13T03:00:00.000Z/P7D"
         }
       ]
     },
@@ -536441,6 +537266,12 @@
         {
           "site": "mikan",
           "id": "4127"
+        },
+        {
+          "site": "prime",
+          "id": "B0HL6XL983",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -536493,6 +537324,12 @@
         {
           "site": "anibt",
           "id": "555683"
+        },
+        {
+          "site": "danime",
+          "id": "29401",
+          "begin": "2026-11-13T03:00:00.000Z",
+          "broadcast": "R/2026-11-13T03:00:00.000Z/P7D"
         }
       ]
     },
@@ -539618,7 +540455,7 @@
         },
         {
           "site": "prime",
-          "id": "B0G62X9HW7",
+          "id": "B0H8NKLMM9",
           "begin": "",
           "broadcast": ""
         },
@@ -540222,7 +541059,8 @@
           "site": "unext",
           "id": "SID0251561",
           "begin": "2026-01-06T15:30:00.000Z",
-          "broadcast": "R/2026-01-06T15:30:00.000Z/P7D"
+          "broadcast": "R/2026-01-06T15:30:00.000Z/P7D",
+          "comment": "OVA: SID0325309"
         },
         {
           "site": "abema",
@@ -540272,7 +541110,8 @@
           "site": "danime",
           "id": "28570",
           "begin": "2026-01-11T15:30:00.000Z",
-          "broadcast": "R/2026-01-11T15:30:00.000Z/P7D"
+          "broadcast": "R/2026-01-11T15:30:00.000Z/P7D",
+          "comment": "OVA: 29388"
         },
         {
           "site": "prime",
@@ -540829,7 +541668,7 @@
         },
         {
           "site": "prime",
-          "id": "B0G4T1XVVD",
+          "id": "B0G2KQ9NHZ",
           "begin": "",
           "broadcast": ""
         },
@@ -543264,6 +544103,12 @@
           "id": "29194",
           "begin": "2026-10-08T15:00:00.000Z",
           "broadcast": "R/2026-10-08T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "prime",
+          "id": "B0HL6XL983",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -544586,6 +545431,12 @@
           "id": "29194",
           "begin": "2026-10-08T15:00:00.000Z",
           "broadcast": "R/2026-10-08T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "prime",
+          "id": "B0HL6XL983",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -545315,7 +546166,7 @@
         },
         {
           "site": "prime",
-          "id": "B0F487ZZW2",
+          "id": "B0HF4JRFTP",
           "begin": "",
           "broadcast": ""
         },
@@ -545443,7 +546294,7 @@
         },
         {
           "site": "prime",
-          "id": "B0GWCJRK7D",
+          "id": "B0GFXZRX79",
           "begin": "",
           "broadcast": ""
         },
@@ -546474,7 +547325,7 @@
         },
         {
           "site": "prime",
-          "id": "B0GW7C413Z",
+          "id": "B0GWDL42PK",
           "begin": "",
           "broadcast": ""
         },
@@ -547129,7 +547980,7 @@
         },
         {
           "site": "prime",
-          "id": "B0GMLG9N9F",
+          "id": "B0GVPPZD24",
           "begin": "",
           "broadcast": ""
         },
@@ -547219,7 +548070,7 @@
         },
         {
           "site": "prime",
-          "id": "B0GPLKW2JR",
+          "id": "B0GL3FYJC8",
           "begin": "",
           "broadcast": ""
         },
@@ -547951,6 +548802,12 @@
         {
           "site": "dmhy",
           "id": "左撇子艾倫"
+        },
+        {
+          "site": "netflix",
+          "id": "82761534",
+          "begin": "2026-11-14T00:00:00.000Z",
+          "broadcast": "R/2026-11-14T00:00:00.000Z/P7D"
         }
       ]
     },
@@ -549695,7 +550552,7 @@
         },
         {
           "site": "prime",
-          "id": "B0GQY2J25T",
+          "id": "B0GWH2J4QX",
           "begin": "",
           "broadcast": ""
         },
@@ -550369,6 +551226,12 @@
         {
           "site": "dmhy",
           "id": "輪迴 花瓣"
+        },
+        {
+          "site": "netflix",
+          "id": "82795185",
+          "begin": "2026-11-14T00:00:00.000Z",
+          "broadcast": "R/2026-11-14T00:00:00.000Z/P7D"
         }
       ]
     },
@@ -552716,6 +553579,12 @@
           "id": "29194",
           "begin": "2026-10-08T15:00:00.000Z",
           "broadcast": "R/2026-10-08T15:00:00.000Z/P7D"
+        },
+        {
+          "site": "prime",
+          "id": "B0HL6XL983",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -554109,8 +554978,8 @@
         {
           "site": "netflix",
           "id": "82942166",
-          "begin": "",
-          "broadcast": ""
+          "begin": "2026-10-14T00:00:00.000Z",
+          "broadcast": "R/2026-10-14T00:00:00.000Z/P7D"
         }
       ]
     },
@@ -554815,6 +555684,12 @@
         {
           "site": "dmhy",
           "id": "貓與龍"
+        },
+        {
+          "site": "netflix",
+          "id": "82947840",
+          "begin": "2026-11-14T00:00:00.000Z",
+          "broadcast": "R/2026-11-14T00:00:00.000Z/P7D"
         }
       ]
     },
@@ -557309,7 +558184,7 @@
         },
         {
           "site": "prime",
-          "id": "B0H7RJVZ5T",
+          "id": "B0H7RV74HZ",
           "begin": "",
           "broadcast": ""
         },
@@ -557656,6 +558531,12 @@
         {
           "site": "dmhy",
           "id": "炒翻天"
+        },
+        {
+          "site": "prime",
+          "id": "B0H8614TW4",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -559432,6 +560313,12 @@
         {
           "site": "dmhy",
           "id": "碧藍航線"
+        },
+        {
+          "site": "abema",
+          "id": "210-6",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -559507,7 +560394,7 @@
         },
         {
           "site": "prime",
-          "id": "B0H7KYPJW2",
+          "id": "B0H7L2H1VZ",
           "begin": "",
           "broadcast": ""
         },
@@ -560209,6 +561096,12 @@
         {
           "site": "anidb",
           "id": "19927"
+        },
+        {
+          "site": "abema",
+          "id": "643-25",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -560316,6 +561209,12 @@
         {
           "site": "dmhy",
           "id": "替身 千金 王子"
+        },
+        {
+          "site": "abema",
+          "id": "54-132",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -560524,6 +561423,12 @@
         {
           "site": "dmhy",
           "id": "徹底對你成癮"
+        },
+        {
+          "site": "abema",
+          "id": "54-131",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -560921,6 +561826,12 @@
         {
           "site": "anibt",
           "id": "638185"
+        },
+        {
+          "site": "abema",
+          "id": "25-332",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -561828,6 +562739,12 @@
           "id": "B0HLVBF5YB",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "26-274",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -561928,6 +562845,12 @@
         {
           "site": "prime",
           "id": "B0HK6ZPZ6Z",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "593-18",
           "begin": "",
           "broadcast": ""
         }
@@ -562049,6 +562972,12 @@
         {
           "site": "prime",
           "id": "B0HKS3R8NH",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "54-125",
           "begin": "",
           "broadcast": ""
         }
@@ -562581,6 +563510,12 @@
           "id": "B0HHZ1RXMJ",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "26-273",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -562686,6 +563621,12 @@
         {
           "site": "dmhy",
           "id": "魔法 探險家"
+        },
+        {
+          "site": "abema",
+          "id": "26-272",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -563375,6 +564316,12 @@
           "id": "B0HKTDXDRZ",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "506-9",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -563590,6 +564537,14 @@
           "id": "B0HL9TJG57",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "mal",
+          "id": "63292"
+        },
+        {
+          "site": "aniList",
+          "id": "205896"
         }
       ]
     },
@@ -563867,6 +564822,12 @@
         {
           "site": "dmhy",
           "id": "僵屍搜尋中"
+        },
+        {
+          "site": "abema",
+          "id": "25-336",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -563973,7 +564934,7 @@
         },
         {
           "site": "prime",
-          "id": "B0HJHV7DRY",
+          "id": "B0HJHXHZRC",
           "begin": "",
           "broadcast": ""
         },
@@ -564095,6 +565056,12 @@
         {
           "site": "anidb",
           "id": "19876"
+        },
+        {
+          "site": "abema",
+          "id": "25-341",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -564146,6 +565113,12 @@
           "id": "29217",
           "begin": "2026-10-17T18:00:00.000Z",
           "broadcast": "R/2026-10-17T18:00:00.000Z/P7D"
+        },
+        {
+          "site": "abema",
+          "id": "694-20",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -564573,6 +565546,12 @@
         {
           "site": "dmhy",
           "id": "太空船"
+        },
+        {
+          "site": "abema",
+          "id": "25-337",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -564659,6 +565638,12 @@
         {
           "site": "prime",
           "id": "B0HHXQD3ML",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "54-126",
           "begin": "",
           "broadcast": ""
         }
@@ -565008,6 +565993,12 @@
           "id": "B0HL63LG1B",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "345-9",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -565229,6 +566220,12 @@
           "id": "B0HJN1WX98",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "26-207",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -565369,6 +566366,12 @@
         {
           "site": "dmhy",
           "id": "神祕麵包小子"
+        },
+        {
+          "site": "abema",
+          "id": "25-338",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -566048,7 +567051,7 @@
         },
         {
           "site": "prime",
-          "id": "B0HJ3R7F46",
+          "id": "B0HJ49KSRC",
           "begin": "",
           "broadcast": ""
         },
@@ -566445,7 +567448,8 @@
           "site": "danime",
           "id": "28099",
           "begin": "2026-10-04T15:15:00.000Z",
-          "broadcast": "R/2026-10-04T15:15:00.000Z/P7D"
+          "broadcast": "R/2026-10-04T15:15:00.000Z/P7D",
+          "comment": "アフレコアフタートーク: 29410"
         },
         {
           "site": "prime",
@@ -567297,7 +568301,7 @@
         },
         {
           "site": "prime",
-          "id": "B0HGNV3DHJ",
+          "id": "B0HGP3D53Z",
           "begin": "",
           "broadcast": ""
         },
@@ -567391,6 +568395,12 @@
         {
           "site": "dmhy",
           "id": "女友 朋友"
+        },
+        {
+          "site": "abema",
+          "id": "643-24",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -567475,6 +568485,12 @@
           "id": "B0HKGHPM4J",
           "begin": "",
           "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "643-23",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -567550,7 +568566,7 @@
         },
         {
           "site": "prime",
-          "id": "B0HKGTW3LC",
+          "id": "B0HKH1PRVT",
           "begin": "",
           "broadcast": ""
         },
@@ -567826,6 +568842,12 @@
         {
           "site": "dmhy",
           "id": "幻想水滸傳"
+        },
+        {
+          "site": "crunchyroll",
+          "id": "GT00393473",
+          "begin": "2026-11-10T14:30:00.000Z",
+          "broadcast": "R/2026-11-10T14:30:00.000Z/P7D"
         }
       ]
     },
@@ -567917,6 +568939,12 @@
         {
           "site": "prime",
           "id": "B0HKM3DX1V",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "675-14",
           "begin": "",
           "broadcast": ""
         }
@@ -568064,6 +569092,12 @@
         {
           "site": "aniList",
           "id": "216895"
+        },
+        {
+          "site": "abema",
+          "id": "54-129",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -568128,6 +569162,12 @@
         {
           "site": "prime",
           "id": "B0HLWMCMP2",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "abema",
+          "id": "25-340",
           "begin": "",
           "broadcast": ""
         }
@@ -568323,6 +569363,12 @@
         {
           "site": "mikan",
           "id": "4126"
+        },
+        {
+          "site": "abema",
+          "id": "5-87",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -568835,6 +569881,12 @@
         {
           "site": "anibt",
           "id": "551304"
+        },
+        {
+          "site": "abema",
+          "id": "25-339",
+          "begin": "",
+          "broadcast": ""
         }
       ]
     },
@@ -568872,6 +569924,18 @@
         {
           "site": "anibt",
           "id": "640765"
+        },
+        {
+          "site": "abema",
+          "id": "283-39",
+          "begin": "",
+          "broadcast": ""
+        },
+        {
+          "site": "unext",
+          "id": "SID0323249",
+          "begin": "2026-11-06T23:30:00.000Z",
+          "broadcast": "R/2026-11-06T23:30:00.000Z/P7D"
         }
       ]
     },
@@ -568885,8 +569949,8 @@
       "type": "web",
       "lang": "ja",
       "officialSite": "https://demonscrest-anime.com/",
-      "begin": "2026-11-05T16:00:00.000Z",
-      "broadcast": "R/2026-11-05T16:00:00.000Z/P7D",
+      "begin": "2026-11-05T12:00:00.000Z",
+      "broadcast": "R/2026-11-05T12:00:00.000Z/P7D",
       "end": "",
       "comment": "",
       "sites": [
@@ -568948,6 +570012,52 @@
         {
           "site": "anibt",
           "id": "502499"
+        }
+      ]
+    },
+    {
+      "title": "フールナイト",
+      "titleTranslate": {
+        "zh-Hans": [
+          "愚者之夜"
+        ],
+        "zh-Hant": [
+          "愚者之夜"
+        ]
+      },
+      "type": "web",
+      "lang": "ja",
+      "officialSite": "https://foolnight.com",
+      "begin": "2026-11-25T16:00:00.000Z",
+      "broadcast": "",
+      "end": "",
+      "comment": "",
+      "sites": [
+        {
+          "site": "bangumi",
+          "id": "661692"
+        },
+        {
+          "site": "netflix",
+          "id": "81991076",
+          "begin": "2026-11-26T00:00:00.000Z",
+          "broadcast": "R/2026-11-26T00:00:00.000Z/P7D"
+        },
+        {
+          "site": "mal",
+          "id": "64459"
+        },
+        {
+          "site": "aniList",
+          "id": "213457"
+        },
+        {
+          "site": "anidb",
+          "id": "20121"
+        },
+        {
+          "site": "tmdb",
+          "id": "tv/326247"
         }
       ]
     }

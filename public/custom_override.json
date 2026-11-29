@@ -811,7 +811,6 @@
     "source": "ai"
   },
   "anilist-6954": {
-    "titleZh": "空之境界 終章",
     "source": "ai"
   },
   "anilist-7059": {
@@ -5678,7 +5677,6 @@
     "source": "ai"
   },
   "anilist-213457": {
-    "titleZh": "Fool Night 愚夜",
     "source": "ai"
   },
   "anilist-190054": {
@@ -5911,5 +5909,9 @@
   "anilist-195448": {
     "titleZh": "〈物語〉系列 Off & Monster Season 業物語 火憐食人魔",
     "source": "ai"
+  },
+  "anilist-20842": {
+    "titleZh": "頭文字 D Legend1 -覺醒-",
+    "source": "gamer"
   }
 }

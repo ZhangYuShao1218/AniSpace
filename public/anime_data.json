@@ -186,7 +186,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": null
+      "day": 6
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -507,7 +507,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": null
+      "day": 9
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -1847,7 +1847,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球/日本",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0HJ3R7F46"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HJ49KSRC"
       },
       {
         "site": "danime",
@@ -2081,7 +2081,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0HKGTW3LC"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HKH1PRVT"
       },
       {
         "site": "danime",
@@ -2164,6 +2164,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29250"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/5-87"
       }
     ]
   },
@@ -2470,6 +2476,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29263"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/675-14"
       }
     ]
   },
@@ -2538,6 +2550,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0316391"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-337"
       }
     ]
   },
@@ -2797,6 +2815,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29255"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/593-18"
       }
     ]
   },
@@ -2920,6 +2944,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29276"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-272"
       }
     ]
   },
@@ -3013,6 +3043,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29267"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-341"
       }
     ]
   },
@@ -3237,6 +3273,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29248"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/643-24"
       }
     ]
   },
@@ -3283,6 +3325,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29245"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/643-23"
       }
     ]
   },
@@ -3496,6 +3544,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0316399"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-336"
       }
     ]
   },
@@ -3548,6 +3602,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0316451"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/54-126"
       }
     ]
   },
@@ -3752,6 +3812,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HFVBQ9N3"
       },
       {
+        "site": "crunchyroll",
+        "name": "Crunchyroll",
+        "region": "全球",
+        "url": "https://www.crunchyroll.com/series/GT00393473/"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -3931,6 +3997,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0318967"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-273"
       }
     ]
   },
@@ -4403,6 +4475,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0316450"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/54-125"
       }
     ]
   },
@@ -4486,7 +4564,7 @@
   },
   {
     "id": "anilist-213457",
-    "titleZh": "Fool Night 愚夜",
+    "titleZh": "愚者之夜",
     "titleEn": "Fool Night",
     "titleJa": "フールナイト",
     "coverImageGamer": "",
@@ -4503,6 +4581,14 @@
       "末日",
       "科幻",
       "驚悚"
+    ],
+    "streamings": [
+      {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/81991076"
+      }
     ]
   },
   {
@@ -4547,6 +4633,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29260"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-339"
       }
     ]
   },
@@ -4715,6 +4807,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29292"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/345-9"
       }
     ]
   },
@@ -5281,7 +5379,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0H7RJVZ5T"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H7RV74HZ"
       },
       {
         "site": "unext",
@@ -5480,7 +5578,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0H7KYPJW2"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H7L2H1VZ"
       },
       {
         "site": "viu",
@@ -6919,6 +7017,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29163"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-332"
       }
     ]
   },
@@ -7275,6 +7379,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H4HRG6BD"
+      },
+      {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/82947840"
       },
       {
         "site": "abema",
@@ -8218,6 +8328,12 @@
         "url": "https://www.crunchyroll.com/series/GT00378075/"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H8614TW4"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -8677,7 +8793,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0GQY2J25T"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GWH2J4QX"
       },
       {
         "site": "viu",
@@ -9219,7 +9335,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0F487ZZW2"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HF4JRFTP"
       },
       {
         "site": "crunchyroll",
@@ -9445,7 +9561,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0GWCJRK7D"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GFXZRX79"
       },
       {
         "site": "nicovideo",
@@ -10388,7 +10504,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0GPLKW2JR"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GL3FYJC8"
       },
       {
         "site": "crunchyroll",
@@ -10464,6 +10580,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GS3GJ79V"
+      },
+      {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/82795185"
       },
       {
         "site": "abema",
@@ -11368,7 +11490,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0GMLG9N9F"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GVPPZD24"
       },
       {
         "site": "nicovideo",
@@ -12098,6 +12220,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GW3DMPRY"
       },
       {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/82761534"
+      },
+      {
         "site": "mytv",
         "name": "myTV SUPER",
         "region": "港澳",
@@ -12220,7 +12348,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0GW7C413Z"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GWDL42PK"
       },
       {
         "site": "muse_hk",
@@ -12494,7 +12622,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0G62X9HW7"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H8NKLMM9"
       },
       {
         "site": "viu",
@@ -15259,7 +15387,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0G4T1XVVD"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0G2KQ9NHZ"
       },
       {
         "site": "muse_hk",
@@ -18589,7 +18717,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0FMNV574M"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FTWPD9Y2"
       },
       {
         "site": "nicovideo",
@@ -19812,13 +19940,13 @@
         "site": "ani_one",
         "name": "Ani-One YouTube",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLC18xlbCdwtSRTmUJDJPiNwycvvjVEzVG"
+        "url": "https://www.youtube.com/show/VLPLH_WxmyAaiD4?season=1&sbp=CgExGgBAAUoNUFNlSWxzaWYxZHJ6cw%253D%253D"
       },
       {
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JihSS6ypHUEKS1n_6afn-X0"
+        "url": "https://www.youtube.com/show/VLPLOG2iuz68qDk?season=1&sbp=CgExGgBAAUoNUFNSaVNxbU50M0ZnWQ%253D%253D"
       },
       {
         "site": "netflix",
@@ -23286,6 +23414,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28114"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/568-36"
       }
     ]
   },
@@ -23429,6 +23563,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28145"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/35-136"
       }
     ]
   },
@@ -25803,10 +25943,10 @@
   },
   {
     "id": "anilist-192809",
-    "titleZh": "咒術回戰 懷玉·玉折 總集篇",
+    "titleZh": "劇場版 咒術迴戰 懷玉・玉折",
     "titleEn": "JUJUTSU KAISEN: Hidden Inventory / Premature Death – The Movie",
     "titleJa": "呪術廻戦 懐玉・玉折",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/60/0000155660.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx192809-wRlqABGsx2Qs.jpg",
     "startDate": {
       "year": 2025,
@@ -25820,6 +25960,12 @@
       "超自然"
     ],
     "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52979"
+      },
       {
         "site": "prime",
         "name": "Prime Video",
@@ -29546,7 +29692,7 @@
   },
   {
     "id": "anilist-169295",
-    "titleZh": "BanG Dream! Ave Mujica",
+    "titleZh": "頌樂人偶",
     "titleEn": "Ave Mujica - The Die is Cast -",
     "titleJa": "BanG Dream! Ave Mujica",
     "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/94/0000135594.JPG",
@@ -29605,6 +29751,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27572"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/283-26"
       },
       {
         "site": "bilibili",
@@ -29789,6 +29941,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0163328"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/564-18"
       }
     ]
   },
@@ -29913,7 +30071,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0DCQY6NSQ"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FXGB778L"
       },
       {
         "site": "abema",
@@ -34658,7 +34816,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0D3KWZS76"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FJ5TB6CN"
       },
       {
         "site": "mytv",
@@ -36616,6 +36774,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0D86L3TL3"
       },
       {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/81907753"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -37902,6 +38066,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27063"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-259"
       }
     ]
   },
@@ -44796,6 +44966,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26631"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-207"
       }
     ]
   },
@@ -47949,6 +48125,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27196"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-242"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -48097,7 +48279,6 @@
       "愛情",
       "憂鬱",
       "時空輪迴",
-      "異世界",
       "超自然"
     ],
     "streamings": [
@@ -55905,7 +56086,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0DL1C6BR2"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H14ZG726"
       },
       {
         "site": "nicovideo",
@@ -56575,7 +56756,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0FBSFLWW5"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0B69K1QDT"
       },
       {
         "site": "unext",
@@ -58671,6 +58852,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26435"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-242"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -58729,7 +58916,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0DWFDYQTP"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HLCFG679"
       },
       {
         "site": "muse_hk",
@@ -58754,6 +58941,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26687"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-213"
       }
     ]
   },
@@ -59316,6 +59509,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GVDHX8JJE/"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0DSCFHX9K"
       },
       {
         "site": "nicovideo",
@@ -66562,7 +66761,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0H3341BYM"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HLPMCMXT"
       },
       {
         "site": "viu",
@@ -66746,6 +66945,12 @@
         "name": "Disney+",
         "region": "全球",
         "url": "https://www.disneyplus.com/series/view/3UstWwUS9zx1"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0DYVSHH3Z"
       },
       {
         "site": "nicovideo",
@@ -67085,6 +67290,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25024"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-331"
       }
     ]
   },
@@ -67417,7 +67628,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0D57F7DJR"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FM831WX4"
       },
       {
         "site": "nicovideo",
@@ -70474,6 +70685,12 @@
         "name": "Bilibili",
         "region": "台灣",
         "url": "https://www.bilibili.com/bangumi/media/md28234707/"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GZJCCPD2"
       },
       {
         "site": "unext",
@@ -76891,6 +77108,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24407"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/210-6"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -80546,7 +80769,7 @@
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLds4eowQSRI8"
+        "url": "https://www.youtube.com/show/VLPLLBIRNTs1jPM?season=3&sbp=CgEzGgBAAUoNUFNLZG55UFBqQU5ZUQ%253D%253D"
       },
       {
         "site": "nicovideo",
@@ -80648,6 +80871,12 @@
         "url": "https://ani.gamer.com.tw/animeRef.php?sn=110596"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FPBWVJRQ"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -80744,6 +80973,12 @@
         "url": "https://ani.gamer.com.tw/animeRef.php?sn=112928"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FLDLPBDN"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -80754,6 +80989,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29384"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-145"
       },
       {
         "site": "bilibili",
@@ -84956,7 +85197,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0DYJLMWFP"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H4HN48QF"
       },
       {
         "site": "crunchyroll",
@@ -85308,6 +85549,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24772"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-173"
       },
       {
         "site": "bilibili",
@@ -92478,6 +92725,12 @@
         "url": "https://www.disneyplus.com/series/view/6JukzUyfNAUq"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GR2LW3J3"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -95217,6 +95470,12 @@
         "url": "https://ani.gamer.com.tw/animeRef.php?sn=112727"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FGFL8V51"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -95227,6 +95486,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29383"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-92"
       },
       {
         "site": "bilibili",
@@ -95467,6 +95732,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22570"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-110"
       },
       {
         "site": "bilibili",
@@ -97043,6 +97314,12 @@
         "url": "https://www.crunchyroll.com/series/GYW4MG9G6/"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0DWR3P7HK"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -97310,7 +97587,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0DZFL583R"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0DZFPT9BS"
       },
       {
         "site": "muse_hk",
@@ -101156,6 +101433,12 @@
     ],
     "streamings": [
       {
+        "site": "crunchyroll",
+        "name": "Crunchyroll",
+        "region": "全球",
+        "url": "https://www.crunchyroll.com/series/GMTE00309876/"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -101444,7 +101727,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B07THCMBDK"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H33GZ2TW"
       },
       {
         "site": "nicovideo",
@@ -102013,6 +102296,12 @@
     ],
     "streamings": [
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GX85ND2R"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -102105,7 +102394,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B07C5BD6BG"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0DRLMYB97"
       },
       {
         "site": "nicovideo",
@@ -104273,6 +104562,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21950"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-37"
       }
     ]
   },
@@ -104522,7 +104817,7 @@
         "site": "ani_one",
         "name": "Ani-One YouTube",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLByqFjYQImUs"
+        "url": "https://www.youtube.com/show/VLPLFoowl1JkGK8?season=1&sbp=CgExGgBAAUoNUFNYNGtIUjIwd0ZIdw%253D%253D"
       },
       {
         "site": "ani_one_asia",
@@ -105533,6 +105828,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21989"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-40"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -106514,6 +106815,12 @@
         "url": "https://www.netflix.com/title/80061943"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0DMW38FHR"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -107053,6 +107360,12 @@
         "name": "d動畫商城",
         "region": "全球/日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29382"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "全球/日本",
+        "url": "https://abema.tv/video/title/26-65"
       }
     ]
   },
@@ -109198,7 +109511,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B073S26RH6"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GYGJWF2H"
       },
       {
         "site": "muse_hk",
@@ -109910,6 +110223,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21652"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-43zr98hyeb55"
       },
       {
         "site": "bilibili",
@@ -111853,6 +112172,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21516"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-63"
       }
     ]
   },
@@ -113916,7 +114241,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0CH9BNXWK"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FLDMCJ6W"
       },
       {
         "site": "nicovideo",
@@ -118854,6 +119179,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21025"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-43zr98hyeb55"
       },
       {
         "site": "bilibili",
@@ -123854,6 +124185,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20545"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-56"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -125655,6 +125992,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20390"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-271"
       },
       {
         "site": "bilibili",
@@ -128415,6 +128758,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20165"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-56"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -128755,6 +129104,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20222"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-35"
       },
       {
         "site": "bilibili",
@@ -129774,7 +130129,7 @@
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JiQ5eGN9KP8g6v8fEG7k6Ab"
+        "url": "https://www.youtube.com/show/VLPLNqloInla5LA?season=1&sbp=CgExGgBAAUoNUFNSb0FONUVzcDFYRQ%253D%253D"
       },
       {
         "site": "ani_one",
@@ -129976,7 +130331,7 @@
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLcQazmUNKvRQ"
+        "url": "https://www.youtube.com/show/VLPLLBIRNTs1jPM?season=2&sbp=CgEyGgBAAUoNUFNQSjU2dVZwVWhzbw%253D%253D"
       },
       {
         "site": "nicovideo",
@@ -130402,7 +130757,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0GCNVNVLK"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H3LR35T9"
       },
       {
         "site": "nicovideo",
@@ -132577,6 +132932,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11595"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-56"
       },
       {
         "site": "bilibili",
@@ -136028,6 +136389,12 @@
         "url": "https://ani.gamer.com.tw/animeVideo.php?sn=19900"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FCN16B9N"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -136694,6 +137061,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11376"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-11ijxdyytjnx"
       },
       {
         "site": "bilibili",
@@ -138343,7 +138716,7 @@
     "titleZh": "新劇場版 頭文字D Legend1 -覺醒-",
     "titleEn": "Initial D Legend 1: Awakening",
     "titleJa": "新劇場版 頭文字[イニシャル]D Legend1-覚醒-",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/56/0000063156.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/20842.jpg",
     "startDate": {
       "year": 2014,
@@ -138362,6 +138735,12 @@
         "name": "Bilibili",
         "region": "台灣",
         "url": "https://www.bilibili.com/bangumi/media/md28221627/"
+      },
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台灣",
+        "url": "https://ani.gamer.com.tw/animeVideo.php?sn=11373"
       },
       {
         "site": "prime",
@@ -138692,7 +139071,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0DRB3PG37"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H4CRQKN3"
       },
       {
         "site": "disneyplus",
@@ -138790,6 +139169,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11233"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-19"
       },
       {
         "site": "bilibili",
@@ -139804,10 +140189,10 @@
   },
   {
     "id": "anilist-19613",
-    "titleZh": "頭文字D Final Stage",
+    "titleZh": "頭文字 D Final stage",
     "titleEn": "",
     "titleJa": "頭文字[イニシャル]D Final Stage",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/55/0000063155.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx19613-5vb40lsFXudd.png",
     "startDate": {
       "year": 2014,
@@ -139820,6 +140205,12 @@
       "運動"
     ],
     "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台灣",
+        "url": "https://ani.gamer.com.tw/animeVideo.php?sn=52836"
+      },
       {
         "site": "unext",
         "name": "U-NEXT",
@@ -144269,6 +144660,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29380"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-36"
       }
     ]
   },
@@ -144777,6 +145174,12 @@
     ],
     "streamings": [
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H87LNF2G"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -144787,6 +145190,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29381"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-36"
       }
     ]
   },
@@ -145196,6 +145605,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20914"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-96"
       }
     ]
   },
@@ -145572,7 +145987,7 @@
     "titleZh": "SERVANT × SERVICE 迷糊公務員",
     "titleEn": "Servant x Service",
     "titleJa": "サーバント×サービス",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/85/0000060985.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx18119-L4l1JsqrzATj.png",
     "startDate": {
       "year": 2013,
@@ -145586,6 +146001,12 @@
       "日常"
     ],
     "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://ani.gamer.com.tw/animeVideo.php?sn=21030"
+      },
       {
         "site": "nicovideo",
         "name": "NicoNico",
@@ -146305,7 +146726,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B08DRJTXNY"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GZZWQJV4"
       },
       {
         "site": "nicovideo",
@@ -146957,7 +147378,7 @@
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
-        "url": "https://www.amazon.co.jp/gp/video/detail/B0F7FPVKGR"
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HBNP8NJL"
       },
       {
         "site": "crunchyroll",
@@ -147073,6 +147494,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10796"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-3069dr7nb-uc"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -147123,7 +147550,7 @@
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLMOpy267mfMU"
+        "url": "https://www.youtube.com/show/VLPLLBIRNTs1jPM?season=1&sbp=CgExGgBAAUoNUFNUdzNvU3BwaW84Yw%253D%253D"
       },
       {
         "site": "nicovideo",
@@ -147288,6 +147715,12 @@
       "驚悚"
     ],
     "streamings": [
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H8KPNKG5"
+      },
       {
         "site": "nicovideo",
         "name": "NicoNico",
@@ -152191,10 +152624,10 @@
   },
   {
     "id": "anilist-15059",
-    "titleZh": "頭文字D Fifth Stage",
+    "titleZh": "頭文字 D 5th stage",
     "titleEn": "",
     "titleJa": "頭文字[イニシャル]D Fifth Stage",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/82/0000057082.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/15059.jpg",
     "startDate": {
       "year": 2012,
@@ -152208,6 +152641,12 @@
       "運動"
     ],
     "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台灣",
+        "url": "https://ani.gamer.com.tw/animeVideo.php?sn=6973"
+      },
       {
         "site": "unext",
         "name": "U-NEXT",
@@ -157033,6 +157472,12 @@
     ],
     "streamings": [
       {
+        "site": "muse_tw",
+        "name": "木棉花 YouTube",
+        "region": "台灣",
+        "url": "https://www.youtube.com/playlist?list=PLL1scbx1bl80"
+      },
+      {
         "site": "gamer",
         "name": "動畫瘋",
         "region": "台港澳",
@@ -159046,6 +159491,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11582"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-4bfwzbcaeea"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -160802,6 +161253,12 @@
     ],
     "streamings": [
       {
+        "site": "muse_tw",
+        "name": "木棉花 YouTube",
+        "region": "台灣",
+        "url": "https://www.youtube.com/playlist?list=PLL1scbx1bl80"
+      },
+      {
         "site": "gamer",
         "name": "動畫瘋",
         "region": "台港澳",
@@ -162163,6 +162620,12 @@
     ],
     "streamings": [
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GTDW6QW4"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -162654,6 +163117,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21838"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/19-304"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -163017,7 +163486,8 @@
       "冒險",
       "動作",
       "喜劇",
-      "奇幻"
+      "奇幻",
+      "福利"
     ]
   },
   {
@@ -164411,7 +164881,7 @@
   },
   {
     "id": "anilist-6954",
-    "titleZh": "空之境界 終章",
+    "titleZh": "劇場版 空之境界 終章 空之境界",
     "titleEn": "the Garden of sinners Chapter 8: The Final Chapter",
     "titleJa": "空の境界 終章",
     "coverImageGamer": "",
@@ -164426,6 +164896,32 @@
       "心理",
       "懸疑",
       "超自然"
+    ],
+    "streamings": [
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H875M3RK"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0066400"
+      },
+      {
+        "site": "danime",
+        "name": "d動畫商城",
+        "region": "日本",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29379"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-36"
+      }
     ]
   },
   {
@@ -168153,6 +168649,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10009"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-56"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -169390,6 +169892,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10876"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-3dmfnknmgdw"
       },
       {
         "site": "bilibili",
@@ -170786,6 +171294,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10009"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-56"
       },
       {
         "site": "bilibili",

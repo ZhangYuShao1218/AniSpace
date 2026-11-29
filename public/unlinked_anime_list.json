@@ -408,6 +408,12 @@
     "yearSeason": "2027 冬"
   },
   {
+    "id": "anilist-217011",
+    "titleZh": "貓と竜 第2期",
+    "titleJa": "猫と竜 第2期",
+    "yearSeason": "2027 冬"
+  },
+  {
     "id": "anilist-160275",
     "titleZh": "來自深淵 甦醒的神秘",
     "titleJa": "メイドインアビス 目覚める神秘",
@@ -483,12 +489,6 @@
     "id": "anilist-212539",
     "titleZh": "章魚嗶的原罪 -謝謝你，明天見-",
     "titleJa": "タコピーの原罪 -ありがとう、また明日-",
-    "yearSeason": "2026 秋"
-  },
-  {
-    "id": "anilist-213457",
-    "titleZh": "Fool Night 愚夜",
-    "titleJa": "フールナイト",
     "yearSeason": "2026 秋"
   },
   {
@@ -2490,12 +2490,6 @@
     "yearSeason": "2011 冬"
   },
   {
-    "id": "anilist-6954",
-    "titleZh": "空之境界 終章",
-    "titleJa": "空の境界 終章",
-    "yearSeason": "2011 冬"
-  },
-  {
     "id": "anilist-10794",
     "titleZh": "IS <Infinite Stratos> 無限斯特拉託斯 安可『渴求愛情的六重奏』",
     "titleJa": "IS ＜インフィニット・ストラトス＞ アンコール『恋に焦がれる六重奏』",
@@ -2884,11 +2878,5 @@
     "titleZh": "御先祖賛江",
     "titleJa": "御先祖賛江",
     "yearSeason": "1998 秋"
-  },
-  {
-    "id": "anilist-217011",
-    "titleZh": "貓と竜 第2期",
-    "titleJa": "猫と竜 第2期",
-    "yearSeason": "2027 冬"
   }
 ]

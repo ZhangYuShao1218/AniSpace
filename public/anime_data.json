@@ -5103,8 +5103,14 @@
     },
     "yearSeason": "2026 夏",
     "genres": [
+      "劇情",
+      "動作",
+      "奇幻",
+      "心理",
       "憂鬱",
+      "懸疑",
       "超能力",
+      "驚悚",
       "魔法少女"
     ]
   },
@@ -75984,7 +75990,7 @@
   {
     "id": "anilist-104459",
     "titleZh": "搖曳露營△ 第二季",
-    "titleEn": "LAID-BACK CAMP SEASON2",
+    "titleEn": "Laid-Back Camp Season 2",
     "titleJa": "ゆるキャン△ SEASON２",
     "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/56/0000101856.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx104459-pywEKGQON613.jpg",
@@ -89664,8 +89670,8 @@
   {
     "id": "anilist-109492",
     "titleZh": "我們真的學不來 OVA",
-    "titleEn": "We Never Learn OVAs",
-    "titleJa": "ぼくたちは勉強ができない OVAs",
+    "titleEn": "We Never Learn OVA",
+    "titleJa": "ぼくたちは勉強ができない OVA",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx109492-DphM0bHcV0LD.jpg",
     "startDate": {
@@ -98024,7 +98030,7 @@
     "id": "anilist-100049",
     "titleZh": "Re：從零開始的異世界生活 Memory Snow",
     "titleEn": "Re:ZERO -Starting Life in Another World- OVAs",
-    "titleJa": "Re:ゼロから始める異世界生活 OVAs",
+    "titleJa": "Re:ゼロから始める異世界生活 OVA",
     "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/04/0000094804.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx100049-mgvPLctBJprp.jpg",
     "startDate": {
@@ -130482,6 +130488,7 @@
       "劇情",
       "動作",
       "奇幻",
+      "超能力",
       "超自然"
     ],
     "streamings": [
@@ -135945,7 +135952,7 @@
     "id": "anilist-20869",
     "titleZh": "月刊少女野崎君 迷你OVA",
     "titleEn": "Monthly Girls' Nozaki-kun Specials",
-    "titleJa": "月刊少女野崎くん ミニOVAs",
+    "titleJa": "月刊少女野崎くん ミニOVA",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx20869-GufBBYuKyjEu.jpg",
     "startDate": {
@@ -137556,7 +137563,7 @@
     "id": "anilist-20769",
     "titleZh": "遊戲人生 迷你OVAs",
     "titleEn": "No Game No Life Specials",
-    "titleJa": "ノーゲーム・ノーライフ ミニOVAs",
+    "titleJa": "ノーゲーム・ノーライフ ミニOVA",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/nx20769-yn9crl5jlupz.jpg",
     "startDate": {
@@ -149313,9 +149320,9 @@
   },
   {
     "id": "anilist-17391",
-    "titleZh": "戦勇. OVAs",
+    "titleZh": "戦勇. OVA",
     "titleEn": "",
-    "titleJa": "戦勇. OVAs",
+    "titleJa": "戦勇. OVA",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/17391.jpg",
     "startDate": {

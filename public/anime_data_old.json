@@ -236,7 +236,7 @@
   {
     "id": "anilist-213360",
     "titleZh": "朱音落語 第二季",
-    "titleEn": "",
+    "titleEn": "Akane-banashi Season 2",
     "titleJa": "あかね噺 第2期",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-hGlrAPFeN4BL.jpg",
@@ -679,7 +679,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": null
+      "day": 7
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -1097,7 +1097,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": null
+      "day": 4
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -1304,6 +1304,25 @@
     "genres": [
       "冒險",
       "奇幻"
+    ]
+  },
+  {
+    "id": "anilist-214055",
+    "titleZh": "虎鶫 -TSUGUMI PROJECT-",
+    "titleEn": "",
+    "titleJa": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
+    "coverImageGamer": "",
+    "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214055-TiRmRTuElSJb.jpg",
+    "startDate": {
+      "year": 2027,
+      "month": 1,
+      "day": 7
+    },
+    "yearSeason": "2027 冬",
+    "genres": [
+      "冒險",
+      "動作",
+      "科幻"
     ]
   },
   {

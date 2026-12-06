@@ -1,7 +1,7 @@
 [
   {
     "id": "anilist-177704",
-    "titleZh": "マッシュル-MASHLE- 三魔対爭神覚者最終試験編",
+    "titleZh": "肌肉魔法使-MASHLE- 三魔對爭・神覺者最終試驗篇",
     "titleEn": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
     "titleJa": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
     "coverImageGamer": "",
@@ -539,14 +539,14 @@
   {
     "id": "anilist-213877",
     "titleZh": "蝙蝠 MURCIELAGO",
-    "titleEn": "",
+    "titleEn": "MURCIÉLAGO",
     "titleJa": "ムルシエラゴ",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213877-14DmXYOv4m8W.jpg",
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": null
+      "day": 9
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -883,7 +883,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": null
+      "day": 4
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -1182,7 +1182,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": null
+      "day": 11
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -1290,7 +1290,7 @@
   },
   {
     "id": "anilist-217011",
-    "titleZh": "貓と竜 第2期",
+    "titleZh": "貓與龍 第2季",
     "titleEn": "",
     "titleJa": "猫と竜 第2期",
     "coverImageGamer": "",
@@ -1308,7 +1308,7 @@
   },
   {
     "id": "anilist-214055",
-    "titleZh": "虎鶫 -TSUGUMI PROJECT-",
+    "titleZh": "虎鶇-TSUGUMI PROJECT-",
     "titleEn": "",
     "titleJa": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
     "coverImageGamer": "",
@@ -1395,9 +1395,7 @@
     },
     "yearSeason": "2026 秋",
     "genres": [
-      "冒險",
       "動作",
-      "喜劇",
       "奇幻"
     ],
     "streamings": [
@@ -2525,7 +2523,6 @@
       "愛情",
       "機甲",
       "異世界",
-      "福利",
       "科幻"
     ],
     "streamings": [
@@ -32256,7 +32253,8 @@
       "喜劇",
       "奇幻",
       "惡役千金",
-      "愛情"
+      "愛情",
+      "異世界"
     ],
     "streamings": [
       {

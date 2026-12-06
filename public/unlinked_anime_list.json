@@ -1,7 +1,7 @@
 [
   {
     "id": "anilist-177704",
-    "titleZh": "マッシュル-MASHLE- 三魔対爭神覚者最終試験編",
+    "titleZh": "肌肉魔法使-MASHLE- 三魔對爭・神覺者最終試驗篇",
     "titleJa": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
     "yearSeason": "2027 冬"
   },
@@ -409,8 +409,14 @@
   },
   {
     "id": "anilist-217011",
-    "titleZh": "貓と竜 第2期",
+    "titleZh": "貓與龍 第2季",
     "titleJa": "猫と竜 第2期",
+    "yearSeason": "2027 冬"
+  },
+  {
+    "id": "anilist-214055",
+    "titleZh": "虎鶇-TSUGUMI PROJECT-",
+    "titleJa": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
     "yearSeason": "2027 冬"
   },
   {
@@ -2878,11 +2884,5 @@
     "titleZh": "御先祖賛江",
     "titleJa": "御先祖賛江",
     "yearSeason": "1998 秋"
-  },
-  {
-    "id": "anilist-214055",
-    "titleZh": "虎鶫 -TSUGUMI PROJECT-",
-    "titleJa": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
-    "yearSeason": "2027 冬"
   }
 ]

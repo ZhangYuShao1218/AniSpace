@@ -420,6 +420,12 @@
     "yearSeason": "2027 冬"
   },
   {
+    "id": "anilist-206874",
+    "titleZh": "詭秘之主 無麵人篇​",
+    "titleJa": "诡秘之主 无面人篇​",
+    "yearSeason": "2027 冬"
+  },
+  {
     "id": "anilist-160275",
     "titleZh": "來自深淵 甦醒的神秘",
     "titleJa": "メイドインアビス 目覚める神秘",
@@ -2884,11 +2890,5 @@
     "titleZh": "御先祖賛江",
     "titleJa": "御先祖賛江",
     "yearSeason": "1998 秋"
-  },
-  {
-    "id": "anilist-206874",
-    "titleZh": "詭秘之主 無麵人篇​",
-    "titleJa": "诡秘之主 无面人篇​",
-    "yearSeason": "2027 冬"
   }
 ]

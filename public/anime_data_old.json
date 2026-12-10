@@ -2324,7 +2324,6 @@
     "genres": [
       "冒險",
       "奇幻",
-      "憂鬱",
       "機甲",
       "異世界",
       "超能力",
@@ -4049,7 +4048,7 @@
   {
     "id": "anilist-178972",
     "titleZh": "GROTESQQQUE -怪異-",
-    "titleEn": "",
+    "titleEn": "GROTESQQQUE",
     "titleJa": "GROTESQQQUE-グロテスク-",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178972-wk88qoyg9HvZ.jpg",
@@ -16673,8 +16672,7 @@
     "genres": [
       "冒險",
       "動作",
-      "奇幻",
-      "後宮"
+      "奇幻"
     ],
     "streamings": [
       {

@@ -5729,8 +5729,8 @@
     "source": "ai"
   },
   "anilist-213360": {
-    "titleZh": "朱音落語 第二季",
-    "source": "ai"
+    "source": "ai",
+    "bangumiDataTitle": "あかね噺(第2期)"
   },
   "anilist-194213": {
     "titleZh": "ghost／夜的盡頭",
@@ -5761,7 +5761,7 @@
     "source": "ai"
   },
   "anilist-189121": {
-    "titleZh": "BanG Dream! It's MyGO!!!!! / Ave Mujica (續篇)",
+    "titleZh": "BanG Dream! MyGO!!!!! // Ave Mujica",
     "source": "ai"
   },
   "anilist-207251": {
@@ -5830,7 +5830,6 @@
     "source": "ai"
   },
   "anilist-214049": {
-    "titleZh": "傷口與繃帶",
     "source": "ai"
   },
   "anilist-207328": {
@@ -5895,8 +5894,8 @@
     "source": "ai"
   },
   "anilist-183960": {
-    "titleZh": "異世界神棍 ―維持HP1的最強最速迷宮攻略―",
-    "source": "ai"
+    "source": "ai",
+    "bangumiDataTitle": "異世界マンチキン －HP1のままで最強最速ダンジョン攻略－"
   },
   "anilist-181951": {
     "titleZh": "狼與香辛料 MERCHANT MEETS THE WISE WOLF 第二季",
@@ -5915,6 +5914,7 @@
     "source": "gamer"
   },
   "anilist-214055": {
-    "source": "ai"
+    "source": "ai",
+    "bangumiDataTitle": "虎鶫 -TSUGUMI PROJECT-"
   }
 }

@@ -50,7 +50,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": 6
+      "day": 13
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -1848,7 +1848,7 @@
     "startDate": {
       "year": 2026,
       "month": 9,
-      "day": 27
+      "day": 28
     },
     "yearSeason": "2026 秋",
     "genres": [
@@ -3191,7 +3191,8 @@
     "genres": [
       "動作",
       "喜劇",
-      "愛情"
+      "愛情",
+      "超能力"
     ],
     "streamings": [
       {
@@ -158827,6 +158828,23 @@
     ]
   },
   {
+    "id": "anilist-12449",
+    "titleZh": "魔劍姬！心跳加速！魔劍姬！秘密訓練",
+    "titleEn": "",
+    "titleJa": "マケン姫っ！ ドキドキッ！マケン姫っ！秘密の訓練",
+    "coverImageGamer": "",
+    "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/12449.jpg",
+    "startDate": {
+      "year": 2011,
+      "month": 12,
+      "day": 21
+    },
+    "yearSeason": "2012 冬",
+    "genres": [
+      "福利"
+    ]
+  },
+  {
     "id": "anilist-11061",
     "titleZh": "獵人 Hunter x Hunter",
     "titleEn": "Hunter x Hunter (2011)",
@@ -165524,23 +165542,6 @@
       "動作",
       "喜劇",
       "科幻"
-    ]
-  },
-  {
-    "id": "anilist-12449",
-    "titleZh": "魔劍姬！心跳加速！魔劍姬！秘密訓練",
-    "titleEn": "",
-    "titleJa": "マケン姫っ！ ドキドキッ！マケン姫っ！秘密の訓練",
-    "coverImageGamer": "",
-    "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/12449.jpg",
-    "startDate": {
-      "year": 2011,
-      "month": 12,
-      "day": 21
-    },
-    "yearSeason": "2011 冬",
-    "genres": [
-      "福利"
     ]
   },
   {

@@ -2106,6 +2106,12 @@
     "yearSeason": "2012 冬"
   },
   {
+    "id": "anilist-12449",
+    "titleZh": "魔劍姬！心跳加速！魔劍姬！秘密訓練",
+    "titleJa": "マケン姫っ！ ドキドキッ！マケン姫っ！秘密の訓練",
+    "yearSeason": "2012 冬"
+  },
+  {
     "id": "anilist-12565",
     "titleZh": "Fate/Prototype",
     "titleJa": "Fate/Prototype",
@@ -2344,12 +2350,6 @@
     "titleZh": "銀魂劇場版 新譯紅櫻篇",
     "titleJa": "銀魂 新訳紅桜篇",
     "yearSeason": "2011 冬"
-  },
-  {
-    "id": "anilist-12449",
-    "titleZh": "魔劍姬！心跳加速！魔劍姬！秘密訓練",
-    "titleJa": "マケン姫っ！ ドキドキッ！マケン姫っ！秘密の訓練",
-    "yearSeason": "2012 冬"
   },
   {
     "id": "anilist-10302",
@@ -2698,5 +2698,11 @@
     "titleZh": "御先祖賛江",
     "titleJa": "御先祖賛江",
     "yearSeason": "1998 秋"
+  },
+  {
+    "id": "anilist-218039",
+    "titleZh": "迪瓦普斯",
+    "titleJa": "デヴァンプス",
+    "yearSeason": "2026 秋"
   }
 ]

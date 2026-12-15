@@ -448,7 +448,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": null
+      "day": 7
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -3394,7 +3394,6 @@
       "冒險",
       "喜劇",
       "奇幻",
-      "後宮",
       "日常"
     ],
     "streamings": [
@@ -4876,6 +4875,24 @@
     "genres": [
       "劇情",
       "懸疑",
+      "超自然"
+    ]
+  },
+  {
+    "id": "anilist-218039",
+    "titleZh": "迪瓦普斯",
+    "titleEn": "",
+    "titleJa": "デヴァンプス",
+    "coverImageGamer": "",
+    "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx218039-7bOS2WhKremm.jpg",
+    "startDate": {
+      "year": 2026,
+      "month": 12,
+      "day": 11
+    },
+    "yearSeason": "2026 秋",
+    "genres": [
+      "動作",
       "超自然"
     ]
   },

@@ -1561,6 +1561,17 @@
     "bgmId": null,
     "streamingsCount": 0
   },
+  "anilist-218039": {
+    "id": "anilist-218039",
+    "titleZh": "迪瓦普斯",
+    "titleJa": "デヴァンプス",
+    "yearSeason": "2026 秋",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
   "anilist-178789": {
     "id": "anilist-178789",
     "titleZh": "無職轉生Ⅲ ～到了異世界就拿出真本事～",
@@ -42216,16 +42227,5 @@
     "matchedBgmTitle": "メジャー 第1シリーズ",
     "bgmId": "2885",
     "streamingsCount": 5
-  },
-  "anilist-218039": {
-    "id": "anilist-218039",
-    "titleZh": "迪瓦普斯",
-    "titleJa": "デヴァンプス",
-    "yearSeason": "2026 秋",
-    "hasCorrespondingData": false,
-    "matchedType": null,
-    "matchedBgmTitle": null,
-    "bgmId": null,
-    "streamingsCount": 0
   }
 }

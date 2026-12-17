@@ -161,7 +161,7 @@
   {
     "id": "anilist-202564",
     "titleZh": "既然要畫戀愛漫畫",
-    "titleEn": "",
+    "titleEn": "Now That We Draw",
     "titleJa": "描くなるうえは",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202564-gLnCiyS8vHsB.jpg",
@@ -752,7 +752,7 @@
   {
     "id": "anilist-199590",
     "titleZh": "茉莉花官吏傳",
-    "titleEn": "",
+    "titleEn": "Tales of Matsurika: The Girl Who Never Forgets",
     "titleJa": "茉莉花官吏伝",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199590-gMBbisGLCZxa.png",
@@ -898,7 +898,7 @@
   {
     "id": "anilist-214049",
     "titleZh": "傷口和繃帶",
-    "titleEn": "",
+    "titleEn": "Wound & Bandage",
     "titleJa": "傷口と包帯",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg",
@@ -936,7 +936,7 @@
   {
     "id": "anilist-209224",
     "titleZh": "遊戲世界轉生〈地職〉～玩家從〈New Game〉遊玩【地下城就職指南】～",
-    "titleEn": "",
+    "titleEn": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
     "titleJa": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209224-Q3pJqC9NA66l.jpg",
@@ -1093,7 +1093,7 @@
   {
     "id": "anilist-206798",
     "titleZh": "同居的劍聖女師父太可愛了，每天都很幸福",
-    "titleEn": "",
+    "titleEn": "My Sword Saint Master Is Too Cute to Live With!",
     "titleJa": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-WBoAkt6k7sx9.png",
@@ -5492,8 +5492,7 @@
       "冒險",
       "動作",
       "喜劇",
-      "奇幻",
-      "異世界"
+      "奇幻"
     ],
     "streamings": [
       {

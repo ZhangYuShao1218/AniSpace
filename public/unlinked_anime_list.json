@@ -234,6 +234,12 @@
     "yearSeason": "2027 冬"
   },
   {
+    "id": "anilist-210309",
+    "titleZh": "CHERRY AND VIRGIN",
+    "titleJa": "CHERRY AND VIRGIN",
+    "yearSeason": "2027 冬"
+  },
+  {
     "id": "anilist-160275",
     "titleZh": "來自深淵 甦醒的神秘",
     "titleJa": "メイドインアビス 目覚める神秘",
@@ -2704,11 +2710,5 @@
     "titleZh": "御先祖賛江",
     "titleJa": "御先祖賛江",
     "yearSeason": "1998 秋"
-  },
-  {
-    "id": "anilist-210309",
-    "titleZh": "CHERRY AND VIRGIN",
-    "titleJa": "CHERRY AND VIRGIN",
-    "yearSeason": "2027 冬"
   }
 ]

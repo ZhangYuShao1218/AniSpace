@@ -42,10 +42,10 @@
   },
   {
     "id": "anilist-169579",
-    "titleZh": "世界頂尖的暗殺者轉生為異世界貴族 第二季",
+    "titleZh": "世界頂尖的暗殺者轉生為異世界貴族 Season2",
     "titleEn": "The World's Finest Assassin Gets Reincarnated in Another World as an Aristocrat Season 2",
     "titleJa": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/40/0000135740.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-KxMH0iq7jlPr.png",
     "startDate": {
       "year": 2027,
@@ -61,6 +61,14 @@
       "愛情",
       "懸疑",
       "異世界"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=135740"
+      }
     ]
   },
   {
@@ -83,7 +91,7 @@
   },
   {
     "id": "anilist-204363",
-    "titleZh": "SAKAMOTO DAYS 坂本日常 第2季",
+    "titleZh": "坂本日常 第二季",
     "titleEn": "SAKAMOTO DAYS Season 2",
     "titleJa": "SAKAMOTO DAYS 第2期",
     "coverImageGamer": "",
@@ -97,6 +105,14 @@
     "genres": [
       "動作",
       "喜劇"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/sakamotodays2"
+      }
     ]
   },
   {
@@ -143,7 +159,7 @@
     "titleZh": "婚姻劇毒 第二季",
     "titleEn": "MARRIAGETOXIN Season 2",
     "titleJa": "マリッジトキシン 第2期",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/29/0000152829.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-UNsERPORVGfJ.jpg",
     "startDate": {
       "year": 2027,
@@ -156,6 +172,14 @@
       "動作",
       "喜劇",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=152829"
+      }
     ]
   },
   {
@@ -179,7 +203,7 @@
   },
   {
     "id": "anilist-188892",
-    "titleZh": "黒巖メダカに私の可愛いが通じない 第2期",
+    "titleZh": "我的可愛對黑巖目高不管用 第二季",
     "titleEn": "Medaka Kuroiwa is Impervious to My Charms Season 2",
     "titleJa": "黒岩メダカに私の可愛いが通じない 第2期",
     "coverImageGamer": "",
@@ -193,6 +217,26 @@
     "genres": [
       "喜劇",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/monaxmedaka2"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328162"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/194-47"
+      }
     ]
   },
   {
@@ -212,6 +256,20 @@
       "喜劇",
       "愛情",
       "日常"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/chiharasan"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328206"
+      }
     ]
   },
   {
@@ -236,10 +294,10 @@
   },
   {
     "id": "anilist-213360",
-    "titleZh": "落語朱音 第二季",
+    "titleZh": "朱音落語 第二季",
     "titleEn": "Akane-banashi Season 2",
     "titleJa": "あかね噺 第2期",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/31/0000152631.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-hGlrAPFeN4BL.jpg",
     "startDate": {
       "year": 2027,
@@ -250,7 +308,14 @@
     "genres": [
       "劇情"
     ],
-    "streamings": []
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=152631"
+      }
+    ]
   },
   {
     "id": "anilist-194213",
@@ -305,6 +370,14 @@
       "劇情",
       "喜劇",
       "日常"
+    ],
+    "streamings": [
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328156"
+      }
     ]
   },
   {
@@ -333,7 +406,7 @@
     "titleZh": "歷史之眼",
     "titleEn": "",
     "titleJa": "ヒストリエ",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/37/0000149137.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205130-dC5WuIvGMMgr.png",
     "startDate": {
       "year": 2027,
@@ -345,6 +418,14 @@
       "冒險",
       "劇情",
       "心理"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=149137"
+      }
     ]
   },
   {
@@ -352,7 +433,7 @@
     "titleZh": "SSS級死而復生的獵人",
     "titleEn": "SSS-Class Revival Hunter",
     "titleJa": "死して生きるSSS級ハンター",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/18/0000154318.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
     "startDate": {
       "year": 2027,
@@ -365,6 +446,14 @@
       "動作",
       "奇幻",
       "時空輪迴"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=154318"
+      }
     ]
   },
   {
@@ -401,6 +490,14 @@
     "yearSeason": "2027 冬",
     "genres": [
       "日常"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/karadaniiiotoko"
+      }
     ]
   },
   {
@@ -408,7 +505,7 @@
     "titleZh": "BanG Dream! MyGO!!!!! // Ave Mujica",
     "titleEn": "",
     "titleJa": "BanG Dream! MyGO!!!!! // Ave Mujica",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/01/0000155501.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-m3EHJ33Y8jgT.png",
     "startDate": {
       "year": 2027,
@@ -419,6 +516,14 @@
     "genres": [
       "劇情",
       "音樂"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=155501"
+      }
     ]
   },
   {
@@ -498,7 +603,8 @@
       "喜劇",
       "愛情",
       "驚悚"
-    ]
+    ],
+    "streamings": []
   },
   {
     "id": "anilist-213052",
@@ -521,7 +627,7 @@
   },
   {
     "id": "anilist-174427",
-    "titleZh": "在遍地都是喪屍的世界裡唯獨我不被襲擊",
+    "titleZh": "末日孤雄",
     "titleEn": "",
     "titleJa": "ゾンビのあふれた世界で俺だけが襲われない",
     "coverImageGamer": "",
@@ -541,10 +647,10 @@
   },
   {
     "id": "anilist-213877",
-    "titleZh": "蝙蝠 MURCIELAGO",
+    "titleZh": "蝙蝠殺手",
     "titleEn": "MURCIÉLAGO",
     "titleJa": "ムルシエラゴ",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/90/0000152890.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213877-14DmXYOv4m8W.jpg",
     "startDate": {
       "year": 2027,
@@ -556,6 +662,14 @@
       "動作",
       "喜劇",
       "超自然"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=152890"
+      }
     ]
   },
   {
@@ -592,14 +706,34 @@
     "genres": [
       "動作",
       "奇幻"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/zatsuyofuyo"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328229"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/759-2"
+      }
     ]
   },
   {
     "id": "anilist-213497",
-    "titleZh": "離巢的魔王城",
+    "titleZh": "啟程的魔王城",
     "titleEn": "The Fledgling Demon Lord's Starter Shop",
     "titleJa": "すだちの魔王城",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/22/0000152722.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213497-9roOeDde5dF0.jpg",
     "startDate": {
       "year": 2027,
@@ -612,6 +746,14 @@
       "動作",
       "喜劇",
       "奇幻"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=152722"
+      }
     ]
   },
   {
@@ -630,6 +772,20 @@
     "genres": [
       "奇幻",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/odebuakujo-anime"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328224"
+      }
     ]
   },
   {
@@ -649,6 +805,14 @@
       "冒險",
       "動作",
       "奇幻"
+    ],
+    "streamings": [
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/169-158"
+      }
     ]
   },
   {
@@ -670,14 +834,34 @@
       "奇幻",
       "福利",
       "科幻"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/giant-ojosama"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328163"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/194-85"
+      }
     ]
   },
   {
     "id": "anilist-194030",
-    "titleZh": "通過扭蛋增加同伴 建立最強美少女軍團",
+    "titleZh": "通過扭蛋增加同伴͏，組建成最強的美少女軍團",
     "titleEn": "Gacha Girl Corps",
     "titleJa": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/23/0000152723.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-vUznQtK7kodY.jpg",
     "startDate": {
       "year": 2027,
@@ -692,6 +876,20 @@
       "奇幻",
       "愛情",
       "福利"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=152723"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/656-5"
+      }
     ]
   },
   {
@@ -717,7 +915,7 @@
     "titleZh": "風之繼承者",
     "titleEn": "Inherit the Winds",
     "titleJa": "風を継ぐもの",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/41/0000147241.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-RguTjB254b7H.jpg",
     "startDate": {
       "year": 2027,
@@ -728,6 +926,14 @@
     "genres": [
       "動作",
       "日常"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=147241"
+      }
     ]
   },
   {
@@ -748,6 +954,14 @@
       "劇情",
       "動作",
       "奇幻"
+    ],
+    "streamings": [
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328233"
+      }
     ]
   },
   {
@@ -774,7 +988,7 @@
     "titleZh": "異世界轉生騷動記",
     "titleEn": "Multi-mind Mayhem",
     "titleJa": "異世界転生騒動記",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/67/0000153567.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209221-QBpwh553rVNr.png",
     "startDate": {
       "year": 2027,
@@ -786,6 +1000,26 @@
       "冒險",
       "動作",
       "奇幻"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=153567"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0316381"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/564-19"
+      }
     ]
   },
   {
@@ -898,10 +1132,10 @@
   },
   {
     "id": "anilist-214049",
-    "titleZh": "傷口和繃帶",
+    "titleZh": "傷口與繃帶",
     "titleEn": "Wound & Bandage",
     "titleJa": "傷口と包帯",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/34/0000153034.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg",
     "startDate": {
       "year": 2027,
@@ -912,14 +1146,28 @@
     "genres": [
       "喜劇",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=153034"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/248-27"
+      }
     ]
   },
   {
     "id": "anilist-207328",
-    "titleZh": "悠久愚者阿茲利的賢者之道",
+    "titleZh": "悠久愚者．阿茲利的賢者之道",
     "titleEn": "The Eternal Fool's Words of Wisdom: A Pawsitively Fantastic Adventure",
     "titleJa": "悠久の愚者アズリーの、賢者のすゝめ",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/90/0000149690.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207328-BVD3Qa5lrUG3.jpg",
     "startDate": {
       "year": 2027,
@@ -932,14 +1180,28 @@
       "奇幻",
       "愛情",
       "超自然"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=149690"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328204"
+      }
     ]
   },
   {
     "id": "anilist-209224",
-    "titleZh": "遊戲世界轉生〈地職〉～玩家從〈New Game〉遊玩【地下城就職指南】～",
+    "titleZh": "遊戲世界轉生〈地職〉 ~玩家從〈New Game〉遊玩【地下城就職指南】~",
     "titleEn": "REINCARNATED IN A WORLD OF ROLEPLAYING GAME DAN-KATSU A GAMER STARTS A NEW GAME OF \"ADVICES TO PROGRESS THROUGH THE DUNGEONS\"",
     "titleJa": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/81/0000150281.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209224-Q3pJqC9NA66l.jpg",
     "startDate": {
       "year": 2027,
@@ -952,6 +1214,32 @@
       "動作",
       "奇幻",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=150281"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328160"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/dankatsu"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/248-28"
+      }
     ]
   },
   {
@@ -1093,7 +1381,7 @@
   },
   {
     "id": "anilist-206798",
-    "titleZh": "同居的劍聖女師父太可愛了，每天都很幸福",
+    "titleZh": "與可愛劍聖女師傅的幸福同居生活",
     "titleEn": "My Sword Saint Master Is Too Cute to Live With!",
     "titleJa": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
     "coverImageGamer": "",
@@ -1109,6 +1397,14 @@
       "奇幻",
       "愛情",
       "福利"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/onnashisho"
+      }
     ]
   },
   {
@@ -1134,7 +1430,7 @@
   },
   {
     "id": "anilist-204747",
-    "titleZh": "一拳超人 第三季 第2季度",
+    "titleZh": "一拳超人 第三季 第2部分",
     "titleEn": "One Punch Man Season 3 Part 2",
     "titleJa": "ワンパンマン 第3期第2クール",
     "coverImageGamer": "",
@@ -1150,7 +1446,8 @@
       "喜劇",
       "科幻",
       "超自然"
-    ]
+    ],
+    "streamings": []
   },
   {
     "id": "anilist-190244",
@@ -1215,10 +1512,10 @@
   },
   {
     "id": "anilist-209980",
-    "titleZh": "在異世界獲得超強能力的我，在現實世界照樣無敵 第二季",
+    "titleZh": "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季",
     "titleEn": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
     "titleJa": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/83/0000150683.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209980-CTTwiweBKBS2.png",
     "startDate": {
       "year": 2027,
@@ -1231,11 +1528,25 @@
       "動作",
       "奇幻",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=150683"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "全球/日本",
+        "url": "https://ch.nicovideo.jp/iseleve2"
+      }
     ]
   },
   {
     "id": "anilist-219548",
-    "titleZh": "Spirit circle－魂環－",
+    "titleZh": "魂環",
     "titleEn": "Spirit Circle",
     "titleJa": "スピリットサークル",
     "coverImageGamer": "",
@@ -1252,14 +1563,22 @@
       "愛情",
       "科幻",
       "超自然"
+    ],
+    "streamings": [
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328188"
+      }
     ]
   },
   {
     "id": "anilist-183960",
-    "titleZh": "異世界玩家 ー用HP1進行最強最快的迷宮攻略ー",
+    "titleZh": "異世界小白玩家 －用 HP1 展開最強最快的迷宮攻略－",
     "titleEn": "Otherworldly Munchkin: Let's Speedrun the Dungeon with Only 1 HP!",
     "titleJa": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/65/0000142265.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-qvkHfCrO6cAq.jpg",
     "startDate": {
       "year": 2027,
@@ -1272,7 +1591,14 @@
       "動作",
       "奇幻"
     ],
-    "streamings": []
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=142265"
+      }
+    ]
   },
   {
     "id": "anilist-181951",
@@ -1295,7 +1621,7 @@
   },
   {
     "id": "anilist-217011",
-    "titleZh": "貓與龍 第2季",
+    "titleZh": "貓與龍 第二季",
     "titleEn": "The Cat and the Dragon Season 2",
     "titleJa": "猫と竜 第2期",
     "coverImageGamer": "",
@@ -1309,14 +1635,15 @@
     "genres": [
       "冒險",
       "奇幻"
-    ]
+    ],
+    "streamings": []
   },
   {
     "id": "anilist-214055",
-    "titleZh": "虎鶇",
+    "titleZh": "虎鶇 -TSUGUMI PROJECT-",
     "titleEn": "",
     "titleJa": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/53/0000153053.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214055-TiRmRTuElSJb.jpg",
     "startDate": {
       "year": 2027,
@@ -1329,7 +1656,26 @@
       "動作",
       "科幻"
     ],
-    "streamings": []
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=153053"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "全球/日本",
+        "url": "https://video.unext.jp/title/SID0328223"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "全球/日本",
+        "url": "https://abema.tv/video/title/11-91"
+      }
+    ]
   },
   {
     "id": "anilist-206874",
@@ -1355,7 +1701,7 @@
   },
   {
     "id": "anilist-210309",
-    "titleZh": "CHERRY AND VIRGIN",
+    "titleZh": "處男與處女",
     "titleEn": "",
     "titleJa": "CHERRY AND VIRGIN",
     "coverImageGamer": "",
@@ -1728,7 +2074,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PLHuZZOeCIsd0"
+        "url": "https://www.youtube.com/show/VLPLC2eWg7MNDh8?season=2&sbp=CgEyGgBAAUoNUFNSYU9ZTWdXbjNxYw%253D%253D"
       },
       {
         "site": "gamer",
@@ -1752,7 +2098,7 @@
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
-        "url": "https://www.youtube.com/playlist?list=PLLQ9h7qLmFKA"
+        "url": "https://www.youtube.com/show/VLPLSivcN7-Xk0E?season=2&sbp=CgEyGgBAAUoNUFNFckNaZktkek9zaw%253D%253D"
       },
       {
         "site": "nicovideo",
@@ -1793,7 +2139,8 @@
       "動作",
       "懸疑",
       "超能力",
-      "超自然"
+      "超自然",
+      "運動"
     ],
     "streamings": [
       {
@@ -2029,7 +2376,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PLKfpXGXJdV4Y"
+        "url": "https://www.youtube.com/show/VLPLbf6FU7XBizI?season=2&sbp=CgEyGgBAAUoNUFNidkduckxJQVkyYw%253D%253D"
       },
       {
         "site": "gamer",
@@ -2349,7 +2696,6 @@
       "奇幻",
       "機甲",
       "異世界",
-      "超能力",
       "魔法少女"
     ],
     "streamings": [
@@ -2462,7 +2808,7 @@
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
-        "url": "https://www.youtube.com/playlist?list=PLKJfyC5R37AM"
+        "url": "https://www.youtube.com/show/VLPLTivDD3zLNpU?season=1&sbp=CgExGgBAAUoNUFNjUk53ZHJ5MDFfMA%253D%253D"
       },
       {
         "site": "abema",
@@ -2713,7 +3059,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PLBFWoq0JqkGE"
+        "url": "https://www.youtube.com/show/VLPLP4U4b__C5Jg?season=1&sbp=CgExGgBAAUoNUFNXbE9iOWRLS2pxbw%253D%253D"
       },
       {
         "site": "gamer",
@@ -2725,7 +3071,7 @@
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
-        "url": "https://www.youtube.com/playlist?list=PLHRjIi3PwDcI"
+        "url": "https://www.youtube.com/show/VLPLOzxm1ZQSdZY?season=1&sbp=CgExGgBAAUoNUFNFRWxBN1p1YUd0SQ%253D%253D"
       },
       {
         "site": "unext",
@@ -3448,6 +3794,12 @@
         "url": "https://www.netflix.com/title/83138194"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HLB8PNLS"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -3571,7 +3923,6 @@
       "動作",
       "喜劇",
       "恐怖",
-      "憂鬱",
       "懸疑",
       "末日",
       "超自然"
@@ -3940,7 +4291,7 @@
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
-        "url": "https://www.youtube.com/playlist?list=PLLEenvzkNtkk"
+        "url": "https://www.youtube.com/show/VLPLcnswCex-C7k?season=1&sbp=CgExGgBAAUoNUFNMU3pxeW03NDg1aw%253D%253D"
       },
       {
         "site": "abema",
@@ -4246,6 +4597,12 @@
         "url": "https://www.youtube.com/playlist?list=PLuxqoToY7UchZ2QzsPQN831Kzq4Ck5mup"
       },
       {
+        "site": "muse_hk",
+        "name": "木棉花 YouTube",
+        "region": "港澳",
+        "url": "https://www.youtube.com/playlist?list=PLNcOPw2zFGIk"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "全球/日本",
@@ -4548,7 +4905,7 @@
   },
   {
     "id": "anilist-204389",
-    "titleZh": "野生的大魔王出現了！ 第二季",
+    "titleZh": "野生的大魔王出現了！",
     "titleEn": "A Wild Last Boss Appeared! Season 2",
     "titleJa": "野生のラスボスが現れた！ 第2期",
     "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/62/0000141062.JPG",
@@ -4579,28 +4936,28 @@
         "url": "https://ani.gamer.com.tw/animeVideo.php?sn=45568"
       },
       {
-        "site": "unext",
-        "name": "U-NEXT",
-        "region": "全球/日本",
-        "url": "https://video.unext.jp/title/SID0316400"
-      },
-      {
-        "site": "abema",
-        "name": "ABEMA",
-        "region": "全球/日本",
-        "url": "https://abema.tv/video/title/11-76"
-      },
-      {
         "site": "crunchyroll",
         "name": "Crunchyroll",
-        "region": "全球/日本",
+        "region": "全球",
         "url": "https://www.crunchyroll.com/series/GT00361955/"
       },
       {
         "site": "prime",
         "name": "Prime Video",
-        "region": "全球/日本",
+        "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HFZQ8MTS"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0316400"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/11-76"
       }
     ]
   },
@@ -7291,6 +7648,12 @@
         "url": "https://www.crunchyroll.com/series/GT00378122/"
       },
       {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/82948025"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -9100,6 +9463,12 @@
         "url": "https://www.viu.com/ott/hk/zh-hk/vod/3042355/"
       },
       {
+        "site": "muse_hk",
+        "name": "木棉花 YouTube",
+        "region": "港澳",
+        "url": "https://www.youtube.com/playlist?list=PLuxqoToY7UciYddq_6KTqjKICb9r_kE95"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -9233,6 +9602,12 @@
         "name": "Viu",
         "region": "港澳",
         "url": "https://www.viu.com/ott/hk/zh-hk/vod/3029388/"
+      },
+      {
+        "site": "muse_hk",
+        "name": "木棉花 YouTube",
+        "region": "港澳",
+        "url": "https://www.youtube.com/playlist?list=PLNdRGn9V_wbM"
       },
       {
         "site": "unext",
@@ -11299,6 +11674,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GWCMYF8L"
       },
       {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/82811196"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -12246,6 +12627,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVJJB7BK"
       },
       {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/83143766"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -12441,7 +12828,7 @@
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
-        "url": "https://www.youtube.com/playlist?list=PLuxqoToY7UchZ2QzsPQN831Kzq4Ck5mup"
+        "url": "https://www.youtube.com/show/VLPLNcOPw2zFGIk?season=4&sbp=CgE0GgBAAUoNUFNmeU4zc2FTTXNnZw%253D%253D"
       },
       {
         "site": "nicovideo",
@@ -13872,6 +14259,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FMKQ9QBZ"
       },
       {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/82653165"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -14542,6 +14935,20 @@
       "愛情",
       "日常",
       "校園"
+    ],
+    "streamings": [
+      {
+        "site": "danime",
+        "name": "d動畫商城",
+        "region": "日本",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29455"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0329051"
+      }
     ]
   },
   {
@@ -19599,6 +20006,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FSMMC7P1"
       },
       {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/83143829"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -20026,13 +20439,13 @@
         "site": "ani_one",
         "name": "Ani-One YouTube",
         "region": "亞洲",
-        "url": "https://www.youtube.com/show/VLPLH_WxmyAaiD4?season=1&sbp=CgExGgBAAUoNUFNlSWxzaWYxZHJ6cw%253D%253D"
+        "url": "https://www.youtube.com/playlist?list=PLG373n3W-VTI"
       },
       {
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "亞洲",
-        "url": "https://www.youtube.com/show/VLPLOG2iuz68qDk?season=1&sbp=CgExGgBAAUoNUFNSaVNxbU50M0ZnWQ%253D%253D"
+        "url": "https://www.youtube.com/playlist?list=PLZr2Bu2fwVK8"
       },
       {
         "site": "netflix",
@@ -20416,13 +20829,13 @@
         "site": "ani_one",
         "name": "Ani-One YouTube",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLC18xlbCdwtRBg1e_l8hZxxGPIT9V-jcL"
+        "url": "https://www.youtube.com/playlist?list=PLGKGDxP5MEOY"
       },
       {
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjBFTyOmpLiobwouSY2fCJM"
+        "url": "https://www.youtube.com/playlist?list=PLUBFmQtOe-Bg"
       },
       {
         "site": "prime",
@@ -26649,6 +27062,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27779"
+      },
+      {
+        "site": "bilibili",
+        "name": "Bilibili",
+        "region": "中國",
+        "url": "https://www.bilibili.com/bangumi/media/md480140444/"
       }
     ]
   },
@@ -28480,6 +28899,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27594"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/194-47"
       }
     ]
   },
@@ -36067,6 +36492,12 @@
         "url": "https://www.crunchyroll.com/series/G69PXP1EY/"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0D4JCRPRK"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -37402,6 +37833,25 @@
     ]
   },
   {
+    "id": "anilist-152184",
+    "titleZh": "여신강림",
+    "titleEn": "True Beauty",
+    "titleJa": "여신강림",
+    "coverImageGamer": "",
+    "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx152184-JnfzbmDYysqJ.png",
+    "startDate": {
+      "year": 2024,
+      "month": 8,
+      "day": 8
+    },
+    "yearSeason": "2024 夏",
+    "genres": [
+      "劇情",
+      "愛情",
+      "校園"
+    ]
+  },
+  {
     "id": "anilist-153288",
     "titleZh": "怪獸 8 號",
     "titleEn": "Kaiju No. 8",
@@ -37430,13 +37880,13 @@
         "site": "ani_one",
         "name": "Ani-One YouTube",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLC18xlbCdwtQCkDYNQJpV5LLelEpkPkrF"
+        "url": "https://www.youtube.com/playlist?list=PLAIHlvEKLo-8"
       },
       {
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "亞洲",
-        "url": "https://www.youtube.com/playlist?list=PLxSscENEp7JjuZzkRdh_qKWYuEk26B1Ib"
+        "url": "https://www.youtube.com/playlist?list=PLczTP7-TApUw"
       },
       {
         "site": "netflix",
@@ -37707,6 +38157,12 @@
         "name": "Disney+",
         "region": "全球",
         "url": "https://www.disneyplus.com/series/view/18Gmg8yEPTIG"
+      },
+      {
+        "site": "crunchyroll",
+        "name": "Crunchyroll",
+        "region": "全球",
+        "url": "https://www.crunchyroll.com/series/G3KHEVDPE/"
       },
       {
         "site": "nicovideo",
@@ -38020,6 +38476,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28459"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/168-86"
       },
       {
         "site": "bilibili",
@@ -39585,6 +40047,18 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0100087"
+      },
+      {
+        "site": "danime",
+        "name": "d動畫商城",
+        "region": "日本",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29447"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/143-86"
       }
     ]
   },
@@ -42349,7 +42823,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PL12UaAf_xzfq1-0xiyc0A3aWGv8g6Sg_3"
+        "url": "https://www.youtube.com/show/VLPLbf6FU7XBizI?season=1&sbp=CgExGgBAAUoNUFNmNnNLWmJUcG4zaw%253D%253D"
       },
       {
         "site": "gamer",
@@ -51522,6 +51996,12 @@
         "url": "https://video.unext.jp/title/SID0080316"
       },
       {
+        "site": "danime",
+        "name": "d動畫商城",
+        "region": "日本",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29427"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -59476,6 +59956,12 @@
         "url": "https://www.netflix.com/title/81909544"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GHP58KHF"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -59955,6 +60441,12 @@
         "url": "https://video.unext.jp/title/SID0099619"
       },
       {
+        "site": "danime",
+        "name": "d動畫商城",
+        "region": "日本",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29454"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -60224,6 +60716,12 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://ani.gamer.com.tw/animeRef.php?sn=113532"
+      },
+      {
+        "site": "ani_one",
+        "name": "Ani-One YouTube",
+        "region": "亞洲",
+        "url": "https://www.youtube.com/watch?v=Qd3WjHNKt4c&list=PLXRz9GGqYi3k"
       },
       {
         "site": "prime",
@@ -61755,6 +62253,12 @@
         "name": "Disney+",
         "region": "全球",
         "url": "https://www.disneyplus.com/series/view/3AHbeFV7Lqvn"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0DW7C3X34"
       },
       {
         "site": "unext",
@@ -65324,6 +65828,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25216"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/512-5"
       },
       {
         "site": "bilibili",
@@ -69813,7 +70323,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PL12UaAf_xzfp0f8RDbNihOUa460MOzmUJ"
+        "url": "https://www.youtube.com/show/VLPLC2eWg7MNDh8?season=1&sbp=CgExGgBAAUoNUFNFMk5RRG9EcEx3UQ%253D%253D"
       },
       {
         "site": "gamer",
@@ -69831,7 +70341,7 @@
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
-        "url": "https://www.youtube.com/playlist?list=PLuxqoToY7UchEoeVKVw5mvHfuazuvC9P0"
+        "url": "https://www.youtube.com/show/VLPLSivcN7-Xk0E?season=1&sbp=CgExGgBAAUoNUFNFOWdNbU54Y2hkSQ%253D%253D"
       },
       {
         "site": "nicovideo",
@@ -72480,6 +72990,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24606"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/168-28"
       },
       {
         "site": "bilibili",
@@ -75863,7 +76379,7 @@
   },
   {
     "id": "anilist-3786",
-    "titleZh": "新・福音戰士劇場版：終",
+    "titleZh": "新世紀福音戰士新劇場版：終",
     "titleEn": "Evangelion: 3.0+1.0 Thrice Upon a Time",
     "titleJa": "シン・エヴァンゲリオン劇場版:||",
     "coverImageGamer": "",
@@ -75889,6 +76405,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CH4WMBGD"
+      },
+      {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/83163001"
       },
       {
         "site": "nicovideo",
@@ -79043,6 +79565,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24253"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-151"
       },
       {
         "site": "bilibili",
@@ -82996,6 +83524,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23863"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/168-27"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -85642,12 +86176,6 @@
         "name": "ABEMA",
         "region": "日本",
         "url": "https://abema.tv/video/title/25-173"
-      },
-      {
-        "site": "bilibili",
-        "name": "Bilibili",
-        "region": "中國",
-        "url": "https://www.bilibili.com/bangumi/media/md28230042/"
       }
     ]
   },
@@ -92318,6 +92846,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22856"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-141"
       }
     ]
   },
@@ -93066,6 +93600,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22680"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/168-26"
       },
       {
         "site": "bilibili",
@@ -94248,7 +94788,7 @@
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
-        "url": "https://www.youtube.com/playlist?list=PLuxqoToY7Ucj4_itc5wTKcY77e05o80fR"
+        "url": "https://www.youtube.com/show/VLPLNcOPw2zFGIk?season=3&sbp=CgEzGgBAAUoNUFNCNHI1VzhWVDRQUQ%253D%253D"
       },
       {
         "site": "nicovideo",
@@ -95717,6 +96257,12 @@
       "超能力"
     ],
     "streamings": [
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HKXQ7CW1"
+      },
       {
         "site": "unext",
         "name": "U-NEXT",
@@ -108544,6 +109090,12 @@
     ],
     "streamings": [
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HRHMJRMM"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -111292,6 +111844,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21643"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-141"
       }
     ]
   },
@@ -123927,6 +124485,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26803"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-108"
       }
     ]
   },
@@ -129978,6 +130542,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20206"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-141"
       }
     ]
   },
@@ -130770,6 +131340,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20096"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-31"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -131488,7 +132064,7 @@
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
-        "url": "https://www.youtube.com/playlist?list=PLuxqoToY7UchqREfV0egqU7qhP0p5SaDU"
+        "url": "https://www.youtube.com/show/VLPLNcOPw2zFGIk?season=2&sbp=CgEyGgBAAUoNUFNQY29uUGdudXh2SQ%253D%253D"
       },
       {
         "site": "nicovideo",
@@ -134638,6 +135214,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11495"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/143-61"
       }
     ]
   },
@@ -141294,6 +141876,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21419"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-30"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -141669,6 +142257,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11152"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/35-23hpsu-ukknh"
       }
     ]
   },
@@ -141714,6 +142308,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11117"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-34"
       }
     ]
   },
@@ -143085,7 +143685,7 @@
     "titleZh": "KILL la KILL",
     "titleEn": "Kill la Kill",
     "titleJa": "キルラキル",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/58/0000061658.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b18679-lbkq7iYESoFW.png",
     "startDate": {
       "year": 2013,
@@ -143100,6 +143700,12 @@
       "超能力"
     ],
     "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台灣",
+        "url": "https://ani.gamer.com.tw/animeVideo.php?sn=18372"
+      },
       {
         "site": "nicovideo",
         "name": "NicoNico",
@@ -144230,7 +144836,7 @@
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
-        "url": "https://www.youtube.com/playlist?list=PLuxqoToY7UciMuD4mAAPoWJ2G4NAHfKA2"
+        "url": "https://www.youtube.com/show/VLPLNcOPw2zFGIk?season=1&sbp=CgExGgBAAUoNUFNLY1RYVkZGRkxlNA%253D%253D"
       },
       {
         "site": "nicovideo",
@@ -146735,6 +147341,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20154"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-141"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -148141,6 +148753,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22831"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-66"
       }
     ]
   },
@@ -150629,6 +151247,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21422"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-6iuxkuhubgj"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -151992,7 +152616,7 @@
   },
   {
     "id": "anilist-3785",
-    "titleZh": "新世紀福音戰士劇場版：Q",
+    "titleZh": "福音戰士新劇場版：Q",
     "titleEn": "Evangelion: 3.0 You Can (Not) Redo",
     "titleJa": "ヱヴァンゲリヲン新劇場版:Q",
     "coverImageGamer": "",
@@ -152018,6 +152642,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DWSL3R7V"
+      },
+      {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/70297628"
       },
       {
         "site": "nicovideo",
@@ -155968,6 +156598,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20282"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/13-44"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -157238,6 +157874,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20282"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/13-44"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -157667,6 +158309,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20153"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-141"
       },
       {
         "site": "bilibili",
@@ -161493,6 +162141,12 @@
         "url": "https://ani.gamer.com.tw/animeVideo.php?sn=4376"
       },
       {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/70228176"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -163510,6 +164164,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25129"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/168-37"
       }
     ]
   },
@@ -163839,6 +164499,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22501"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/5-8"
       }
     ]
   },
@@ -165558,6 +166224,12 @@
         "name": "NicoNico",
         "region": "日本",
         "url": "https://ch.nicovideo.jp/ch246"
+      },
+      {
+        "site": "danime",
+        "name": "d動畫商城",
+        "region": "日本",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29424"
       }
     ]
   },
@@ -168227,6 +168899,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11041"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-33"
       }
     ]
   },

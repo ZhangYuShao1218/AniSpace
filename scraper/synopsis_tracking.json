@@ -19470,9 +19470,9 @@
     "en": true
   },
   "anilist-199590": {
-    "zh": false,
-    "ja": false,
-    "en": false
+    "zh": true,
+    "ja": true,
+    "en": true
   },
   "anilist-209221": {
     "zh": true,
@@ -19540,9 +19540,9 @@
     "en": false
   },
   "anilist-217433": {
-    "zh": false,
-    "ja": false,
-    "en": false
+    "zh": true,
+    "ja": true,
+    "en": true
   },
   "anilist-215695": {
     "zh": false,
@@ -19590,9 +19590,9 @@
     "en": true
   },
   "anilist-206798": {
-    "zh": false,
-    "ja": false,
-    "en": false
+    "zh": true,
+    "ja": true,
+    "en": true
   },
   "anilist-183692": {
     "zh": false,
@@ -19620,14 +19620,14 @@
     "en": true
   },
   "anilist-209980": {
-    "zh": false,
-    "ja": false,
-    "en": false
+    "zh": true,
+    "ja": true,
+    "en": true
   },
   "anilist-219548": {
-    "zh": false,
-    "ja": false,
-    "en": false
+    "zh": true,
+    "ja": true,
+    "en": true
   },
   "anilist-17641": {
     "zh": false,
@@ -20055,9 +20055,9 @@
     "en": true
   },
   "anilist-217011": {
-    "zh": false,
-    "ja": false,
-    "en": false
+    "zh": true,
+    "ja": true,
+    "en": true
   },
   "anilist-195448": {
     "zh": false,
@@ -20070,6 +20070,21 @@
     "en": true
   },
   "anilist-206874": {
+    "zh": false,
+    "ja": false,
+    "en": false
+  },
+  "anilist-210309": {
+    "zh": false,
+    "ja": false,
+    "en": false
+  },
+  "anilist-218039": {
+    "zh": false,
+    "ja": false,
+    "en": false
+  },
+  "anilist-152184": {
     "zh": false,
     "ja": false,
     "en": false

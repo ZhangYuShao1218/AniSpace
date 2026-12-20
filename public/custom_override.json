@@ -5697,7 +5697,6 @@
     "source": "ai"
   },
   "anilist-169579": {
-    "titleZh": "世界頂尖的暗殺者轉生為異世界貴族 第二季",
     "source": "ai"
   },
   "anilist-171630": {
@@ -5751,7 +5750,8 @@
     "source": "ai"
   },
   "anilist-216624": {
-    "source": "ai"
+    "source": "gamer",
+    "titleZh": "SSS 級死而復生的獵人"
   },
   "anilist-210073": {
     "titleZh": "黃金神威 最終章 暴走列車篇",
@@ -5773,7 +5773,8 @@
   },
   "anilist-210199": {
     "titleZh": "殺手寓言 第二季",
-    "source": "ai"
+    "source": "ai",
+    "bangumiDataTitle": "ザ・ファブル(第2期)"
   },
   "anilist-213052": {
     "source": "ai"
@@ -5782,7 +5783,6 @@
     "source": "ai"
   },
   "anilist-213877": {
-    "titleZh": "蝙蝠 MURCIELAGO",
     "source": "ai"
   },
   "anilist-202282": {
@@ -5871,7 +5871,6 @@
     "source": "gamer"
   },
   "anilist-206798": {
-    "titleZh": "同居的劍聖女師父太可愛了，每天都很幸福",
     "source": "ai"
   },
   "anilist-183692": {
@@ -5879,8 +5878,8 @@
     "source": "ai"
   },
   "anilist-204747": {
-    "titleZh": "一拳超人 第三季 第2季度",
-    "source": "ai"
+    "source": "ai",
+    "bangumiDataTitle": "ワンパンマン(第3期第2クール)"
   },
   "anilist-190244": {
     "titleZh": "約會大作戰 F Last Date",
@@ -5895,8 +5894,7 @@
   },
   "anilist-183960": {
     "source": "ai",
-    "bangumiDataTitle": "異世界マンチキン －HP1のままで最強最速ダンジョン攻略－",
-    "titleZh": "異世界 Munchkin ―維持 HP1 的最強最速地下城攻略―"
+    "bangumiDataTitle": "異世界マンチキン －HP1のままで最強最速ダンジョン攻略－"
   },
   "anilist-181951": {
     "titleZh": "狼與香辛料 MERCHANT MEETS THE WISE WOLF 第二季",
@@ -5923,7 +5921,15 @@
     "source": "ai"
   },
   "anilist-210309": {
-    "titleZh": "CHERRY AND VIRGIN",
+    "titleZh": "處男與處女",
     "source": "ai"
+  },
+  "anilist-209980": {
+    "bangumiDataTitle": "異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～ 2nd Season",
+    "titleZh": "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～S2",
+    "source": "gamer"
+  },
+  "anilist-217011": {
+    "bangumiDataTitle": "猫と竜(第2期)"
   }
 }

@@ -1,11 +1,11 @@
 =====================================
 AniSpace 每日任務完整執行 Log
-執行時間: 2026/12/20 下午4:47:35
+執行時間: 2026/12/21 下午5:47:19
 =====================================
 
 🚀 開始執行 AniSpace 完整每日自動化排程...
 
-▶ [下午4:47:35] 執行步驟: 1. 爬取最新動畫與洗滌 (anime_crawler)
+▶ [下午5:47:19] 執行步驟: 1. 爬取最新動畫與洗滌 (anime_crawler)
 -------------------------------------
 📦 正在下載 bangumi-data 字典檔...
 💾 已將 bangumi-data 完整字典檔寫入本地: /home/runner/work/AniSpace/AniSpace/public/bangumi_data.json
@@ -218,25 +218,20 @@ AniSpace 每日任務完整執行 Log
 🔍 正在爬取: 2027 年 WINTER 季 (Limit: 60)...
 🚀 取得 60 部動畫資料，進行本地超高速清洗...
 
-🤖 發現 4 部近期動畫缺乏翻譯，開始呼叫 Gemini AI...
-✅ AI 翻譯完成，更新了 1 筆資料至 custom_override.json
+🤖 發現 5 部近期動畫缺乏翻譯，開始呼叫 Gemini AI...
 ✅ 已將所有動畫是否有對應 bangumi_data 資料之紀錄 (3841 筆) 寫入額外 JSON: public/bangumi_mapping_record.json
 
-⚡ 啟動本地程式化標題正規化對照引擎：針對 439 部無對應動畫，開始進行極速正規化比對...
-⚡ [正規化對照命中] [anilist-210199] "ザ・ファブル 第2期" ➜ 字典:"ザ・ファブル(第2期)" (BGM ID: 639020)
-⚡ [正規化對照命中] [anilist-204747] "ワンパンマン 第3期第2クール" ➜ 字典:"ワンパンマン(第3期第2クール)" (BGM ID: 618527)
-⚡ [正規化對照命中] [anilist-209980] "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season" ➜ 字典:"異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～ 2nd Season" (BGM ID: 638290)
-⚡ [正規化對照命中] [anilist-217011] "猫と竜 第2期" ➜ 字典:"猫と竜(第2期)" (BGM ID: 703539)
-✨ 本地程式化正規化對照執行完畢！共成功對齊 4 部動畫 (耗時近乎 0 秒，零 Token 消耗)！
+⚡ 啟動本地程式化標題正規化對照引擎：針對 435 部無對應動畫，開始進行極速正規化比對...
+✨ 本地程式化正規化對照執行完畢！共成功對齊 0 部動畫 (耗時近乎 0 秒，零 Token 消耗)！
 
-✅ 已將標題正規化對應成功的 4 筆結果寫入 custom_override.json 的 bangumiDataTitle 欄位中！
-🔄 [bangumiDataTitle 匯入翻譯] [anilist-204747] "一拳超人 第三季 第2季度" ➜ "一拳超人 第三季 第2部分"
-🔄 [bangumiDataTitle 匯入翻譯] [anilist-209980] "在異世界獲得超強能力的我，在現實世界照樣無敵 第二季" ➜ "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季"
-🔄 [bangumiDataTitle 匯入翻譯] [anilist-183960] "異世界 Munchkin ―維持 HP1 的最強最速地下城攻略―" ➜ "異世界小白玩家 －用 HP1 展開最強最快的迷宮攻略－"
+🔄 [bangumiDataTitle 匯入翻譯] [anilist-204747] "ワンパンマン 第3期第2クール" ➜ "一拳超人 第三季 第2部分"
+🔄 [bangumiDataTitle 匯入翻譯] [anilist-209980] "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～S2" ➜ "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季"
+🔄 [bangumiDataTitle 匯入翻譯] [anilist-183960] "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―" ➜ "異世界小白玩家 －用 HP1 展開最強最快的迷宮攻略－"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-217011] "貓與龍 第2季" ➜ "貓與龍 第二季"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-214055] "虎鶇-TSUGUMI PROJECT-" ➜ "虎鶇 -TSUGUMI PROJECT-"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-213657] "夜櫻家大作戰 第二季 後篇" ➜ "夜櫻家大作戰 第二季 第2部分"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-178972] "GROTESQQQUE-怪誕-" ➜ "GROTESQQQUE -怪異-"
+🔄 [bangumiDataTitle 匯入翻譯] [anilist-171099] "孤獨搖滾！ Re:Re:" ➜ "劇場總集篇 孤獨搖滾！Re: Re:"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-133124] "劇場版 Free!–the Final Stroke– 後編" ➜ "劇場版 Free! 男子游泳部 -the Final Stroke- 後篇"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-131681] "進擊的巨人 The Final Season 後篇" ➜ "進擊的巨人 Final Season"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-107203] "劇場版 Free!–the Final Stroke– 前編" ➜ "劇場版 Free! 男子游泳部 -the Final Stroke- 前篇"
@@ -263,71 +258,42 @@ AniSpace 每日任務完整執行 Log
 
 🔍 開始執行增量式動畫瘋網址洗滌與快取檢查...
 📦 成功載入 bangumi-data 字典，映射 1721 筆 AniList ID 及 1803 筆 100% 精確日文標題。
-📦【動畫瘋洗滌檢驗】偵測到 19 筆尚未正確綁定為動畫瘋播放連結的項目，啟動溫和單線程平穩檢閱洗滌（間隔 1 秒，防封鎖）...
-✏️ [繁中標題校正] 進入百科頁面第一件事，將繁體中文翻譯同步為巴哈百科官方標題 (僅寫入 custom_override.json，不覆蓋 anime_data.json): "SSS級死而復生的獵人" ➜ "SSS 級死而復生的獵人"
-✏️ [繁中標題校正] 進入百科頁面第一件事，將繁體中文翻譯同步為巴哈百科官方標題 (僅寫入 custom_override.json，不覆蓋 anime_data.json): "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季" ➜ "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～S2"
-⏳ 洗滌進度: 19 / 19 (本次成功轉換: 1)
-✅ 動畫瘋網址洗滌完成！本次新成功洗滌 1 筆作品。
+📦【動畫瘋洗滌檢驗】偵測到 18 筆尚未正確綁定為動畫瘋播放連結的項目，啟動溫和單線程平穩檢閱洗滌（間隔 1 秒，防封鎖）...
+⏳ 洗滌進度: 18 / 18 (本次成功轉換: 0)
+✅ 動畫瘋網址洗滌完成！本次新成功洗滌 0 筆作品。
 ✅ 已將 3841 筆 Bangumi 字典對應紀錄與回填統計寫入 public/bangumi_mapping_record.json！
 
 =====================================
 📋 本次爬蟲執行結果總結：
-【動畫爬蟲】完成。本次實際抓取 3540 筆，經 ID 比對合併後資料庫共 3841 筆，新增資料 1 筆，AI 翻譯 1 筆。
+【動畫爬蟲】完成。本次實際抓取 3540 筆，經 ID 比對合併後資料庫共 3841 筆，新增資料 0 筆，AI 翻譯 0 筆。
 📈 Bangumi 字典對應與授權回填：共 3406 部動畫成功對照字典並無條件整合去重播放授權！
-🌟 新增動畫：
-- 여신강림
-🤖 AI 翻譯動畫：
-- 處男與處女
-⚡ 本地程式化標題正規化自動配對成功 (4 部)：
-- [anilist-210199] "ザ・ファブル 第2期" ➜ 字典標題 "ザ・ファブル(第2期)" (BGM ID: 639020)
-- [anilist-204747] "ワンパンマン 第3期第2クール" ➜ 字典標題 "ワンパンマン(第3期第2クール)" (BGM ID: 618527)
-- [anilist-209980] "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season" ➜ 字典標題 "異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～ 2nd Season" (BGM ID: 638290)
-- [anilist-217011] "猫と竜 第2期" ➜ 字典標題 "猫と竜(第2期)" (BGM ID: 703539)
-🛡️ 洗滌成功的動畫 (共 1 部)：
-- 《KILL la KILL》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=61658
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=18372
-🎉 新增對應 bangumi_data 的動畫清單 (共 18 部)：
-- 《世界頂尖的暗殺者轉生為異世界貴族 Season2》 ➜ 成功對應至字典：世界最高の暗殺者、異世界貴族に転生する Season 2 (BGM ID: 456077)
-- 《坂本日常 第二季》 ➜ 成功對應至字典：SAKAMOTO DAYS 第2期 (BGM ID: 616760)
-- 《婚姻劇毒 第二季》 ➜ 成功對應至字典：マリッジトキシン 第2期 (BGM ID: 664921)
-- 《我的可愛對黑巖目高不管用 第二季》 ➜ 成功對應至字典：黒岩メダカに私の可愛いが通じない Season2 (BGM ID: 547036)
-- 《歷史之眼》 ➜ 成功對應至字典：ヒストリエ (BGM ID: 619074)
-- 《SSS級死而復生的獵人》 ➜ 成功對應至字典：死して生きるSSS級ハンター (BGM ID: 700399)
-- 《祝福 BLESS》 ➜ 成功對應至字典：ブレス (BGM ID: 633697)
-- 《殺手寓言 第二季》 ➜ 成功對應至字典：ザ・ファブル(第2期) (BGM ID: 639020)
-- 《蝙蝠殺手》 ➜ 成功對應至字典：ムルシエラゴ (BGM ID: 665415)
-- 《風之繼承者》 ➜ 成功對應至字典：風を継ぐもの (BGM ID: 584910)
-- 《茉莉花官吏傳》 ➜ 成功對應至字典：茉莉花官吏伝 (BGM ID: 590392)
-- 《メラ×デス 死神と僕の異常な戀》 ➜ 成功對應至字典：メラ×デス 死神と僕の異常な恋 (BGM ID: 708167)
-- 《與可愛劍聖女師傅的幸福同居生活》 ➜ 成功對應至字典：同居している剣聖の女師匠が可愛すぎて毎日幸せです (BGM ID: 622045)
-- 《一拳超人 第三季 第2季度》 ➜ 成功對應至字典：ワンパンマン(第3期第2クール) (BGM ID: 618527)
-- 《在異世界獲得超強能力的我，在現實世界照樣無敵 第二季》 ➜ 成功對應至字典：異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～ 2nd Season (BGM ID: 638290)
-- 《魂環》 ➜ 成功對應至字典：スピリットサークル (BGM ID: 718694)
-- 《貓與龍 第2季》 ➜ 成功對應至字典：猫と竜(第2期) (BGM ID: 703539)
-- 《BanG Dream! Ave Mujica》 ➜ 成功對應至字典：BanG Dream! Ave Mujica prima aurora (BGM ID: 578262)
 🔗 未對應 bangumi_data 動畫數量：435 部 (完整清單已隨信附帶)
 =====================================
 
 🔄 正在建構全系列關聯圖 (Franchise Graph)...
-✅ 建構完成！共整理出 1882 個系列，更新了 2192 筆 Metadata 關聯檔案。
+✅ 建構完成！共整理出 1882 個系列，更新了 2193 筆 Metadata 關聯檔案。
 
 ✨ 抓取與清洗完成！極速處理完畢。共 3841 筆資料已儲存至 /home/runner/work/AniSpace/AniSpace/public/anime_data.json
 ⚠️ Gemini API 請求遇到暫時性忙碌 (Attempt 1/5)，等待 5 秒後重試...
 ⚠️ Gemini API 請求遇到暫時性忙碌 (Attempt 2/5)，等待 5 秒後重試...
+⚠️ Gemini API 請求遇到暫時性忙碌 (Attempt 3/5)，等待 5 秒後重試...
+⚠️ Gemini API 請求遇到暫時性忙碌 (Attempt 4/5)，等待 5 秒後重試...
+❌ AI 翻譯失敗: ApiError: {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
+    at throwErrorIfNotOK (file:///home/runner/work/AniSpace/AniSpace/node_modules/@google/genai/dist/node/index.mjs:13651:30)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async file:///home/runner/work/AniSpace/AniSpace/node_modules/@google/genai/dist/node/index.mjs:13351:13
+    at async Models.generateContent (file:///home/runner/work/AniSpace/AniSpace/node_modules/@google/genai/dist/node/index.mjs:14759:24)
+    at async main (file:///home/runner/work/AniSpace/AniSpace/scraper/anime_crawler.js:521:22) {
+  status: 503
+}
 
 ✅ 步驟 [1. 爬取最新動畫與洗滌 (anime_crawler)] 執行成功完成。
 
-▶ [下午5:00:55] 執行步驟: 2. 後處理比對與 Override 清理 (post_process)
+▶ [下午5:59:12] 執行步驟: 2. 後處理比對與 Override 清理 (post_process)
 -------------------------------------
-[Diff] 發現更官方譯名 anilist-169579: 舊譯名 "世界頂尖的暗殺者轉生為異世界貴族 第二季" ➜ 新譯名 "世界頂尖的暗殺者轉生為異世界貴族 Season2"，清除過時的 Override: "世界頂尖的暗殺者轉生為異世界貴族 第二季"
-[Diff] 發現更官方譯名 anilist-213877: 舊譯名 "蝙蝠 MURCIELAGO" ➜ 新譯名 "蝙蝠殺手"，清除過時的 Override: "蝙蝠 MURCIELAGO"
-[Diff] 發現更官方譯名 anilist-206798: 舊譯名 "同居的劍聖女師父太可愛了，每天都很幸福" ➜ 新譯名 "與可愛劍聖女師傅的幸福同居生活"，清除過時的 Override: "同居的劍聖女師父太可愛了，每天都很幸福"
-[Diff] 發現更官方譯名 anilist-204747: 舊譯名 "一拳超人 第三季 第2季度" ➜ 新譯名 "一拳超人 第三季 第2部分"，清除過時的 Override: "一拳超人 第三季 第2季度"
-[Diff] 發現更官方譯名 anilist-183960: 舊譯名 "異世界玩家 ー用HP1進行最強最快的迷宮攻略ー" ➜ 新譯名 "異世界小白玩家 －用 HP1 展開最強最快的迷宮攻略－"，清除過時的 Override: "異世界 Munchkin ―維持 HP1 的最強最速地下城攻略―"
-Updated custom_override.json based on translation diffs.
+No relevant translation changes detected.
 Overwrote anime_data_old.json with latest data.
-Created daily backup: anime_data_backup_20261220.json
+Created daily backup: anime_data_backup_20261221.json
 Deleted old backup: anime_data_backup_20260718.json
 Deleted old backup: anime_data_backup_20260719.json
 Deleted old backup: anime_data_backup_20260720.json
@@ -475,18 +441,19 @@ Deleted old backup: anime_data_backup_20261210.json
 Deleted old backup: anime_data_backup_20261211.json
 Deleted old backup: anime_data_backup_20261212.json
 Deleted old backup: anime_data_backup_20261213.json
-Updated dataVersion in package.json and public/data_version.json to: 00254 (254)
+Deleted old backup: anime_data_backup_20261214.json
+Updated dataVersion in package.json and public/data_version.json to: 00255 (255)
 
 ✅ 步驟 [2. 後處理比對與 Override 清理 (post_process)] 執行成功完成。
 
-▶ [下午5:00:55] 執行步驟: 3. 劇情簡介多國語系抓取與 AI 翻譯 (fetch_synopsis)
+▶ [下午5:59:12] 執行步驟: 3. 劇情簡介多國語系抓取與 AI 翻譯 (fetch_synopsis)
 -------------------------------------
 📥 [anilist-169579] 已加入批次佇列: 世界頂尖的暗殺者轉生為異世界貴族 Season2 (佇列: 1/10)
 📥 [anilist-204363] 已加入批次佇列: 坂本日常 第二季 (佇列: 2/10)
 📥 [anilist-213752] 已加入批次佇列: 婚姻劇毒 第二季 (佇列: 3/10)
 📥 [anilist-188892] 已加入批次佇列: 我的可愛對黑巖目高不管用 第二季 (佇列: 4/10)
 📥 [anilist-205130] 已加入批次佇列: 歷史之眼 (佇列: 5/10)
-📥 [anilist-216624] 已加入批次佇列: SSS級死而復生的獵人 (佇列: 6/10)
+📥 [anilist-216624] 已加入批次佇列: SSS 級死而復生的獵人 (佇列: 6/10)
 📥 [anilist-208766] 已加入批次佇列: 祝福 BLESS (佇列: 7/10)
 📥 [anilist-210199] 已加入批次佇列: 殺手寓言 第二季 (佇列: 8/10)
 📥 [anilist-213877] 已加入批次佇列: 蝙蝠殺手 (佇列: 9/10)
@@ -496,39 +463,24 @@ Updated dataVersion in package.json and public/data_version.json to: 00254 (254)
 ⚠️ AI 觸發頻率限制或發生錯誤，強制冷卻 60 秒後重試 (第 1/3 次)...
 ⚠️ AI 觸發頻率限制或發生錯誤，強制冷卻 60 秒後重試 (第 2/3 次)...
 ❌ AI 翻譯失敗，保留佇列等待下次重試...
-📥 [anilist-199590] 已加入批次佇列: 茉莉花官吏傳 (佇列: 1/10)
-📥 [anilist-217433] 已加入批次佇列: メラ×デス 死神と僕の異常な戀 (佇列: 2/10)
-📥 [anilist-206798] 已加入批次佇列: 與可愛劍聖女師傅的幸福同居生活 (佇列: 3/10)
-📥 [anilist-209980] 已加入批次佇列: 在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季 (佇列: 4/10)
-📥 [anilist-219548] 已加入批次佇列: 魂環 (佇列: 5/10)
-📥 [anilist-217011] 已加入批次佇列: 貓與龍 第二季 (佇列: 6/10)
 
-📦 準備進行 AI 翻譯 (批次: 6)...
-⚠️ AI 觸發頻率限制或發生錯誤，強制冷卻 60 秒後重試 (第 1/3 次)...
-✅ [anilist-199590] AI 翻譯完成: 茉莉花官吏傳
-✅ [anilist-217433] AI 翻譯完成: メラ×デス 死神と僕の異常な戀
-✅ [anilist-206798] AI 翻譯完成: 與可愛劍聖女師傅的幸福同居生活
-✅ [anilist-209980] AI 翻譯完成: 在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季
-✅ [anilist-219548] AI 翻譯完成: 魂環
-✅ [anilist-217011] AI 翻譯完成: 貓與龍 第二季
-
-🎉 Synopsis fetching complete. Processed 6 animes.
+🎉 Synopsis fetching complete. Processed 0 animes.
 
 📊 每日任務劇情簡介統計回報:
 - 當前動畫總數: 3841
 - 沒找到對應 bangumi_data 的數量: 435
 - 本次掃描發現對應資料為空的數量: 84
 - 有劇情簡介的動畫總數量: 3351
-- 本次新增 6 筆簡介
+- 本次新增 0 筆簡介
 AI Translation Error (Batch): {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
 
 ✅ 步驟 [3. 劇情簡介多國語系抓取與 AI 翻譯 (fetch_synopsis)] 執行成功完成。
 
-▶ [下午5:17:56] 執行步驟: 4. 蝦皮周邊比價監控與 AI 分析 (shopee_checker)
+▶ [下午6:03:36] 執行步驟: 4. 蝦皮周邊比價監控與 AI 分析 (shopee_checker)
 -------------------------------------
 ====================================
 啟動 Puppeteer 真實商品爬蟲系統...
-準備將 106 筆原始資料交由 Gemini AI 進行分析與篩選...
+準備將 102 筆原始資料交由 Gemini AI 進行分析與篩選...
 ✔️ 正常: MUSE 木棉花官方旗艦店
 ✔️ 正常: 曼迪傳播動漫館
 ✔️ 正常: eslite 誠品
@@ -540,75 +492,36 @@ Gemini AI 過濾失敗，將退回傳統過濾模式: {"error":{"code":503,"mess
 
 ✅ 步驟 [4. 蝦皮周邊比價監控與 AI 分析 (shopee_checker)] 執行成功完成。
 
-▶ [下午5:18:26] 執行步驟: 5. 每日總結 Email 寄送 (email_report)
+▶ [下午6:04:05] 執行步驟: 5. 每日總結 Email 寄送 (email_report)
 -------------------------------------
 
 =====================================
-📧 每日執行總結報告摘要 [v1.1.3 - (00254)] (同步印表)：
+📧 每日執行總結報告摘要 [v1.1.3 - (00255)] (同步印表)：
 📌 當前系統版本資訊
 ・應用程式版本號：v1.1.3
-・動畫資料庫版號：(00254)
+・動畫資料庫版號：(00255)
 -------------------------------------
 
-【動畫爬蟲】完成。本次實際抓取 3540 筆，經 ID 比對合併後資料庫共 3841 筆，新增資料 1 筆，AI 翻譯 1 筆。
+【動畫爬蟲】完成。本次實際抓取 3540 筆，經 ID 比對合併後資料庫共 3841 筆，新增資料 0 筆，AI 翻譯 0 筆。
 📈 Bangumi 字典對應與授權回填：共 3406 部動畫成功對照字典並無條件整合去重播放授權！
-🌟 新增動畫：
-- 여신강림
-🤖 AI 翻譯動畫：
-- 處男與處女
-⚡ 本地程式化標題正規化自動配對成功 (4 部)：
-- [anilist-210199] "ザ・ファブル 第2期" ➜ 字典標題 "ザ・ファブル(第2期)" (BGM ID: 639020)
-- [anilist-204747] "ワンパンマン 第3期第2クール" ➜ 字典標題 "ワンパンマン(第3期第2クール)" (BGM ID: 618527)
-- [anilist-209980] "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season" ➜ 字典標題 "異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～ 2nd Season" (BGM ID: 638290)
-- [anilist-217011] "猫と竜 第2期" ➜ 字典標題 "猫と竜(第2期)" (BGM ID: 703539)
-🛡️ 洗滌成功的動畫 (共 1 部)：
-- 《KILL la KILL》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=61658
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=18372
-🎉 新增對應 bangumi_data 的動畫清單 (共 18 部)：
-- 《世界頂尖的暗殺者轉生為異世界貴族 Season2》 ➜ 成功對應至字典：世界最高の暗殺者、異世界貴族に転生する Season 2 (BGM ID: 456077)
-- 《坂本日常 第二季》 ➜ 成功對應至字典：SAKAMOTO DAYS 第2期 (BGM ID: 616760)
-- 《婚姻劇毒 第二季》 ➜ 成功對應至字典：マリッジトキシン 第2期 (BGM ID: 664921)
-- 《我的可愛對黑巖目高不管用 第二季》 ➜ 成功對應至字典：黒岩メダカに私の可愛いが通じない Season2 (BGM ID: 547036)
-- 《歷史之眼》 ➜ 成功對應至字典：ヒストリエ (BGM ID: 619074)
-- 《SSS級死而復生的獵人》 ➜ 成功對應至字典：死して生きるSSS級ハンター (BGM ID: 700399)
-- 《祝福 BLESS》 ➜ 成功對應至字典：ブレス (BGM ID: 633697)
-- 《殺手寓言 第二季》 ➜ 成功對應至字典：ザ・ファブル(第2期) (BGM ID: 639020)
-- 《蝙蝠殺手》 ➜ 成功對應至字典：ムルシエラゴ (BGM ID: 665415)
-- 《風之繼承者》 ➜ 成功對應至字典：風を継ぐもの (BGM ID: 584910)
-- 《茉莉花官吏傳》 ➜ 成功對應至字典：茉莉花官吏伝 (BGM ID: 590392)
-- 《メラ×デス 死神と僕の異常な戀》 ➜ 成功對應至字典：メラ×デス 死神と僕の異常な恋 (BGM ID: 708167)
-- 《與可愛劍聖女師傅的幸福同居生活》 ➜ 成功對應至字典：同居している剣聖の女師匠が可愛すぎて毎日幸せです (BGM ID: 622045)
-- 《一拳超人 第三季 第2季度》 ➜ 成功對應至字典：ワンパンマン(第3期第2クール) (BGM ID: 618527)
-- 《在異世界獲得超強能力的我，在現實世界照樣無敵 第二季》 ➜ 成功對應至字典：異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～ 2nd Season (BGM ID: 638290)
-- 《魂環》 ➜ 成功對應至字典：スピリットサークル (BGM ID: 718694)
-- 《貓與龍 第2季》 ➜ 成功對應至字典：猫と竜(第2期) (BGM ID: 703539)
-- 《BanG Dream! Ave Mujica》 ➜ 成功對應至字典：BanG Dream! Ave Mujica prima aurora (BGM ID: 578262)
 🔗 未對應 bangumi_data 動畫數量：435 部 (完整清單已隨信附帶)
 
 【蝦皮推廣連結】完成。正常店鋪: 5，失效店鋪: 0
-【AI 商品圖】分析與過濾完畢，精選保留 106 項高價值商品。
+【AI 商品圖】分析與過濾完畢，精選保留 102 項高價值商品。
 
 
 
 【劇情簡介狀態】
 總計收錄: 3841 部動畫
 缺乏簡介: 488 部
-本日新增: 6 筆簡介
-新增清單：
-- [anilist-199590] 茉莉花官吏傳
-- [anilist-217433] メラ×デス 死神と僕の異常な戀
-- [anilist-206798] 與可愛劍聖女師傅的幸福同居生活
-- [anilist-209980] 在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季
-- [anilist-219548] 魂環
-- [anilist-217011] 貓與龍 第二季
+本日新增: 0 筆簡介
 =====================================
 
-✅ 成功寄送每日執行總結報告 Email！（已隨信附帶附件：daily_run_2026-12-20.log, unlinked_anime_list.md）
+✅ 成功寄送每日執行總結報告 Email！（已隨信附帶附件：daily_run_2026-12-21.log, unlinked_anime_list.md）
 
 ✅ 步驟 [5. 每日總結 Email 寄送 (email_report)] 執行成功完成。
 
-▶ [下午5:18:29] 執行步驟: 6. 自動更新網站地圖 (sitemap)
+▶ [下午6:04:06] 執行步驟: 6. 自動更新網站地圖 (sitemap)
 -------------------------------------
 Successfully generated sitemap.xml with 3845 URLs.
 

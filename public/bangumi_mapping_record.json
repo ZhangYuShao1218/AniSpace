@@ -199,7 +199,7 @@
   },
   "anilist-216624": {
     "id": "anilist-216624",
-    "titleZh": "SSS級死而復生的獵人",
+    "titleZh": "SSS 級死而復生的獵人",
     "titleJa": "死して生きるSSS級ハンター",
     "yearSeason": "2027 冬",
     "hasCorrespondingData": true,
@@ -661,7 +661,7 @@
   },
   "anilist-204747": {
     "id": "anilist-204747",
-    "titleZh": "一拳超人 第三季 第2季度",
+    "titleZh": "ワンパンマン 第3期第2クール",
     "titleJa": "ワンパンマン 第3期第2クール",
     "yearSeason": "2027 冬",
     "hasCorrespondingData": true,
@@ -705,7 +705,7 @@
   },
   "anilist-209980": {
     "id": "anilist-209980",
-    "titleZh": "在異世界獲得超強能力的我，在現實世界照樣無敵 第二季",
+    "titleZh": "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～S2",
     "titleJa": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
     "yearSeason": "2027 冬",
     "hasCorrespondingData": true,
@@ -727,7 +727,7 @@
   },
   "anilist-183960": {
     "id": "anilist-183960",
-    "titleZh": "異世界 Munchkin ―維持 HP1 的最強最速地下城攻略―",
+    "titleZh": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
     "titleJa": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
     "yearSeason": "2027 冬",
     "hasCorrespondingData": true,
@@ -7602,7 +7602,7 @@
   },
   "anilist-171099": {
     "id": "anilist-171099",
-    "titleZh": "劇場總集篇 孤獨搖滾！Re: Re:",
+    "titleZh": "孤獨搖滾！ Re:Re:",
     "titleJa": "ぼっち・ざ・ろっく！ Re:Re:",
     "yearSeason": "2024 夏",
     "hasCorrespondingData": true,
@@ -7632,6 +7632,17 @@
     "matchedBgmTitle": "映画 ギヴン 海へ",
     "bgmId": "452627",
     "streamingsCount": 3
+  },
+  "anilist-152184": {
+    "id": "anilist-152184",
+    "titleZh": "여신강림",
+    "titleJa": "여신강림",
+    "yearSeason": "2024 夏",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
   },
   "anilist-153288": {
     "id": "anilist-153288",
@@ -42238,16 +42249,5 @@
     "matchedBgmTitle": "メジャー 第1シリーズ",
     "bgmId": "2885",
     "streamingsCount": 5
-  },
-  "anilist-152184": {
-    "id": "anilist-152184",
-    "titleZh": "여신강림",
-    "titleJa": "여신강림",
-    "yearSeason": "2024 夏",
-    "hasCorrespondingData": false,
-    "matchedType": null,
-    "matchedBgmTitle": null,
-    "bgmId": null,
-    "streamingsCount": 0
   }
 }

@@ -390,6 +390,12 @@
     "yearSeason": "2024 夏"
   },
   {
+    "id": "anilist-152184",
+    "titleZh": "여신강림",
+    "titleJa": "여신강림",
+    "yearSeason": "2024 夏"
+  },
+  {
     "id": "anilist-146543",
     "titleZh": "大王饒命 第二季",
     "titleJa": "大王饶命 第二季",
@@ -2602,11 +2608,5 @@
     "titleZh": "御先祖賛江",
     "titleJa": "御先祖賛江",
     "yearSeason": "1998 秋"
-  },
-  {
-    "id": "anilist-152184",
-    "titleZh": "여신강림",
-    "titleJa": "여신강림",
-    "yearSeason": "2024 夏"
   }
 ]

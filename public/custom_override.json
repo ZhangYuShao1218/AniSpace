@@ -5693,7 +5693,6 @@
     "source": "gamer"
   },
   "anilist-189323": {
-    "titleZh": "香格里拉·開拓異境 第三季",
     "source": "ai"
   },
   "anilist-169579": {
@@ -5710,8 +5709,8 @@
     "source": "ai"
   },
   "anilist-197620": {
-    "titleZh": "隻狼：NO DEFEAT",
-    "source": "ai"
+    "titleZh": "《隻狼：永不擊敗》",
+    "source": "gamer"
   },
   "anilist-213752": {
     "source": "ai"
@@ -5724,7 +5723,6 @@
     "source": "ai"
   },
   "anilist-217070": {
-    "titleZh": "雖說是卑劣的惡女～雛宮蝶鼠易身傳～ 第二幕",
     "source": "ai"
   },
   "anilist-213360": {
@@ -5786,7 +5784,6 @@
     "source": "ai"
   },
   "anilist-202282": {
-    "titleZh": "迪士尼扭曲仙境 動畫版 第二季「Episode of Savanaclaw」",
     "source": "ai"
   },
   "anilist-213497": {
@@ -5900,7 +5897,6 @@
     "titleZh": "異世界Munchkin ―保持HP1的最強最速地下城攻略―"
   },
   "anilist-181951": {
-    "titleZh": "狼與香辛料 MERCHANT MEETS THE WISE WOLF 第二季",
     "source": "ai"
   },
   "anilist-122511": {
@@ -5908,7 +5904,6 @@
     "source": "gamer"
   },
   "anilist-195448": {
-    "titleZh": "〈物語〉系列 Off & Monster Season 業物語 火憐食人魔",
     "source": "ai"
   },
   "anilist-20842": {
@@ -5934,5 +5929,9 @@
   },
   "anilist-217011": {
     "bangumiDataTitle": "猫と竜(第2期)"
+  },
+  "anilist-177699": {
+    "titleZh": "攻殼機動隊 THE GHOST IN THE SHELL",
+    "source": "ai"
   }
 }

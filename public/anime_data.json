@@ -1,10 +1,10 @@
 [
   {
     "id": "anilist-177704",
-    "titleZh": "物理魔法使馬修 三魔對爭神覺者最終試驗篇",
+    "titleZh": "肌肉魔法使-MASHLE- 三魔對爭神覺者最終試驗篇",
     "titleEn": "MASHLE: MAGIC AND MUSCLES The Tri-Magicathlon Divine Visionary Final Exam Arc",
     "titleJa": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/20/0000139520.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-y10Nw7MUXCHD.jpg",
     "startDate": {
       "year": 2027,
@@ -17,14 +17,22 @@
       "喜劇",
       "奇幻",
       "超能力"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=139520"
+      }
     ]
   },
   {
     "id": "anilist-189323",
-    "titleZh": "香格里拉·開拓異境 第三季",
+    "titleZh": "香格里拉・開拓異境～糞作獵手挑戰神作～ 第三季",
     "titleEn": "Shangri-La Frontier Season 3",
     "titleJa": "シャングリラ・フロンティア 3rd season",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/37/0000144537.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg",
     "startDate": {
       "year": 2027,
@@ -38,6 +46,32 @@
       "喜劇",
       "奇幻",
       "科幻"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=144537"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/shangrilafrontier3"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328169"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/632-3"
+      }
     ]
   },
   {
@@ -112,6 +146,12 @@
         "name": "NicoNico",
         "region": "日本",
         "url": "https://ch.nicovideo.jp/sakamotodays2"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328209"
       }
     ]
   },
@@ -136,10 +176,10 @@
   },
   {
     "id": "anilist-197620",
-    "titleZh": "隻狼：NO DEFEAT",
+    "titleZh": "隻狼：永不擊敗",
     "titleEn": "Sekiro: No Defeat",
     "titleJa": "SEKIRO: NO DEFEAT",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/35/0000146835.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png",
     "startDate": {
       "year": 2027,
@@ -152,6 +192,14 @@
       "動作",
       "奇幻",
       "超自然"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=146835"
+      }
     ]
   },
   {
@@ -179,6 +227,12 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://acg.gamer.com.tw/acgDetail.php?s=152829"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/marriagetoxin-anime2"
       }
     ]
   },
@@ -199,6 +253,14 @@
       "喜劇",
       "愛情",
       "福利"
+    ],
+    "streamings": [
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-142"
+      }
     ]
   },
   {
@@ -269,12 +331,18 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0328206"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/115-143"
       }
     ]
   },
   {
     "id": "anilist-217070",
-    "titleZh": "雖說是卑劣的惡女～雛宮蝶鼠易身傳～ 第二幕",
+    "titleZh": "我是不才惡女～雛宮蝶鼠互換傳～ 第2部分",
     "titleEn": "Though I Am an Inept Villainess Cour 2",
     "titleJa": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
     "coverImageGamer": "",
@@ -314,6 +382,12 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://acg.gamer.com.tw/acgDetail.php?s=152631"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/12-29"
       }
     ]
   },
@@ -385,7 +459,7 @@
     "titleZh": "公主騎士的小白臉",
     "titleEn": "The Kept Man of the Princess Knight",
     "titleJa": "姫騎士様のヒモ",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/07/0000143807.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
     "startDate": {
       "year": 2027,
@@ -399,6 +473,26 @@
       "喜劇",
       "奇幻",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=143807"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/himehimo"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-349"
+      }
     ]
   },
   {
@@ -425,6 +519,24 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://acg.gamer.com.tw/acgDetail.php?s=149137"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/historie"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328205"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/593-19"
       }
     ]
   },
@@ -453,6 +565,12 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://acg.gamer.com.tw/acgDetail.php?s=154318"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/sss-revival"
       }
     ]
   },
@@ -480,7 +598,7 @@
     "titleZh": "祝福 BLESS",
     "titleEn": "",
     "titleJa": "ブレス",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/09/0000150209.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
     "startDate": {
       "year": 2027,
@@ -493,10 +611,22 @@
     ],
     "streamings": [
       {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=150209"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
-        "url": "https://ch.nicovideo.jp/karadaniiiotoko"
+        "url": "https://ch.nicovideo.jp/bless-anime"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-280"
       }
     ]
   },
@@ -523,6 +653,12 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://acg.gamer.com.tw/acgDetail.php?s=155501"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/mygo-avemujica"
       }
     ]
   },
@@ -542,6 +678,20 @@
     "genres": [
       "動作",
       "喜劇"
+    ],
+    "streamings": [
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328218"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/142-11"
+      }
     ]
   },
   {
@@ -549,7 +699,7 @@
     "titleZh": "一式警花動了戀心。",
     "titleEn": "Isshiki-san Wants to Know Love",
     "titleJa": "一式さんは恋を知りたい。",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/19/0000147819.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200578-F1U6GNXA0p3l.png",
     "startDate": {
       "year": 2027,
@@ -563,6 +713,20 @@
       "愛情",
       "懸疑",
       "福利"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=147819"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-345"
+      }
     ]
   },
   {
@@ -603,8 +767,7 @@
       "喜劇",
       "愛情",
       "驚悚"
-    ],
-    "streamings": []
+    ]
   },
   {
     "id": "anilist-213052",
@@ -623,14 +786,22 @@
       "劇情",
       "喜劇",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-278"
+      }
     ]
   },
   {
     "id": "anilist-174427",
-    "titleZh": "末日孤雄",
+    "titleZh": "末世孤雄",
     "titleEn": "",
     "titleJa": "ゾンビのあふれた世界で俺だけが襲われない",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/17/0000152717.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-QVsd8EMdlfHM.jpg",
     "startDate": {
       "year": 2027,
@@ -643,6 +814,26 @@
       "福利",
       "超自然",
       "驚悚"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=152717"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/zom-ore"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/117-44"
+      }
     ]
   },
   {
@@ -669,12 +860,30 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://acg.gamer.com.tw/acgDetail.php?s=152890"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328222"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/murcielago"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/11-92"
       }
     ]
   },
   {
     "id": "anilist-202282",
-    "titleZh": "迪士尼扭曲仙境 動畫版 第二季「Episode of Savanaclaw」",
+    "titleZh": "迪士尼扭曲仙境：動畫版 - 莽原之爪篇",
     "titleEn": "Disney Twisted-Wonderland: The Animation - Episode of Savanaclaw",
     "titleJa": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン2「エピソード オブ サバナクロー」",
     "coverImageGamer": "",
@@ -688,6 +897,14 @@
     "genres": [
       "冒險",
       "奇幻"
+    ],
+    "streamings": [
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5"
+      }
     ]
   },
   {
@@ -753,6 +970,18 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://acg.gamer.com.tw/acgDetail.php?s=152722"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328219"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/168-87"
       }
     ]
   },
@@ -785,6 +1014,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0328224"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/54-133"
       }
     ]
   },
@@ -889,6 +1124,18 @@
         "name": "ABEMA",
         "region": "日本",
         "url": "https://abema.tv/video/title/656-5"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/gachanime"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328168"
       }
     ]
   },
@@ -933,6 +1180,18 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://acg.gamer.com.tw/acgDetail.php?s=147241"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328182"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-279"
       }
     ]
   },
@@ -961,6 +1220,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0328233"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/mercedes-anime"
       }
     ]
   },
@@ -969,7 +1234,7 @@
     "titleZh": "茉莉花官吏傳",
     "titleEn": "Tales of Matsurika: The Girl Who Never Forgets",
     "titleJa": "茉莉花官吏伝",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/13/0000150213.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199590-gMBbisGLCZxa.png",
     "startDate": {
       "year": 2027,
@@ -981,6 +1246,20 @@
       "劇情",
       "奇幻",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=150213"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328175"
+      }
     ]
   },
   {
@@ -1027,7 +1306,7 @@
     "titleZh": "我與悠哥哥！",
     "titleEn": "",
     "titleJa": "俺と悠兄！",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/99/0000144399.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188546-unC9pna5yjl7.jpg",
     "startDate": {
       "year": 2027,
@@ -1038,11 +1317,37 @@
     "genres": [
       "愛情",
       "日常"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=144399"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/oretoyunii"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328164"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/194-86"
+      }
     ]
   },
   {
     "id": "anilist-185697",
-    "titleZh": "ARCANADEA 阿爾卡納蒂亞",
+    "titleZh": "阿爾卡納蒂亞",
     "titleEn": "ARCANADEA",
     "titleJa": "アルカナディア",
     "coverImageGamer": "",
@@ -1116,7 +1421,7 @@
     "titleZh": "賢者大叔的異世界生活日記",
     "titleEn": "The Diary of a Middle-Aged Sage's Carefree Life in Another World",
     "titleJa": "アラフォー賢者の異世界生活日記",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/42/0000151042.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-nY111T5KZCr2.png",
     "startDate": {
       "year": 2027,
@@ -1128,6 +1433,26 @@
       "冒險",
       "動作",
       "奇幻"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=151042"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/arafo-kenja"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-347"
+      }
     ]
   },
   {
@@ -1159,6 +1484,18 @@
         "name": "ABEMA",
         "region": "日本",
         "url": "https://abema.tv/video/title/248-27"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/houtaidoumei"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0328161"
       }
     ]
   },
@@ -1193,6 +1530,18 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0328204"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/asley-anime"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/247-24"
       }
     ]
   },
@@ -1365,7 +1714,7 @@
     "titleZh": "我這個真正的聖女遭到放逐。所以這個國家要完蛋了",
     "titleEn": "Because I, the True Saint, was Banished, that Country is Done For!",
     "titleJa": "真の聖女である私は追放されました。だからこの国はもう終わりです",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/41/0000153241.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214461-BoVsaagZiyLJ.png",
     "startDate": {
       "year": 2027,
@@ -1377,6 +1726,14 @@
       "冒險",
       "奇幻",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=153241"
+      }
     ]
   },
   {
@@ -1446,8 +1803,7 @@
       "喜劇",
       "科幻",
       "超自然"
-    ],
-    "streamings": []
+    ]
   },
   {
     "id": "anilist-190244",
@@ -1501,7 +1857,7 @@
     "startDate": {
       "year": 2027,
       "month": 1,
-      "day": 8
+      "day": 5
     },
     "yearSeason": "2027 冬",
     "genres": [
@@ -1512,7 +1868,7 @@
   },
   {
     "id": "anilist-209980",
-    "titleZh": "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季",
+    "titleZh": "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～S2",
     "titleEn": "I Got a Cheat Skill in Another World and Became Unrivaled in the Real World, Too 2nd Season",
     "titleJa": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
     "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/83/0000150683.JPG",
@@ -1539,8 +1895,20 @@
       {
         "site": "nicovideo",
         "name": "NicoNico",
-        "region": "全球/日本",
+        "region": "日本",
         "url": "https://ch.nicovideo.jp/iseleve2"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0330289"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/172-54"
       }
     ]
   },
@@ -1570,6 +1938,18 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0328188"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/spiritcircle"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/675-15"
       }
     ]
   },
@@ -1597,15 +1977,21 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://acg.gamer.com.tw/acgDetail.php?s=142265"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/isekai-munchkin"
       }
     ]
   },
   {
     "id": "anilist-181951",
-    "titleZh": "狼與香辛料 MERCHANT MEETS THE WISE WOLF 第二季",
+    "titleZh": "狼與辛香料：MERCHANT MEETS THE WISE WOLF 第二季",
     "titleEn": "Spice and Wolf: MERCHANT MEETS THE WISE WOLF Season 2",
     "titleJa": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/61/0000141561.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181951-jTcWy5CUkS7L.jpg",
     "startDate": {
       "year": 2027,
@@ -1617,6 +2003,14 @@
       "冒險",
       "奇幻",
       "愛情"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://acg.gamer.com.tw/acgDetail.php?s=141561"
+      }
     ]
   },
   {
@@ -1635,8 +2029,7 @@
     "genres": [
       "冒險",
       "奇幻"
-    ],
-    "streamings": []
+    ]
   },
   {
     "id": "anilist-214055",
@@ -1666,21 +2059,27 @@
       {
         "site": "unext",
         "name": "U-NEXT",
-        "region": "全球/日本",
+        "region": "日本",
         "url": "https://video.unext.jp/title/SID0328223"
       },
       {
         "site": "abema",
         "name": "ABEMA",
-        "region": "全球/日本",
+        "region": "日本",
         "url": "https://abema.tv/video/title/11-91"
+      },
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/toratsugumi"
       }
     ]
   },
   {
     "id": "anilist-206874",
     "titleZh": "詭秘之主 無麵人篇​",
-    "titleEn": "",
+    "titleEn": "Lord of Mysteries Season 2",
     "titleJa": "诡秘之主 无面人篇​",
     "coverImageGamer": "",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206874-dGqGJ00CHk7Q.png",
@@ -1770,6 +2169,12 @@
         "name": "Prime Video",
         "region": "全球/日本",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HF81TV1T"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球/日本",
+        "url": "https://www.disneyplus.com/browse/entity-b48cdede-9f45-4897-8e5d-da9a13f84fe9"
       }
     ]
   },
@@ -1808,6 +2213,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H94M9DY7"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-d53ed322-9ade-4d24-bfce-6ebe59884283"
       },
       {
         "site": "nicovideo",
@@ -1964,6 +2375,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HKQMB5XT"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-2e05cfaf-57d3-453c-85b3-661c5301c478"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -2033,7 +2450,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4HFbN55sAh0i"
+        "url": "https://www.disneyplus.com/browse/entity-d45b72d4-3c8d-4961-960a-c0c182890189"
       },
       {
         "site": "unext",
@@ -2093,6 +2510,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HFPXG7GB"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-a9a50502-5c5c-4e57-afb6-c13e851c7348"
       },
       {
         "site": "muse_hk",
@@ -2193,7 +2616,7 @@
     "titleZh": "青之蘆葦 第二季",
     "titleEn": "Aoashi Season 2",
     "titleJa": "アオアシ 第2期",
-    "coverImageGamer": "",
+    "coverImageGamer": "https://p2.bahamut.com.tw/B/ACG/c/35/0000145035.JPG",
     "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx191788-XC6F24LdX6a4.jpg",
     "startDate": {
       "year": 2026,
@@ -2203,6 +2626,62 @@
     "yearSeason": "2026 秋",
     "genres": [
       "運動"
+    ],
+    "streamings": [
+      {
+        "site": "gamer",
+        "name": "動畫瘋",
+        "region": "台港澳",
+        "url": "https://ani.gamer.com.tw/animeVideo.php?sn=51810"
+      },
+      {
+        "site": "ani_one",
+        "name": "Ani-One YouTube",
+        "region": "亞洲",
+        "url": "https://www.youtube.com/show/VLPLazpiOifz23o?sbp=KgtpTHd5eFU4REJtSUAB"
+      },
+      {
+        "site": "ani_one_asia",
+        "name": "Ani-One Asia",
+        "region": "亞洲",
+        "url": "https://www.youtube.com/show/VLPLC19B_ELvO7A?sbp=KgtMVzVqTjlZdm9PMEAB"
+      },
+      {
+        "site": "crunchyroll",
+        "name": "Crunchyroll",
+        "region": "全球",
+        "url": "https://www.crunchyroll.com/series/G4PH0WX5J/"
+      },
+      {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/81591873"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HJHXHZRC"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/13-221"
+      },
+      {
+        "site": "unext",
+        "name": "U-NEXT",
+        "region": "日本",
+        "url": "https://video.unext.jp/title/SID0316413"
+      },
+      {
+        "site": "danime",
+        "name": "d動畫商城",
+        "region": "日本",
+        "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29265"
+      }
     ]
   },
   {
@@ -2233,7 +2712,7 @@
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PLfEwGegYhFGY"
+        "url": "https://www.youtube.com/playlist?list=PLbBQtw21CyiI"
       },
       {
         "site": "gamer",
@@ -2270,6 +2749,12 @@
         "name": "U-NEXT",
         "region": "全球/日本",
         "url": "https://video.unext.jp/title/SID0316444"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球/日本",
+        "url": "https://www.disneyplus.com/browse/entity-541f3ab8-b389-489e-8039-18039f64eca3"
       }
     ]
   },
@@ -2320,6 +2805,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HL1X1L1M"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-6f125876-d373-4c77-bae2-6966a731374b"
       },
       {
         "site": "viu",
@@ -2494,6 +2985,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HKH1PRVT"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-ceea4259-1628-4c3b-a311-4dcc08312712"
+      },
+      {
         "site": "danime",
         "name": "d動畫商城",
         "region": "日本",
@@ -2550,6 +3047,12 @@
         "name": "Netflix",
         "region": "全球",
         "url": "https://www.netflix.com/title/83189604"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-cbfdd45c-2b4c-43e9-821f-92928c4b2af1"
       },
       {
         "site": "viu",
@@ -3052,7 +3555,9 @@
     "yearSeason": "2026 秋",
     "genres": [
       "動作",
-      "科幻"
+      "憂鬱",
+      "科幻",
+      "超能力"
     ],
     "streamings": [
       {
@@ -3149,6 +3654,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HG7BH892"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-da6f6a77-b6b9-4bf2-b86e-4c108e6389a4"
       },
       {
         "site": "nicovideo",
@@ -3334,6 +3845,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HLDTLG11"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-c1125b36-e65c-4fa5-97ce-069cad945a89"
       },
       {
         "site": "nicovideo",
@@ -3602,6 +4119,12 @@
         "name": "Netflix",
         "region": "全球/日本",
         "url": "https://www.netflix.com/title/81766575"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球/日本",
+        "url": "https://www.disneyplus.com/browse/entity-5cbd418e-4e22-4c40-a7a6-8c09ca2b7ef6"
       }
     ]
   },
@@ -4357,6 +4880,12 @@
         "name": "Prime Video",
         "region": "全球/日本",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVNFM87T"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球/日本",
+        "url": "https://www.disneyplus.com/browse/entity-f2a6f7a8-95eb-4463-88f9-5f45e17bc597"
       }
     ]
   },
@@ -4392,6 +4921,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HHZ1RXMJ"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5c5f29e8-4417-44b0-aacd-391dbf1726d1"
       },
       {
         "site": "nicovideo",
@@ -4441,7 +4976,14 @@
       "科幻",
       "超自然"
     ],
-    "streamings": []
+    "streamings": [
+      {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球/日本",
+        "url": "https://www.netflix.com/title/83185761"
+      }
+    ]
   },
   {
     "id": "anilist-143103",
@@ -4607,6 +5149,12 @@
         "name": "ABEMA",
         "region": "全球/日本",
         "url": "https://abema.tv/video/title/316-1"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球/日本",
+        "url": "https://www.disneyplus.com/browse/entity-771c7ccd-a1c2-433d-b96e-365fbfac4649"
       }
     ]
   },
@@ -5238,7 +5786,7 @@
   },
   {
     "id": "anilist-195448",
-    "titleZh": "〈物語〉系列 Off & Monster Season 業物語 火憐食人魔",
+    "titleZh": "物語系列 外傳季&怪物季：業物語 火憐逢我",
     "titleEn": "",
     "titleJa": "〈物語〉シリーズ オフ&モンスターシーズン 業物語 かれんオウガ",
     "coverImageGamer": "",
@@ -5253,6 +5801,14 @@
       "劇情",
       "懸疑",
       "超自然"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/monogatari-karenogre"
+      }
     ]
   },
   {
@@ -5326,6 +5882,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GYMPL759"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-b1d7c774-12c5-4191-9769-0e3f8f31ec40"
       },
       {
         "site": "viu",
@@ -5409,6 +5971,12 @@
         "url": "https://www.crunchyroll.com/series/GR9P57W96/"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-4ffb49f5-b14d-4d4f-ae67-f93014e4e077"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -5458,6 +6026,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GKYVY8ZN"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-25eb842b-a4c2-4120-9c86-7feec790de08"
       },
       {
         "site": "abema",
@@ -5523,6 +6097,18 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H9ZSMCVT"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-571475d5-8b1a-453f-a57f-26bb4dd13304"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/15-30"
       }
     ]
   },
@@ -5896,6 +6482,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H6T1QL2T"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-d202a4d7-be24-433c-97cd-d3558eb87cb9"
+      },
+      {
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
@@ -5952,6 +6544,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H43XV99M"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-2434f73b-b929-4a7d-98ea-746c01902267"
       },
       {
         "site": "nicovideo",
@@ -6022,6 +6620,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H7L2H1VZ"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-0d1999b8-5379-42e4-bcec-0d06d0750a0e"
       },
       {
         "site": "viu",
@@ -6129,6 +6733,12 @@
         "url": "https://www.crunchyroll.com/series/GNVHKN933/"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-3c235166-b66b-42a3-bff0-08d9e55c7c4f"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -6212,6 +6822,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H59CPG2Y"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-189446b7-e135-4230-b456-accee4764b4b"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -6272,6 +6888,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H8NNRM67"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-28af5ce4-e921-4118-9fb9-f8d81c08283c"
       },
       {
         "site": "nicovideo",
@@ -6347,6 +6969,12 @@
         "name": "Netflix",
         "region": "全球",
         "url": "https://www.netflix.com/title/82942166"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-23ec4e82-989f-476e-bdc5-8548436b8825"
       },
       {
         "site": "viu",
@@ -6661,6 +7289,12 @@
         "name": "Netflix",
         "region": "全球",
         "url": "https://www.netflix.com/title/82931553"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-79a3e335-2acc-408e-a942-1b0bac47d952"
       },
       {
         "site": "unext",
@@ -7292,6 +7926,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GT00371671/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5f5f6d7e-8488-49a9-9966-3336e738ae21"
       },
       {
         "site": "nicovideo",
@@ -8139,6 +8779,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H6GVX3J6"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-87b96eaa-46bb-401d-babf-29b888be7d43"
       },
       {
         "site": "nicovideo",
@@ -9099,6 +9745,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVGZ66MK"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5c009ae4-c34e-4f8e-969f-ad8ded6fb280"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -9153,7 +9805,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PL12UaAf_xzfor6SdQvoC7pr7Hwfowmr5Q"
+        "url": "https://www.youtube.com/show/VLPLS7ZX4b_NaQo?season=4&sbp=CgE0GgBAAUoNUFNTN2xzN1U3MGNGRQ%253D%253D"
       },
       {
         "site": "gamer",
@@ -9166,6 +9818,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVH8RDVC"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-bf853b8c-3af8-4bd7-9cff-3d350c3dff62"
       },
       {
         "site": "viu",
@@ -9245,6 +9903,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GWH2J4QX"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-8cc06990-0faf-4a7e-ac1f-fb74cb4b9286"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -9309,6 +9973,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVN6C39T"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-ec6c4ce5-e44b-4bc5-8f6c-b96c8c3a9fc3"
       },
       {
         "site": "viu",
@@ -9386,6 +10056,12 @@
         "url": "https://www.crunchyroll.com/series/GRVN8MNQY/"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-40d3aba2-35f5-4abf-8a55-bc13cd2bdc88"
+      },
+      {
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
@@ -9454,6 +10130,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GW4NWRKW"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-47bfa11c-4ec1-44dc-a5c0-f78572ece1f7"
       },
       {
         "site": "viu",
@@ -9597,6 +10279,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GW3DN3YX"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-30787603-9692-4ca2-84f8-05798ddc2f2c"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -9683,6 +10371,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DFL7H2TY"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-aa29d66a-680e-48ee-910c-cf30423cd4c7"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -9746,6 +10440,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GYEXQKJG6/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-67d120a3-5d6d-4b7d-9e0f-e2bff9936702"
       },
       {
         "site": "unext",
@@ -9862,6 +10562,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVNFM87T"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-f2a6f7a8-95eb-4463-88f9-5f45e17bc597"
       },
       {
         "site": "abema",
@@ -10146,6 +10852,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DWD43RLJ"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-e19cd43c-3f9c-41a1-a096-55e9f93ed34c"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -10308,6 +11020,12 @@
         "url": "https://www.netflix.com/title/80991903"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-99c35086-cc39-481c-9827-333c0ab15d5a"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -10377,6 +11095,12 @@
         "name": "Netflix",
         "region": "全球",
         "url": "https://www.netflix.com/title/82746393"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-e1cf6391-0532-4b3b-9792-4cf06cc88e6c"
       },
       {
         "site": "nicovideo",
@@ -10583,6 +11307,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVJHN1VS"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-6dbb92ae-25bf-428b-a9d1-43b8b312af63"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -10640,6 +11370,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GQJLLZP6"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-3c0ff5c1-6c8b-4d63-91d0-4bd45e286596"
       },
       {
         "site": "mytv",
@@ -10711,6 +11447,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVJJJCBS"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-b042544d-cd7d-40c6-9be4-db79666a1b51"
       },
       {
         "site": "muse_hk",
@@ -11310,6 +12052,12 @@
         "url": "https://www.netflix.com/title/81766575"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5cbd418e-4e22-4c40-a7a6-8c09ca2b7ef6"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -11739,6 +12487,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVL5RWLC"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-1f32fa8f-de45-443d-944b-f31189f4f5b1"
       },
       {
         "site": "unext",
@@ -12230,6 +12984,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GVPPSTTK"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-f8fa9794-36d2-4e96-8cca-8a0f76b5f146"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -12246,6 +13006,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28738"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/54-83"
       }
     ]
   },
@@ -12824,6 +13590,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GWDL42PK"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-771c7ccd-a1c2-433d-b96e-365fbfac4649"
+      },
+      {
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
@@ -13098,6 +13870,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H8NKLMM9"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -13152,7 +13930,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PL12UaAf_xzfozjD1CFWt-xcn9_TEyH-m2"
+        "url": "https://www.youtube.com/show/VLPLBfXfKRiIs1A?season=2&sbp=CgEyGgBAAUoNUFNEa09uMHNUWWVpZw%253D%253D"
       },
       {
         "site": "gamer",
@@ -13170,7 +13948,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1rlaH8IM0pkQ"
+        "url": "https://www.disneyplus.com/browse/entity-63f9bbc2-857b-4bcc-8e31-8f641b4ea0f2"
       },
       {
         "site": "prime",
@@ -13405,7 +14183,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6uaZGOSWGKmK"
+        "url": "https://www.disneyplus.com/browse/entity-8d13441a-7cad-4aa0-99c3-9f4c851f07fe"
       },
       {
         "site": "crunchyroll",
@@ -13494,7 +14272,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4xE7VXJDjfbd"
+        "url": "https://www.disneyplus.com/browse/entity-0b0c24dc-b837-43ee-bca8-41c32e6f6035"
       },
       {
         "site": "netflix",
@@ -13612,7 +14390,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2cn5BM3JcOVY"
+        "url": "https://www.disneyplus.com/browse/entity-1e612032-8363-43ad-a0ef-3b7a5af202f9"
       },
       {
         "site": "prime",
@@ -13713,7 +14491,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/56bpRxeX2DO4"
+        "url": "https://www.disneyplus.com/browse/entity-fb465843-57dc-4e6d-bdc7-5b23ca49e238"
       },
       {
         "site": "prime",
@@ -14249,7 +15027,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/57dxUQlvcYmC"
+        "url": "https://www.disneyplus.com/browse/entity-df5a23f7-5827-4cdc-aff1-7a4e911c7011"
       },
       {
         "site": "prime",
@@ -14454,7 +15232,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6EBoaiACwh2M"
+        "url": "https://www.disneyplus.com/browse/entity-b9e7aa7a-5d6f-47f7-b558-ce5c5ac85c42"
       },
       {
         "site": "netflix",
@@ -14586,7 +15364,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7mFK8pESQaIw"
+        "url": "https://www.disneyplus.com/browse/entity-bf907bc8-e69e-4c5a-842f-bf76341fc288"
       },
       {
         "site": "crunchyroll",
@@ -14826,6 +15604,12 @@
         "url": "https://www.crunchyroll.com/series/GEXH3W49E/"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GD23PBQG"
+      },
+      {
         "site": "danime",
         "name": "d動畫商城",
         "region": "日本",
@@ -14836,6 +15620,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0285856"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/172-54"
       }
     ]
   },
@@ -15004,7 +15794,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4kY38L6bDWwi"
+        "url": "https://www.disneyplus.com/browse/entity-6d2dc8b6-87af-4026-a37d-d3c58b3fd49d"
       },
       {
         "site": "nicovideo",
@@ -15792,7 +16582,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4LgC0zEd5JEx"
+        "url": "https://www.disneyplus.com/browse/entity-bb33d0c2-b077-4bc0-a549-d2ca27d4afa8"
       },
       {
         "site": "prime",
@@ -15935,6 +16725,12 @@
       "驚悚"
     ],
     "streamings": [
+      {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/83143703"
+      },
       {
         "site": "unext",
         "name": "U-NEXT",
@@ -16344,7 +17140,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4RjkhBlw98oi"
+        "url": "https://www.disneyplus.com/browse/entity-7b36b622-a92b-4369-a358-ff6f332342ba"
       },
       {
         "site": "viu",
@@ -16413,7 +17209,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4iDaG8JkNi7T"
+        "url": "https://www.disneyplus.com/browse/entity-e9096618-1b1e-4afa-b921-3ce8276eae22"
       },
       {
         "site": "crunchyroll",
@@ -16724,7 +17520,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1x8GPWt9gtZ5"
+        "url": "https://www.disneyplus.com/browse/entity-62114046-aeac-442f-aa99-21ce55571bb2"
       },
       {
         "site": "prime",
@@ -16809,6 +17605,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FNJJ8XDQ"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-1ad522c4-bd79-464f-b483-c2fa01aaca2e"
       },
       {
         "site": "viu",
@@ -17055,7 +17857,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/40h9QMIp3KLK"
+        "url": "https://www.disneyplus.com/browse/entity-0c935a74-3b7a-446d-9c98-4f9a1db505d8"
       },
       {
         "site": "crunchyroll",
@@ -17136,7 +17938,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2bWFeHM2CphR"
+        "url": "https://www.disneyplus.com/browse/entity-1c9958ec-c134-4da8-91c4-35103762e48d"
       },
       {
         "site": "prime",
@@ -17237,7 +18039,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5FMsdoZFLAAb"
+        "url": "https://www.disneyplus.com/browse/entity-fc20b0bc-90b6-45b3-b56a-ad3a5cb2b855"
       },
       {
         "site": "nicovideo",
@@ -17256,6 +18058,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28232"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/536-6"
       },
       {
         "site": "bilibili",
@@ -17308,7 +18116,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/53ckjHHZBSuJ"
+        "url": "https://www.disneyplus.com/browse/entity-1b5b2577-7510-43af-bc59-07c076aa9521"
       },
       {
         "site": "crunchyroll",
@@ -17373,6 +18181,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FMZRSWDW"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-e7c66986-58cf-42fd-8f34-f6ba421a62ab"
       },
       {
         "site": "unext",
@@ -18090,7 +18904,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7NDQcudIe9lb"
+        "url": "https://www.disneyplus.com/browse/entity-42f9cb8f-ac7f-4a4c-8c21-59f0aefd7004"
       },
       {
         "site": "muse_hk",
@@ -18413,6 +19227,12 @@
         "url": "https://www.netflix.com/title/82030222"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-763bd0c6-f906-407b-9750-f672117e639a"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -18669,7 +19489,7 @@
   },
   {
     "id": "anilist-140291",
-    "titleZh": "迪士尼扭曲仙境：動畫版",
+    "titleZh": "迪士尼扭曲仙境：動畫版－紅心宿舍篇",
     "titleEn": "Disney Twisted-Wonderland: The Animation - Episode of Heartslabyul",
     "titleJa": "ディズニー ツイステッドワンダーランド ザ アニメーション シーズン1「エピソード オブ ハーツラビュル」",
     "coverImageGamer": "",
@@ -18691,7 +19511,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1m1SabYIfXvf"
+        "url": "https://www.disneyplus.com/browse/entity-83e74fdb-91c4-49d2-99b7-cb89d545fe97"
       },
       {
         "site": "bilibili",
@@ -18724,7 +19544,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4gmIbyTMUd9Y"
+        "url": "https://www.disneyplus.com/browse/entity-3da4e677-9efe-4c21-b726-be734889b151"
       },
       {
         "site": "nicovideo",
@@ -18873,6 +19693,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28236"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/149-22"
       }
     ]
   },
@@ -19184,6 +20010,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28433"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/172-56"
       }
     ]
   },
@@ -19332,7 +20164,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1qX4vn0iWkXk"
+        "url": "https://www.disneyplus.com/browse/entity-eee7b74b-4706-4960-9abc-3837c64b94a7"
       },
       {
         "site": "prime",
@@ -19538,7 +20370,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/kInqp1IJIWat"
+        "url": "https://www.disneyplus.com/browse/entity-a429b5ca-e1f9-4cd5-b170-7c75429edc14"
       },
       {
         "site": "prime",
@@ -19891,7 +20723,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5BZBOhidb5sD"
+        "url": "https://www.disneyplus.com/browse/entity-7ca5f3e3-5f64-4670-ad70-fca7409e2cad"
       },
       {
         "site": "unext",
@@ -19940,7 +20772,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2OUEy08v345B"
+        "url": "https://www.disneyplus.com/browse/entity-30080234-8a04-4fe6-b43c-789066b33420"
       },
       {
         "site": "unext",
@@ -20087,7 +20919,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/74iKLCPD4TvJ"
+        "url": "https://www.disneyplus.com/browse/entity-94d70c2e-5ded-45bc-907a-8eb6a654d7f3"
       }
     ]
   },
@@ -20119,7 +20951,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2gt2sWpbdw1j"
+        "url": "https://www.disneyplus.com/browse/entity-c0ea9713-7711-4302-aa68-eeddd9fd1604"
       },
       {
         "site": "danime",
@@ -20170,7 +21002,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6PxN7DWrJ0Tc"
+        "url": "https://www.disneyplus.com/browse/entity-44fab4fe-a743-4647-9ee9-80aad19b7d13"
       },
       {
         "site": "prime",
@@ -20468,7 +21300,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1BV6E1twcLVE"
+        "url": "https://www.disneyplus.com/browse/entity-14f5d468-38b2-4d4b-97ed-649e6c3ba4c8"
       },
       {
         "site": "viu",
@@ -20559,7 +21391,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5FOfQ82zIvSO"
+        "url": "https://www.disneyplus.com/browse/entity-d81693b6-37d7-4c47-866b-54d3779cbb7b"
       },
       {
         "site": "unext",
@@ -20572,6 +21404,12 @@
         "name": "NicoNico",
         "region": "日本",
         "url": "https://ch.nicovideo.jp/anime-dandadan"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/593-10"
       },
       {
         "site": "bilibili",
@@ -20653,7 +21491,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/zTrZpf2aul30"
+        "url": "https://www.disneyplus.com/browse/entity-56ac4640-2ca2-446b-bf49-5d0456564393"
       },
       {
         "site": "nicovideo",
@@ -20723,6 +21561,12 @@
         "url": "https://www.netflix.com/title/82723106"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-1207738f-538e-4a97-a275-4d19e23b6c85"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -20773,6 +21617,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FBVGR2WK"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-2f6d138f-90f5-445e-a5d4-0484ef5b5b40"
       },
       {
         "site": "nicovideo",
@@ -20909,6 +21759,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HNDCYW3R"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-9d879c18-81a9-4a55-a8a9-2af40f4c6409"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -20984,7 +21840,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5H7vwzNyhkdU"
+        "url": "https://www.disneyplus.com/browse/entity-9981a104-84ef-4a99-9483-dc607edcd19f"
       },
       {
         "site": "prime",
@@ -21048,6 +21904,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DRGXKVP9"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-f1a8e719-49f6-421b-a25b-70dc4eb2e610"
       },
       {
         "site": "nicovideo",
@@ -21138,6 +22000,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0237741"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/19-177"
       }
     ]
   },
@@ -21182,7 +22050,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/77xnT6CHYOHl"
+        "url": "https://www.disneyplus.com/browse/entity-6f459881-0a4b-4d58-8188-37ad24040ee2"
       },
       {
         "site": "netflix",
@@ -21253,7 +22121,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5kpPuF2v5AYY"
+        "url": "https://www.disneyplus.com/browse/entity-d00a0ef3-1158-43bf-948c-ada0dacd82c0"
       },
       {
         "site": "nicovideo",
@@ -21318,7 +22186,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1N2Rwr3KUKS7"
+        "url": "https://www.disneyplus.com/browse/entity-a25adecf-4f34-4452-b67e-35472a3c382c"
       },
       {
         "site": "viu",
@@ -21401,7 +22269,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2icwhag0ihkG"
+        "url": "https://www.disneyplus.com/browse/entity-67d120a3-5d6d-4b7d-9e0f-e2bff9936702"
       },
       {
         "site": "prime",
@@ -21492,6 +22360,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FBK21JCS"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-0d1999b8-5379-42e4-bcec-0d06d0750a0e"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -21572,7 +22446,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/42LgqWWAlxgK"
+        "url": "https://www.disneyplus.com/browse/entity-ceea4259-1628-4c3b-a311-4dcc08312712"
       },
       {
         "site": "prime",
@@ -21648,6 +22522,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FGFB976G"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-0b03414a-4d1d-4f84-b296-1472c86ae49a"
       },
       {
         "site": "nicovideo",
@@ -21799,6 +22679,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0F86N6RGM"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-0444b403-85a2-4016-9163-bc0c8a6ef22d"
       },
       {
         "site": "muse_hk",
@@ -21998,7 +22884,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4ShzABnx3iHw"
+        "url": "https://www.disneyplus.com/browse/entity-be35a7c3-f054-49b9-83fc-a35cc8a972d1"
       },
       {
         "site": "unext",
@@ -22287,6 +23173,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FDV3Z58T"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-1f32fa8f-de45-443d-944b-f31189f4f5b1"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -22564,6 +23456,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0F9YGC6GT"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-f8fa9794-36d2-4e96-8cca-8a0f76b5f146"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -22580,6 +23478,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0200181"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/54-83"
       }
     ]
   },
@@ -22700,7 +23604,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6P6BAPoeul4N"
+        "url": "https://www.disneyplus.com/browse/entity-74cd052d-b5fd-488b-894a-129c4341d91c"
       },
       {
         "site": "netflix",
@@ -23382,6 +24286,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28047"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/210-9"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -23419,7 +24329,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1EkCNnz1XMDW"
+        "url": "https://www.disneyplus.com/browse/entity-22e535c3-b1c6-4c5b-bd0f-84d6cda9b0c2"
       },
       {
         "site": "prime",
@@ -23748,7 +24658,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/45ascPWh7Bb7"
+        "url": "https://www.disneyplus.com/browse/entity-9a5ffe4d-3c70-4d43-8a12-b8e32c3b9863"
       },
       {
         "site": "prime",
@@ -23967,7 +24877,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/rSS7KNizfXDr"
+        "url": "https://www.disneyplus.com/browse/entity-620b1580-c237-4aec-aeae-05d08e397784"
       },
       {
         "site": "netflix",
@@ -24208,6 +25118,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28060"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/171-26"
       }
     ]
   },
@@ -24433,7 +25349,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1lVRTOI3V2gd"
+        "url": "https://www.disneyplus.com/browse/entity-6f179860-6956-44c8-83b6-488691b69294"
       },
       {
         "site": "prime",
@@ -24502,7 +25418,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/18Gmg8yEPTIG"
+        "url": "https://www.disneyplus.com/browse/entity-21be292f-2fcd-4517-8299-55cee8d8af78"
       },
       {
         "site": "unext",
@@ -24556,7 +25472,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6djuM2hzcqoF"
+        "url": "https://www.disneyplus.com/browse/entity-e7a44850-38f7-4067-b73f-17b39732b2a6"
       },
       {
         "site": "prime",
@@ -24644,7 +25560,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1sPivSx5Wasn"
+        "url": "https://www.disneyplus.com/browse/entity-e19cd43c-3f9c-41a1-a096-55e9f93ed34c"
       },
       {
         "site": "crunchyroll",
@@ -24785,7 +25701,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6EBoaiACwh2M"
+        "url": "https://www.disneyplus.com/browse/entity-b9e7aa7a-5d6f-47f7-b558-ce5c5ac85c42"
       },
       {
         "site": "netflix",
@@ -24957,7 +25873,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2EAgYZ8ertOr"
+        "url": "https://www.disneyplus.com/browse/entity-588890bc-32cd-4f10-9fa8-208f9889c933"
       },
       {
         "site": "prime",
@@ -25232,7 +26148,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/79GjqI7M7rvB"
+        "url": "https://www.disneyplus.com/browse/entity-c0127167-d100-44bb-b84a-140d2ae3fbf6"
       },
       {
         "site": "netflix",
@@ -25309,7 +26225,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/33B0cpTnzp4A"
+        "url": "https://www.disneyplus.com/browse/entity-ad5d5ceb-a3eb-4966-b06d-f24452088210"
       },
       {
         "site": "muse_hk",
@@ -25389,7 +26305,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3Ih5pytgHW4K"
+        "url": "https://www.disneyplus.com/browse/entity-763bd0c6-f906-407b-9750-f672117e639a"
       },
       {
         "site": "prime",
@@ -25897,7 +26813,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5HtD5t4c6HiK"
+        "url": "https://www.disneyplus.com/browse/entity-2f3b9315-0983-48ef-98dd-cff50840d84b"
       },
       {
         "site": "nicovideo",
@@ -25955,7 +26871,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2nf9RP94zWtE"
+        "url": "https://www.disneyplus.com/browse/entity-8e56ca4d-5d3f-4f5a-a3f4-f8cbc8ae9605"
       },
       {
         "site": "prime",
@@ -26019,7 +26935,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2VX5fKgeiVEl"
+        "url": "https://www.disneyplus.com/browse/entity-f3a712f6-b358-4b21-b28a-221f23e0eb48"
       },
       {
         "site": "bilibili",
@@ -26727,7 +27643,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/RYbVD7BR7J5K"
+        "url": "https://www.disneyplus.com/browse/entity-39143cc2-6f74-4a35-8e7a-a4513dc34b9c"
       },
       {
         "site": "viu",
@@ -27939,7 +28855,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/59eo9jEqCGLk"
+        "url": "https://www.disneyplus.com/browse/entity-0e186708-45ac-43f6-907e-174231d3865a"
       },
       {
         "site": "prime",
@@ -28020,7 +28936,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2hBDwVm6klLv"
+        "url": "https://www.disneyplus.com/browse/entity-f1a8e719-49f6-421b-a25b-70dc4eb2e610"
       },
       {
         "site": "prime",
@@ -28088,7 +29004,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1Mw6AaFMAfzE"
+        "url": "https://www.disneyplus.com/browse/entity-b48cdede-9f45-4897-8e5d-da9a13f84fe9"
       },
       {
         "site": "prime",
@@ -28177,7 +29093,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2icwhag0ihkG"
+        "url": "https://www.disneyplus.com/browse/entity-67d120a3-5d6d-4b7d-9e0f-e2bff9936702"
       },
       {
         "site": "prime",
@@ -28261,6 +29177,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DLFCQNFX"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-3c235166-b66b-42a3-bff0-08d9e55c7c4f"
       },
       {
         "site": "viu",
@@ -28585,7 +29507,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5Ak7v8mQSOtT"
+        "url": "https://www.disneyplus.com/browse/entity-cef0b2d3-acdc-4277-8e97-0fea3f7f247c"
       },
       {
         "site": "prime",
@@ -29417,7 +30339,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4LgC0zEd5JEx"
+        "url": "https://www.disneyplus.com/browse/entity-bb33d0c2-b077-4bc0-a549-d2ca27d4afa8"
       },
       {
         "site": "prime",
@@ -29490,7 +30412,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/aq3jZz5dNXmv"
+        "url": "https://www.disneyplus.com/browse/entity-d84ec57a-2d27-4d34-bb75-62c641c26299"
       },
       {
         "site": "prime",
@@ -30369,7 +31291,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/hQ0p1WPHHQmZ"
+        "url": "https://www.disneyplus.com/browse/entity-811bac64-a492-4f1e-ba7a-393c825daeec"
       },
       {
         "site": "prime",
@@ -31383,7 +32305,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5FOfQ82zIvSO"
+        "url": "https://www.disneyplus.com/browse/entity-d81693b6-37d7-4c47-866b-54d3779cbb7b"
       },
       {
         "site": "prime",
@@ -31465,7 +32387,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PL12UaAf_xzfrzEb8v_1R2HTbm_QZ5Omjv"
+        "url": "https://www.youtube.com/show/VLPLS7ZX4b_NaQo?season=3&sbp=CgEzGgBAAUoNUFNBVDVpdmctdksxRQ%253D%253D"
       },
       {
         "site": "gamer",
@@ -31478,6 +32400,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0D2DVD4QJ"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-bf853b8c-3af8-4bd7-9cff-3d350c3dff62"
       },
       {
         "site": "viu",
@@ -31547,7 +32475,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1fQluA99odSx"
+        "url": "https://www.disneyplus.com/browse/entity-2e05cfaf-57d3-453c-85b3-661c5301c478"
       },
       {
         "site": "prime",
@@ -31623,7 +32551,7 @@
         "site": "ani_one_asia",
         "name": "Ani-One Asia",
         "region": "亞洲",
-        "url": "https://www.youtube.com/show/VLPLQ9SYtXYNSXQ?season=2&sbp=CgEyGgAqC1N2VVpYeF8xSWV3QAFKDVBTVUNncUV3c0tQeUU%253D"
+        "url": "https://www.youtube.com/show/VLPLQ9SYtXYNSXQ?season=2&sbp=CgEyGgBAAUoNUFNVQ2dxRXdzS1B5RQ%253D%253D"
       },
       {
         "site": "netflix",
@@ -31763,6 +32691,18 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DJ4HY74Q"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-571475d5-8b1a-453f-a57f-26bb4dd13304"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/15-30"
       }
     ]
   },
@@ -31809,7 +32749,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/67NJTGASIVBY"
+        "url": "https://www.disneyplus.com/browse/entity-25094c75-ecda-43eb-a718-0a456fdb9076"
       },
       {
         "site": "crunchyroll",
@@ -32160,7 +33100,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7NDQcudIe9lb"
+        "url": "https://www.disneyplus.com/browse/entity-42f9cb8f-ac7f-4a4c-8c21-59f0aefd7004"
       },
       {
         "site": "muse_hk",
@@ -32920,6 +33860,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CJ3FF55V"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-541f3ab8-b389-489e-8039-18039f64eca3"
       },
       {
         "site": "nicovideo",
@@ -33889,7 +34835,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4RjkhBlw98oi"
+        "url": "https://www.disneyplus.com/browse/entity-7b36b622-a92b-4369-a358-ff6f332342ba"
       },
       {
         "site": "mytv",
@@ -34067,7 +35013,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/75nHOiRubGRL"
+        "url": "https://www.disneyplus.com/browse/entity-9eaf6969-094c-4219-9e95-23912a428f73"
       },
       {
         "site": "prime",
@@ -34144,6 +35090,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27334"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/203-26"
       },
       {
         "site": "bilibili",
@@ -34250,7 +35202,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1JDzOIPINuuK"
+        "url": "https://www.disneyplus.com/browse/entity-e94b3152-1acc-4a07-8191-3d50b20c5c87"
       },
       {
         "site": "prime",
@@ -35033,7 +35985,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4xE7VXJDjfbd"
+        "url": "https://www.disneyplus.com/browse/entity-0b0c24dc-b837-43ee-bca8-41c32e6f6035"
       },
       {
         "site": "prime",
@@ -35122,7 +36074,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5HfHsz9sNuZp"
+        "url": "https://www.disneyplus.com/browse/entity-47bfa11c-4ec1-44dc-a5c0-f78572ece1f7"
       },
       {
         "site": "crunchyroll",
@@ -35673,7 +36625,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/OWL0DFfGIxRW"
+        "url": "https://www.disneyplus.com/browse/entity-28af5ce4-e921-4118-9fb9-f8d81c08283c"
       },
       {
         "site": "prime",
@@ -36377,6 +37329,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DJSSSH2Y"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-410e753e-a82f-45fc-bfc2-6336841c44c6"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -36507,6 +37465,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27567"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-2mzbynr-cph"
       }
     ]
   },
@@ -36797,7 +37761,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4XHzb6tQBRtd"
+        "url": "https://www.disneyplus.com/browse/entity-666998dc-6229-4057-9857-54da01132d33"
       }
     ]
   },
@@ -37897,7 +38861,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4cBkIqrWC0Tb"
+        "url": "https://www.disneyplus.com/browse/entity-12039cc3-4c09-4718-a2e9-ee0167de004a"
       },
       {
         "site": "crunchyroll",
@@ -37982,7 +38946,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/24g5VOAYb4vi"
+        "url": "https://www.disneyplus.com/browse/entity-3c4665af-b75f-4827-bc98-6d8e16b3625a"
       },
       {
         "site": "crunchyroll",
@@ -38079,7 +39043,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5Y5wbhrBl6qZ"
+        "url": "https://www.disneyplus.com/browse/entity-b1d7c774-12c5-4191-9769-0e3f8f31ec40"
       },
       {
         "site": "crunchyroll",
@@ -38155,7 +39119,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/18Gmg8yEPTIG"
+        "url": "https://www.disneyplus.com/browse/entity-21be292f-2fcd-4517-8299-55cee8d8af78"
       },
       {
         "site": "crunchyroll",
@@ -38221,7 +39185,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5dX5AAqsoaiY"
+        "url": "https://www.disneyplus.com/browse/entity-ec6c4ce5-e44b-4bc5-8f6c-b96c8c3a9fc3"
       },
       {
         "site": "prime",
@@ -38408,6 +39372,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CZX3F3SW"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-6b9627c9-4d5c-4fce-aeff-86c898b325d6"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -38457,6 +39427,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DH28MLNL"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-421dbb71-5067-481c-b48e-f0b0c7a4af82"
       },
       {
         "site": "unext",
@@ -38531,7 +39507,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6ZnSBxkJUT0x"
+        "url": "https://www.disneyplus.com/browse/entity-0444b403-85a2-4016-9163-bc0c8a6ef22d"
       },
       {
         "site": "crunchyroll",
@@ -38723,7 +39699,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2VX5fKgeiVEl"
+        "url": "https://www.disneyplus.com/browse/entity-f3a712f6-b358-4b21-b28a-221f23e0eb48"
       },
       {
         "site": "nicovideo",
@@ -38841,6 +39817,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GWK3VV1K"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5cbd418e-4e22-4c40-a7a6-8c09ca2b7ef6"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -38932,6 +39914,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GG5H5XQMD/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-541f3ab8-b389-489e-8039-18039f64eca3"
       },
       {
         "site": "unext",
@@ -39647,6 +40635,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0D349MWH8"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5c929d9c-2748-4d3a-ab18-8a368a9efae2"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -40033,7 +41027,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5lo11H9f2Cg4"
+        "url": "https://www.disneyplus.com/browse/entity-36c2be07-2f2e-400f-9da5-aed0b5d401cb"
       },
       {
         "site": "nicovideo",
@@ -40230,6 +41224,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27013"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/106-1zxpewrca-r"
       },
       {
         "site": "bilibili",
@@ -40847,7 +41847,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4tpke976gWSS"
+        "url": "https://www.disneyplus.com/browse/entity-90b1e844-6f6e-4d0e-bbf3-8a27bf58868a"
       },
       {
         "site": "netflix",
@@ -41058,7 +42058,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/59eo9jEqCGLk"
+        "url": "https://www.disneyplus.com/browse/entity-0e186708-45ac-43f6-907e-174231d3865a"
       },
       {
         "site": "prime",
@@ -41143,6 +42143,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CMSX1B6S"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-cf06c74b-c3ee-46d3-8df4-736b304401a2"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -41216,6 +42222,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CJQ3CM1W"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-40d3aba2-35f5-4abf-8a55-bc13cd2bdc88"
       },
       {
         "site": "viu",
@@ -41349,6 +42361,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CPPKSBYS"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-81a4b821-1dbe-4ecc-9e01-57a7941982c3"
       },
       {
         "site": "muse_hk",
@@ -41692,6 +42710,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DK1MHX1B"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-db9ce833-da2d-45a3-8953-86f150161830"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -41950,7 +42974,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/46emRygmmCkD"
+        "url": "https://www.disneyplus.com/browse/entity-5f502afc-111f-4407-9b87-b86a6a923f60"
       },
       {
         "site": "prime",
@@ -42624,7 +43648,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/hQ0p1WPHHQmZ"
+        "url": "https://www.disneyplus.com/browse/entity-811bac64-a492-4f1e-ba7a-393c825daeec"
       },
       {
         "site": "prime",
@@ -43136,7 +44160,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4iDaG8JkNi7T"
+        "url": "https://www.disneyplus.com/browse/entity-e9096618-1b1e-4afa-b921-3ce8276eae22"
       },
       {
         "site": "abema",
@@ -43921,7 +44945,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1DBCGH2ZW2Wn"
+        "url": "https://www.disneyplus.com/browse/entity-cf1d99c5-6089-442a-8a99-790dec9b1847"
       },
       {
         "site": "unext",
@@ -44104,6 +45128,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0308944"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/54-109"
       }
     ]
   },
@@ -44149,7 +45179,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PLBfXfKRiIs1A"
+        "url": "https://www.youtube.com/show/VLPLBfXfKRiIs1A?season=1&sbp=CgExGgBAAUoNUFNKblYzUFZfZlJ3QQ%253D%253D"
       },
       {
         "site": "gamer",
@@ -44167,7 +45197,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1rlaH8IM0pkQ"
+        "url": "https://www.disneyplus.com/browse/entity-63f9bbc2-857b-4bcc-8e31-8f641b4ea0f2"
       },
       {
         "site": "crunchyroll",
@@ -44253,7 +45283,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1Mw6AaFMAfzE"
+        "url": "https://www.disneyplus.com/browse/entity-b48cdede-9f45-4897-8e5d-da9a13f84fe9"
       },
       {
         "site": "prime",
@@ -44339,6 +45369,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CJQ1J3CG"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-1ad522c4-bd79-464f-b483-c2fa01aaca2e"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -44418,7 +45454,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5I6JkWfEmf0M"
+        "url": "https://www.disneyplus.com/browse/entity-c0ed3ad5-47e8-42f1-b54e-e22f5a7d98e9"
       },
       {
         "site": "nicovideo",
@@ -44489,7 +45525,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/67NJTGASIVBY"
+        "url": "https://www.disneyplus.com/browse/entity-25094c75-ecda-43eb-a718-0a456fdb9076"
       },
       {
         "site": "crunchyroll",
@@ -44648,6 +45684,12 @@
         "url": "https://www.youtube.com/playlist?list=PLC18xlbCdwtSoMtcbwQJQijWBKQTKhuaB"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-0b03414a-4d1d-4f84-b296-1472c86ae49a"
+      },
+      {
         "site": "mytv",
         "name": "myTV SUPER",
         "region": "港澳",
@@ -44734,7 +45776,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2icwhag0ihkG"
+        "url": "https://www.disneyplus.com/browse/entity-67d120a3-5d6d-4b7d-9e0f-e2bff9936702"
       }
     ]
   },
@@ -44855,6 +45897,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CGSPV6L8"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-3c235166-b66b-42a3-bff0-08d9e55c7c4f"
       },
       {
         "site": "viu",
@@ -45082,6 +46130,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CW8JK63C"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-e47aa16f-0ac4-464a-80ed-530f93c54d12"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -45248,7 +46302,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4HFbN55sAh0i"
+        "url": "https://www.disneyplus.com/browse/entity-d45b72d4-3c8d-4961-960a-c0c182890189"
       },
       {
         "site": "nicovideo",
@@ -45438,6 +46492,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0D3J534BD"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-7fb4ddd6-5cca-4269-9a98-87b728fa4268"
       },
       {
         "site": "unext",
@@ -46606,7 +47666,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4RjkhBlw98oi"
+        "url": "https://www.disneyplus.com/browse/entity-7b36b622-a92b-4369-a358-ff6f332342ba"
       },
       {
         "site": "mytv",
@@ -46675,7 +47735,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/75nHOiRubGRL"
+        "url": "https://www.disneyplus.com/browse/entity-9eaf6969-094c-4219-9e95-23912a428f73"
       },
       {
         "site": "prime",
@@ -47424,6 +48484,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0C9QXPFTQ"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3"
+      },
+      {
         "site": "viu",
         "name": "Viu",
         "region": "港澳",
@@ -47506,7 +48572,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5Y5wbhrBl6qZ"
+        "url": "https://www.disneyplus.com/browse/entity-b1d7c774-12c5-4191-9769-0e3f8f31ec40"
       },
       {
         "site": "prime",
@@ -47718,7 +48784,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5Ak7v8mQSOtT"
+        "url": "https://www.disneyplus.com/browse/entity-cef0b2d3-acdc-4277-8e97-0fea3f7f247c"
       },
       {
         "site": "prime",
@@ -47795,6 +48861,18 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0C9P2GDNJ"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-571475d5-8b1a-453f-a57f-26bb4dd13304"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/15-30"
       }
     ]
   },
@@ -48119,6 +49197,12 @@
         "url": "https://video.unext.jp/title/SID0087611"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-55"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -48164,6 +49248,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CB1VTBJZ"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-1f32fa8f-de45-443d-944b-f31189f4f5b1"
       },
       {
         "site": "nicovideo",
@@ -48297,7 +49387,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2EPqLHjC056n"
+        "url": "https://www.disneyplus.com/browse/entity-f8fa9794-36d2-4e96-8cca-8a0f76b5f146"
       },
       {
         "site": "nicovideo",
@@ -48664,7 +49754,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7f5nQmglu4HW"
+        "url": "https://www.disneyplus.com/browse/entity-5868581c-7bd9-474a-8db0-230ed71a890c"
       },
       {
         "site": "prime",
@@ -49766,7 +50856,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6Wyhb8bQ9XDr"
+        "url": "https://www.disneyplus.com/browse/entity-e9f6aba2-325f-4cb6-a8b4-aa5fef1106dd"
       }
     ]
   },
@@ -50351,7 +51441,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/rAVSY4gBSACC"
+        "url": "https://www.disneyplus.com/browse/entity-8029b472-ddf9-41d8-a9f4-f52cebe9f6ca"
       },
       {
         "site": "prime",
@@ -50433,7 +51523,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/39VzHdOD2VJj"
+        "url": "https://www.disneyplus.com/browse/entity-47785617-230f-4ac3-a721-f41d25436c38"
       },
       {
         "site": "unext",
@@ -50504,7 +51594,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4xE7VXJDjfbd"
+        "url": "https://www.disneyplus.com/browse/entity-0b0c24dc-b837-43ee-bca8-41c32e6f6035"
       },
       {
         "site": "prime",
@@ -50593,7 +51683,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2MYY97eD5aPc"
+        "url": "https://www.disneyplus.com/browse/entity-f553c1de-6c3d-415d-a1a2-da29e0e3dd44"
       },
       {
         "site": "nicovideo",
@@ -50647,7 +51737,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7hd7j6bmGOTg"
+        "url": "https://www.disneyplus.com/browse/entity-227fed4d-6671-4675-8448-f4f75741c1b9"
       },
       {
         "site": "nicovideo",
@@ -50718,7 +51808,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2icwhag0ihkG"
+        "url": "https://www.disneyplus.com/browse/entity-67d120a3-5d6d-4b7d-9e0f-e2bff9936702"
       },
       {
         "site": "crunchyroll",
@@ -51395,6 +52485,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CKNQQ825"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-ef1f6dca-3c58-4423-8417-c23a78035cbf"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -51760,6 +52856,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27453"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/560-1"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -51980,7 +53082,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2PicDV8a8EVk"
+        "url": "https://www.disneyplus.com/browse/entity-7326e679-8d92-4e50-b9ec-dd2706009491"
       },
       {
         "site": "nicovideo",
@@ -52057,6 +53159,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GG5H5X389/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-9e4b5324-6928-4a8f-9a94-9796778ca4fd"
       },
       {
         "site": "nicovideo",
@@ -52596,7 +53704,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2gt2sWpbdw1j"
+        "url": "https://www.disneyplus.com/browse/entity-c0ea9713-7711-4302-aa68-eeddd9fd1604"
       },
       {
         "site": "unext",
@@ -53138,6 +54246,14 @@
       "冒險",
       "劇情",
       "動作"
+    ],
+    "streamings": [
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/218-942"
+      }
     ]
   },
   {
@@ -53379,6 +54495,12 @@
         "url": "https://www.crunchyroll.com/series/G9VHN91DJ/"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-aa29d66a-680e-48ee-910c-cf30423cd4c7"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -53436,7 +54558,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4HFbN55sAh0i"
+        "url": "https://www.disneyplus.com/browse/entity-d45b72d4-3c8d-4961-960a-c0c182890189"
       },
       {
         "site": "nicovideo",
@@ -53708,7 +54830,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5FMsdoZFLAAb"
+        "url": "https://www.disneyplus.com/browse/entity-fc20b0bc-90b6-45b3-b56a-ad3a5cb2b855"
       },
       {
         "site": "muse_hk",
@@ -53792,6 +54914,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0076918"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-55"
       },
       {
         "site": "bilibili",
@@ -56204,6 +57332,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CYZMC21H"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-bb321c83-2843-41ec-9885-dbdc8e83262e"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -56271,7 +57405,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/fet1h9jqmrAM"
+        "url": "https://www.disneyplus.com/browse/entity-1ad522c4-bd79-464f-b483-c2fa01aaca2e"
       },
       {
         "site": "crunchyroll",
@@ -56346,7 +57480,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6SsOy9HQ2imE"
+        "url": "https://www.disneyplus.com/browse/entity-e3b51d52-7a89-4e3a-b749-dd04f2617267"
       },
       {
         "site": "prime",
@@ -56434,7 +57568,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5I6JkWfEmf0M"
+        "url": "https://www.disneyplus.com/browse/entity-c0ed3ad5-47e8-42f1-b54e-e22f5a7d98e9"
       },
       {
         "site": "nicovideo",
@@ -56729,7 +57863,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4Afet1Q421gy"
+        "url": "https://www.disneyplus.com/browse/entity-571475d5-8b1a-453f-a57f-26bb4dd13304"
       },
       {
         "site": "prime",
@@ -56794,6 +57928,18 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0CGHXK5CN"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-96c09556-5d7d-4c27-b005-f828e008b506"
+      },
+      {
+        "site": "netflix",
+        "name": "Netflix",
+        "region": "全球",
+        "url": "https://www.netflix.com/title/81696498"
       },
       {
         "site": "unext",
@@ -57000,7 +58146,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/53ckjHHZBSuJ"
+        "url": "https://www.disneyplus.com/browse/entity-1b5b2577-7510-43af-bc59-07c076aa9521"
       },
       {
         "site": "unext",
@@ -57094,6 +58240,12 @@
         "name": "Netflix",
         "region": "全球",
         "url": "https://www.netflix.com/title/81710853"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-a8f662ae-2d45-43e6-823a-299c571851f4"
       },
       {
         "site": "muse_hk",
@@ -57310,7 +58462,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5QpjFWF5ssvK"
+        "url": "https://www.disneyplus.com/browse/entity-4b2ac871-bc5a-4d1a-bacb-833a2f74b8d7"
       },
       {
         "site": "crunchyroll",
@@ -57388,6 +58540,12 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://ani.gamer.com.tw/animeRef.php?sn=113135"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-b042544d-cd7d-40c6-9be4-db79666a1b51"
       },
       {
         "site": "muse_hk",
@@ -57721,6 +58879,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0BZGV8WZP"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-174242bf-6496-43d7-b803-ae7531446b01"
       },
       {
         "site": "nicovideo",
@@ -58280,6 +59444,12 @@
         "name": "Netflix",
         "region": "全球",
         "url": "https://www.netflix.com/title/81765372"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-8ab2c3fb-77f2-4456-ac24-423eaf7fe1d0"
       }
     ]
   },
@@ -59030,6 +60200,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0282796"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/54-109"
       }
     ]
   },
@@ -59158,7 +60334,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6tGY0LGgFeWE"
+        "url": "https://www.disneyplus.com/browse/entity-40d3aba2-35f5-4abf-8a55-bc13cd2bdc88"
       },
       {
         "site": "crunchyroll",
@@ -59314,7 +60490,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5CNwVLpigBya"
+        "url": "https://www.disneyplus.com/browse/entity-2669e687-614f-4002-9093-907fd49d2b0b"
       },
       {
         "site": "nicovideo",
@@ -59385,7 +60561,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7f5nQmglu4HW"
+        "url": "https://www.disneyplus.com/browse/entity-5868581c-7bd9-474a-8db0-230ed71a890c"
       },
       {
         "site": "prime",
@@ -59559,6 +60735,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0B1BC8SFS"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-1f32fa8f-de45-443d-944b-f31189f4f5b1"
       },
       {
         "site": "muse_hk",
@@ -59826,6 +61008,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GYEXQKJG6/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-462e13df-02d5-4b76-beea-1b6e225eab18"
       },
       {
         "site": "abema",
@@ -60434,6 +61622,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0B66J8GVM"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-776554e5-1cf1-42ee-b33d-579fa35862ef"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -60870,7 +62064,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6C7HChDy39QZ"
+        "url": "https://www.disneyplus.com/browse/entity-3d5e7ac2-84b5-4682-9172-e56f70e9b0f5"
       },
       {
         "site": "bilibili",
@@ -61046,7 +62240,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1WUo7sgngr1w"
+        "url": "https://www.disneyplus.com/browse/entity-6c1cfdcd-a3b1-428a-8fe9-aa917d5b6371"
       },
       {
         "site": "unext",
@@ -62012,7 +63206,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/fet1h9jqmrAM"
+        "url": "https://www.disneyplus.com/browse/entity-1ad522c4-bd79-464f-b483-c2fa01aaca2e"
       },
       {
         "site": "crunchyroll",
@@ -62189,7 +63383,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4lgHH2jdAefe"
+        "url": "https://www.disneyplus.com/browse/entity-0b03414a-4d1d-4f84-b296-1472c86ae49a"
       },
       {
         "site": "nicovideo",
@@ -62251,7 +63445,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3AHbeFV7Lqvn"
+        "url": "https://www.disneyplus.com/browse/entity-5e235d03-75bc-4322-9c10-c2e49a1ca26d"
       },
       {
         "site": "prime",
@@ -62477,7 +63671,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2nf9RP94zWtE"
+        "url": "https://www.disneyplus.com/browse/entity-8e56ca4d-5d3f-4f5a-a3f4-f8cbc8ae9605"
       },
       {
         "site": "crunchyroll",
@@ -62676,6 +63870,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/G8DHV7WJP/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-d202a4d7-be24-433c-97cd-d3558eb87cb9"
       },
       {
         "site": "muse_hk",
@@ -63074,7 +64274,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/27OVvACG0ySD"
+        "url": "https://www.disneyplus.com/browse/entity-f94bf091-b30d-43ca-ba1e-548ccb28e19b"
       },
       {
         "site": "netflix",
@@ -64238,7 +65438,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6GnOjMITmVWg"
+        "url": "https://www.disneyplus.com/browse/entity-b08699d7-2921-46dd-b647-d3d50d74f374"
       },
       {
         "site": "unext",
@@ -64467,6 +65667,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24953"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-89"
       }
     ]
   },
@@ -64636,7 +65842,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6LJhlNWYcdjJ"
+        "url": "https://www.disneyplus.com/browse/entity-9d2ab176-0b3c-476f-a989-0578876b018d"
       },
       {
         "site": "unext",
@@ -64751,7 +65957,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7ipu8UcqkQmx"
+        "url": "https://www.disneyplus.com/browse/entity-abd41a88-5495-49fb-9933-62c13d90e1d6"
       },
       {
         "site": "prime",
@@ -64886,7 +66092,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球/日本",
-        "url": "https://www.disneyplus.com/series/view/5D0Qx5ecSvHm"
+        "url": "https://www.disneyplus.com/browse/entity-5172153f-67d2-4011-bd11-6bec28ba0470"
       },
       {
         "site": "prime",
@@ -64938,7 +66144,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2acpp30VYtWd"
+        "url": "https://www.disneyplus.com/browse/entity-2f6d138f-90f5-445e-a5d4-0484ef5b5b40"
       },
       {
         "site": "prime",
@@ -67087,7 +68293,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1DuIg0wour9D"
+        "url": "https://www.disneyplus.com/browse/entity-b93ccc0a-2aae-42fb-b598-b1d98f33d751"
       },
       {
         "site": "prime",
@@ -67169,7 +68375,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/75QaYcu3qT7z"
+        "url": "https://www.disneyplus.com/browse/entity-90162903-1f88-4a93-ac1c-738b2f5f252a"
       },
       {
         "site": "nicovideo",
@@ -67188,6 +68394,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25184"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-2xrwzkrsieb"
       }
     ]
   },
@@ -67267,6 +68479,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GMTE00194450/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-7c74ce17-ce8d-42d7-b2b5-afc0db501194"
       },
       {
         "site": "nicovideo",
@@ -67351,7 +68569,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3ucbeCn14Hfw"
+        "url": "https://www.disneyplus.com/browse/entity-556ff383-5b3e-40b7-b9d6-846ea8c865ae"
       },
       {
         "site": "prime",
@@ -67469,7 +68687,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5Y5wbhrBl6qZ"
+        "url": "https://www.disneyplus.com/browse/entity-b1d7c774-12c5-4191-9769-0e3f8f31ec40"
       },
       {
         "site": "crunchyroll",
@@ -67540,7 +68758,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3UstWwUS9zx1"
+        "url": "https://www.disneyplus.com/browse/entity-7a52ea44-1744-45f1-9a9f-fcc4d3a8eded"
       },
       {
         "site": "prime",
@@ -68148,7 +69366,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2Utx4YHOeV9U"
+        "url": "https://www.disneyplus.com/browse/entity-9da85780-0c66-42f0-946f-3fc54d84caf7"
       },
       {
         "site": "crunchyroll",
@@ -68225,6 +69443,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FM831WX4"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-0592a2af-da57-4531-bbc3-2ecfdbd98ead"
       },
       {
         "site": "nicovideo",
@@ -68644,7 +69868,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5AiiTRJ7OaKg"
+        "url": "https://www.disneyplus.com/browse/entity-2bd9a5cd-ab23-40ec-b211-4c87f2e94528"
       },
       {
         "site": "bilibili",
@@ -68706,6 +69930,18 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GR757DMKY/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5082003a-3e9e-44c1-bac0-1ddac939e1ca"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B09J1XT545"
       },
       {
         "site": "unext",
@@ -69697,6 +70933,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0260743"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/54-109"
       }
     ]
   },
@@ -69763,7 +71005,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5dX5AAqsoaiY"
+        "url": "https://www.disneyplus.com/browse/entity-ec6c4ce5-e44b-4bc5-8f6c-b96c8c3a9fc3"
       },
       {
         "site": "prime",
@@ -69989,6 +71231,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24792"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/248-1"
       },
       {
         "site": "bilibili",
@@ -70337,6 +71585,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FPYPWNT4"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-a9a50502-5c5c-4e57-afb6-c13e851c7348"
+      },
+      {
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
@@ -70475,6 +71729,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GMTE00117460/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-dba24845-1967-4a91-b5c4-f2a2b0b7b7ee"
       },
       {
         "site": "unext",
@@ -72553,7 +73813,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1WUo7sgngr1w"
+        "url": "https://www.disneyplus.com/browse/entity-6c1cfdcd-a3b1-428a-8fe9-aa917d5b6371"
       },
       {
         "site": "crunchyroll",
@@ -72637,7 +73897,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/53ckjHHZBSuJ"
+        "url": "https://www.disneyplus.com/browse/entity-1b5b2577-7510-43af-bc59-07c076aa9521"
       },
       {
         "site": "unext",
@@ -73137,7 +74397,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/33B0cpTnzp4A"
+        "url": "https://www.disneyplus.com/browse/entity-ad5d5ceb-a3eb-4966-b06d-f24452088210"
       },
       {
         "site": "crunchyroll",
@@ -73378,6 +74638,12 @@
         "url": "https://ani.gamer.com.tw/animeRef.php?sn=112675"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-b042544d-cd7d-40c6-9be4-db79666a1b51"
+      },
+      {
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
@@ -73513,6 +74779,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GG5H5X7JV/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-c531fe4a-2437-46e6-8e6d-c2c33dcf93f9"
       },
       {
         "site": "muse_hk",
@@ -75109,6 +76381,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0F2GYTYX1"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-f2991556-a6b0-4853-8111-78a1dd80f4ac"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -75267,7 +76545,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3pyQ9PNQeYEX"
+        "url": "https://www.disneyplus.com/browse/entity-4235e9de-8cc4-4430-84ea-1ee4f8f0b3d3"
       },
       {
         "site": "crunchyroll",
@@ -75445,7 +76723,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5Y5wbhrBl6qZ"
+        "url": "https://www.disneyplus.com/browse/entity-b1d7c774-12c5-4191-9769-0e3f8f31ec40"
       },
       {
         "site": "prime",
@@ -75546,7 +76824,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2icwhag0ihkG"
+        "url": "https://www.disneyplus.com/browse/entity-67d120a3-5d6d-4b7d-9e0f-e2bff9936702"
       },
       {
         "site": "crunchyroll",
@@ -75652,6 +76930,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25157"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-188"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -75708,7 +76992,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5dX5AAqsoaiY"
+        "url": "https://www.disneyplus.com/browse/entity-ec6c4ce5-e44b-4bc5-8f6c-b96c8c3a9fc3"
       },
       {
         "site": "prime",
@@ -75789,13 +77073,19 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PL12UaAf_xzfrzEb8v_1R2HTbm_QZ5Omjv"
+        "url": "https://www.youtube.com/show/VLPLS7ZX4b_NaQo?season=2&sbp=CgEyGgBAAUoNUFNZRmVoejl5TGcxYw%253D%253D"
       },
       {
         "site": "prime",
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DGRNRJ1F"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-bf853b8c-3af8-4bd7-9cff-3d350c3dff62"
       },
       {
         "site": "muse_hk",
@@ -77052,6 +78342,18 @@
         "url": "https://www.crunchyroll.com/series/GR757DMKY/"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5082003a-3e9e-44c1-bac0-1ddac939e1ca"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FK55DR7F"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -77106,6 +78408,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24427"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-23aagrwux-zi"
       },
       {
         "site": "bilibili",
@@ -78123,7 +79431,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5D0Qx5ecSvHm"
+        "url": "https://www.disneyplus.com/browse/entity-5172153f-67d2-4011-bd11-6bec28ba0470"
       },
       {
         "site": "prime",
@@ -78332,7 +79640,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6hF9jj7l8Ipz"
+        "url": "https://www.disneyplus.com/browse/entity-3dd9925f-0eb8-46f4-93d0-30ba887fc8d3"
       },
       {
         "site": "crunchyroll",
@@ -78421,6 +79729,12 @@
         "url": "https://www.netflix.com/title/81410810"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5f75f016-4d17-4ea1-81f3-5e36ac846946"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -78481,7 +79795,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7iGL15MOs7hZ"
+        "url": "https://www.disneyplus.com/browse/entity-785752c6-2133-4fda-bfe8-d2870d861399"
       },
       {
         "site": "crunchyroll",
@@ -78662,6 +79976,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25281"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/210-23"
       }
     ]
   },
@@ -80150,6 +81470,12 @@
         "url": "https://www.iqiyi.com/a_18481af6vfd.html"
       },
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0FH7CF2PM"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -81018,7 +82344,7 @@
         "site": "muse_tw",
         "name": "木棉花 YouTube",
         "region": "台灣",
-        "url": "https://www.youtube.com/playlist?list=PL12UaAf_xzfrzEb8v_1R2HTbm_QZ5Omjv"
+        "url": "https://www.youtube.com/show/VLPLS7ZX4b_NaQo?season=2&sbp=CgEyGgBAAUoNUFNZRmVoejl5TGcxYw%253D%253D"
       },
       {
         "site": "gamer",
@@ -81037,6 +82363,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DGRNRJ1F"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-bf853b8c-3af8-4bd7-9cff-3d350c3dff62"
       },
       {
         "site": "muse_hk",
@@ -81118,7 +82450,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/62UPJ0liFk8K"
+        "url": "https://www.disneyplus.com/browse/entity-1f32fa8f-de45-443d-944b-f31189f4f5b1"
       },
       {
         "site": "prime",
@@ -81491,6 +82823,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FPBWVJRQ"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-a6ec5ad2-0cdf-4012-bcd8-06188bf3217a"
+      },
+      {
         "site": "abema",
         "name": "ABEMA",
         "region": "日本",
@@ -81591,6 +82929,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FLDLPBDN"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-a0a832c7-aa75-46a0-b7c0-cbba2d43f623"
       },
       {
         "site": "unext",
@@ -81913,7 +83257,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1WUo7sgngr1w"
+        "url": "https://www.disneyplus.com/browse/entity-6c1cfdcd-a3b1-428a-8fe9-aa917d5b6371"
       },
       {
         "site": "unext",
@@ -83986,6 +85330,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23754"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/512-2"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -84568,7 +85918,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6Zfc01bOlK3f"
+        "url": "https://www.disneyplus.com/browse/entity-d6fe447f-f5d9-4eb0-9254-6a245ce7b6d2"
       },
       {
         "site": "unext",
@@ -85811,7 +87161,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7iGL15MOs7hZ"
+        "url": "https://www.disneyplus.com/browse/entity-785752c6-2133-4fda-bfe8-d2870d861399"
       },
       {
         "site": "prime",
@@ -85896,7 +87246,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/aq3jZz5dNXmv"
+        "url": "https://www.disneyplus.com/browse/entity-d84ec57a-2d27-4d34-bb75-62c641c26299"
       },
       {
         "site": "netflix",
@@ -85975,6 +87325,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GJQHVR74"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-99c35086-cc39-481c-9827-333c0ab15d5a"
       },
       {
         "site": "nicovideo",
@@ -86702,7 +88058,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1qX4vn0iWkXk"
+        "url": "https://www.disneyplus.com/browse/entity-eee7b74b-4706-4960-9abc-3837c64b94a7"
       },
       {
         "site": "nicovideo",
@@ -86917,6 +88273,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23139"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/26-89"
       },
       {
         "site": "bilibili",
@@ -87881,6 +89243,12 @@
     ],
     "streamings": [
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-d484ebe2-e47d-490c-b284-547f429484a7"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -88310,7 +89678,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1WUo7sgngr1w"
+        "url": "https://www.disneyplus.com/browse/entity-6c1cfdcd-a3b1-428a-8fe9-aa917d5b6371"
       },
       {
         "site": "crunchyroll",
@@ -88449,6 +89817,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B07Z8L2PQH"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-a6ec5ad2-0cdf-4012-bcd8-06188bf3217a"
       },
       {
         "site": "nicovideo",
@@ -88740,6 +90114,12 @@
         "url": "https://www.crunchyroll.com/series/GMTE00094107/"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-43f4cde9-e317-4751-90b9-3167c8eb7e17"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -88802,6 +90182,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/G6NVG970Y/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-b042544d-cd7d-40c6-9be4-db79666a1b51"
       },
       {
         "site": "muse_hk",
@@ -88932,6 +90318,18 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FL6BDH97"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-fd94a042-2eda-4125-b037-226197057488"
+      },
+      {
+        "site": "muse_hk",
+        "name": "木棉花 YouTube",
+        "region": "港澳",
+        "url": "https://www.youtube.com/playlist?list=PLdhb9dpgYWlY"
       },
       {
         "site": "nicovideo",
@@ -89820,6 +91218,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23028"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/143-44"
       },
       {
         "site": "bilibili",
@@ -90865,7 +92269,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2icwhag0ihkG"
+        "url": "https://www.disneyplus.com/browse/entity-67d120a3-5d6d-4b7d-9e0f-e2bff9936702"
       },
       {
         "site": "crunchyroll",
@@ -91217,6 +92621,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FJW85NMP"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-807949ed-d2a0-4d43-aa7a-b57677418254"
       },
       {
         "site": "nicovideo",
@@ -92134,6 +93544,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DB9GK331"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-c505e1e7-f8a0-405f-814e-cd9112eb6119"
       },
       {
         "site": "nicovideo",
@@ -93342,7 +94758,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6JukzUyfNAUq"
+        "url": "https://www.disneyplus.com/browse/entity-994436c9-574f-4168-8147-435a4e9f1f75"
       },
       {
         "site": "prime",
@@ -93432,7 +94848,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5D0Qx5ecSvHm"
+        "url": "https://www.disneyplus.com/browse/entity-5172153f-67d2-4011-bd11-6bec28ba0470"
       },
       {
         "site": "prime",
@@ -93509,7 +94925,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1x8GPWt9gtZ5"
+        "url": "https://www.disneyplus.com/browse/entity-62114046-aeac-442f-aa99-21ce55571bb2"
       },
       {
         "site": "muse_hk",
@@ -93649,6 +95065,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DZTVK7WW"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-84be25cb-741a-4357-9831-5fa3e95846a0"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -93712,6 +95134,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0040676"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-55"
       },
       {
         "site": "bilibili",
@@ -93986,7 +95414,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1qX4vn0iWkXk"
+        "url": "https://www.disneyplus.com/browse/entity-eee7b74b-4706-4960-9abc-3837c64b94a7"
       },
       {
         "site": "nicovideo",
@@ -94782,6 +96210,12 @@
         "name": "動畫瘋",
         "region": "台港澳",
         "url": "https://ani.gamer.com.tw/animeRef.php?sn=114047"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-8217fd08-552c-4838-86cf-132d2a16c5f7"
       },
       {
         "site": "muse_hk",
@@ -95743,7 +97177,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4lgHH2jdAefe"
+        "url": "https://www.disneyplus.com/browse/entity-0b03414a-4d1d-4f84-b296-1472c86ae49a"
       },
       {
         "site": "netflix",
@@ -96102,6 +97536,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0FGFL8V51"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-40be7e00-1fb1-403d-a13a-2bc9f9d130a2"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -96221,6 +97661,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0GZ53WX1K"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-7ee9c865-592f-4517-b2cb-067036c224ee"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -96263,6 +97709,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HKXQ7CW1"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-db209e1f-0286-455c-b05a-fc37c2bbadc8"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -96301,6 +97753,12 @@
       "超自然"
     ],
     "streamings": [
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H3SH5KFL"
+      },
       {
         "site": "nicovideo",
         "name": "NicoNico",
@@ -97937,7 +99395,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5kWXixyKeCpg"
+        "url": "https://www.disneyplus.com/browse/entity-bf24c8e0-eb7e-4221-874b-fa32fd23aa34"
       },
       {
         "site": "crunchyroll",
@@ -98039,7 +99497,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5dX5AAqsoaiY"
+        "url": "https://www.disneyplus.com/browse/entity-ec6c4ce5-e44b-4bc5-8f6c-b96c8c3a9fc3"
       },
       {
         "site": "prime",
@@ -98292,6 +99750,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DTVPCCFF"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-a6ec5ad2-0cdf-4012-bcd8-06188bf3217a"
       },
       {
         "site": "nicovideo",
@@ -100478,7 +101942,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5D0Qx5ecSvHm"
+        "url": "https://www.disneyplus.com/browse/entity-5172153f-67d2-4011-bd11-6bec28ba0470"
       },
       {
         "site": "prime",
@@ -100637,7 +102101,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5CNwVLpigBya"
+        "url": "https://www.disneyplus.com/browse/entity-2669e687-614f-4002-9093-907fd49d2b0b"
       },
       {
         "site": "nicovideo",
@@ -100713,7 +102177,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/14LcdK5oARdb"
+        "url": "https://www.disneyplus.com/browse/entity-542d0c62-a5e7-4c0c-bf63-c50937dba5d7"
       },
       {
         "site": "crunchyroll",
@@ -100779,6 +102243,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B07N17SRQ2"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-39b6c728-c550-44fc-afad-1ba87368e4d2"
       },
       {
         "site": "unext",
@@ -102765,7 +104235,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1WUo7sgngr1w"
+        "url": "https://www.disneyplus.com/browse/entity-6c1cfdcd-a3b1-428a-8fe9-aa917d5b6371"
       },
       {
         "site": "crunchyroll",
@@ -103841,7 +105311,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5BZBOhidb5sD"
+        "url": "https://www.disneyplus.com/browse/entity-7ca5f3e3-5f64-4670-ad70-fca7409e2cad"
       },
       {
         "site": "muse_hk",
@@ -104000,6 +105470,18 @@
       "驚悚"
     ],
     "streamings": [
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5de21009-cc2f-492e-964a-3c5901eb96a6"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H41MZR9H"
+      },
       {
         "site": "unext",
         "name": "U-NEXT",
@@ -104369,6 +105851,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22110"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/397-28"
       }
     ]
   },
@@ -105344,7 +106832,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5CNwVLpigBya"
+        "url": "https://www.disneyplus.com/browse/entity-2669e687-614f-4002-9093-907fd49d2b0b"
       },
       {
         "site": "nicovideo",
@@ -106215,6 +107703,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GYQ4MKDZ6/"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/13-47"
       }
     ]
   },
@@ -107009,6 +108503,18 @@
     ],
     "streamings": [
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-5ab642fa-72ce-4aed-867c-cabca31b348e"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HS6JXT1D"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -107623,6 +109129,12 @@
         "url": "https://www.crunchyroll.com/series/GRE50KV36/"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-d53ed322-9ade-4d24-bfce-6ebe59884283"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -107998,6 +109510,12 @@
         "name": "ABEMA",
         "region": "全球/日本",
         "url": "https://abema.tv/video/title/26-65"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球/日本",
+        "url": "https://www.disneyplus.com/browse/entity-218b432c-34ec-449a-ba3f-34e8bf7127a8"
       }
     ]
   },
@@ -108582,6 +110100,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21798"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/19-20"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -109093,6 +110617,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0HRHMJRMM"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-fb900a73-836c-4b54-891d-349c50776d08"
       },
       {
         "site": "unext",
@@ -110046,7 +111576,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/6tGY0LGgFeWE"
+        "url": "https://www.disneyplus.com/browse/entity-40d3aba2-35f5-4abf-8a55-bc13cd2bdc88"
       },
       {
         "site": "netflix",
@@ -110582,6 +112112,12 @@
       "超自然"
     ],
     "streamings": [
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0F3BSNPL3"
+      },
       {
         "site": "nicovideo",
         "name": "NicoNico",
@@ -112362,7 +113898,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5D0Qx5ecSvHm"
+        "url": "https://www.disneyplus.com/browse/entity-5172153f-67d2-4011-bd11-6bec28ba0470"
       },
       {
         "site": "prime",
@@ -112451,7 +113987,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1WUo7sgngr1w"
+        "url": "https://www.disneyplus.com/browse/entity-6c1cfdcd-a3b1-428a-8fe9-aa917d5b6371"
       },
       {
         "site": "crunchyroll",
@@ -113381,6 +114917,12 @@
     ],
     "streamings": [
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-e41bd72a-ba3d-45bb-a77b-592518e8e450"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -113711,6 +115253,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21531"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/203-26"
       },
       {
         "site": "bilibili",
@@ -114619,6 +116167,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B01N6TRHVX"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-6b9627c9-4d5c-4fce-aeff-86c898b325d6"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -114756,6 +116310,12 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GR9P57W96/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-4ffb49f5-b14d-4d4f-ae67-f93014e4e077"
       },
       {
         "site": "nicovideo",
@@ -116694,6 +118254,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21109"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/106-1zxpewrca-r"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -116986,7 +118552,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7iGL15MOs7hZ"
+        "url": "https://www.disneyplus.com/browse/entity-785752c6-2133-4fda-bfe8-d2870d861399"
       },
       {
         "site": "prime",
@@ -117059,6 +118625,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0026853"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-55"
       }
     ]
   },
@@ -117085,7 +118657,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5T2NkOiKJ8Hy"
+        "url": "https://www.disneyplus.com/browse/entity-465fa26c-a934-488b-b530-3229cab50587"
       },
       {
         "site": "crunchyroll",
@@ -117419,6 +118991,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21109"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/106-1zxpewrca-r"
       },
       {
         "site": "bilibili",
@@ -118055,6 +119633,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21176"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/203-26"
       },
       {
         "site": "bilibili",
@@ -118756,6 +120340,12 @@
       "奇幻"
     ],
     "streamings": [
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-bacfa6da-82d8-4af7-8f62-def9ef326fb0"
+      },
       {
         "site": "bilibili",
         "name": "Bilibili",
@@ -120646,6 +122236,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DYF7JSNY"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-6b77d15e-cf31-443d-894c-b004ee5c9f65"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -121850,7 +123446,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1WUo7sgngr1w"
+        "url": "https://www.disneyplus.com/browse/entity-6c1cfdcd-a3b1-428a-8fe9-aa917d5b6371"
       },
       {
         "site": "crunchyroll",
@@ -121932,7 +123528,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/ef5K1s8ifOoQ"
+        "url": "https://www.disneyplus.com/browse/entity-bf853b8c-3af8-4bd7-9cff-3d350c3dff62"
       },
       {
         "site": "prime",
@@ -123264,7 +124860,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/2ZKHXDYwL2uk"
+        "url": "https://www.disneyplus.com/browse/entity-7e4dae83-fac7-4d08-a472-5cc47630c3a0"
       },
       {
         "site": "unext",
@@ -124159,6 +125755,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DW4B8ZCT"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-6b9627c9-4d5c-4fce-aeff-86c898b325d6"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -124681,6 +126283,12 @@
       "超自然"
     ],
     "streamings": [
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0H3MT68MT"
+      },
       {
         "site": "nicovideo",
         "name": "NicoNico",
@@ -125673,6 +127281,18 @@
         "name": "Crunchyroll",
         "region": "全球/日本",
         "url": "https://www.crunchyroll.com/series/GRP585ZQR/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球/日本",
+        "url": "https://www.disneyplus.com/browse/entity-2fb425c7-89ec-4f22-bd98-c38aa44a7a16"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球/日本",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HN3DR2WB"
       }
     ]
   },
@@ -126340,7 +127960,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/1x8GPWt9gtZ5"
+        "url": "https://www.disneyplus.com/browse/entity-62114046-aeac-442f-aa99-21ce55571bb2"
       },
       {
         "site": "prime",
@@ -126415,7 +128035,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7iGL15MOs7hZ"
+        "url": "https://www.disneyplus.com/browse/entity-785752c6-2133-4fda-bfe8-d2870d861399"
       },
       {
         "site": "prime",
@@ -126678,6 +128298,12 @@
       "超自然"
     ],
     "streamings": [
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0F3WMCKTN"
+      },
       {
         "site": "nicovideo",
         "name": "NicoNico",
@@ -128598,7 +130224,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5CNwVLpigBya"
+        "url": "https://www.disneyplus.com/browse/entity-2669e687-614f-4002-9093-907fd49d2b0b"
       },
       {
         "site": "netflix",
@@ -129665,6 +131291,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20215"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-23aagrwux-zi"
       }
     ]
   },
@@ -130406,6 +132038,18 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GRP585ZQR/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-2fb425c7-89ec-4f22-bd98-c38aa44a7a16"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HN3DR2WB"
       },
       {
         "site": "unext",
@@ -132060,6 +133704,12 @@
         "url": "https://www.iqiyi.com/a_19rrhc1049.html"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-148f6f3d-a0ad-436a-86ef-dcba06f206e7"
+      },
+      {
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
@@ -132329,6 +133979,18 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GRP585ZQR/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-2fb425c7-89ec-4f22-bd98-c38aa44a7a16"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HN3DR2WB"
       },
       {
         "site": "unext",
@@ -135739,7 +137401,13 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3C5tievh5GXE"
+        "url": "https://www.disneyplus.com/browse/entity-5082003a-3e9e-44c1-bac0-1ddac939e1ca"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HRDJRTPZ"
       },
       {
         "site": "nicovideo",
@@ -137562,6 +139230,12 @@
         "url": "https://www.amazon.co.jp/gp/video/detail/B0DYV91JR5"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-a6ec5ad2-0cdf-4012-bcd8-06188bf3217a"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -139251,7 +140925,7 @@
   },
   {
     "id": "anilist-20515",
-    "titleZh": "STAND BY ME 多啦 A 夢",
+    "titleZh": "STAND BY ME 多啦 A 夢 3D",
     "titleEn": "STAND BY ME Doraemon",
     "titleJa": "STAND BY ME ドラえもん",
     "coverImageGamer": "",
@@ -139516,7 +141190,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7iGL15MOs7hZ"
+        "url": "https://www.disneyplus.com/browse/entity-785752c6-2133-4fda-bfe8-d2870d861399"
       },
       {
         "site": "prime",
@@ -139746,7 +141420,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3Pp9ZA33jd8c"
+        "url": "https://www.disneyplus.com/browse/entity-28253386-9572-4a80-b880-0aca28015637"
       },
       {
         "site": "nicovideo",
@@ -141926,6 +143600,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20332"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/19-189"
       },
       {
         "site": "bilibili",
@@ -144832,6 +146512,12 @@
         "url": "https://www.iqiyi.com/a_19rrgjao65.html"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-62a1a22a-b4d0-493c-914c-5f30af24fe4f"
+      },
+      {
         "site": "muse_hk",
         "name": "木棉花 YouTube",
         "region": "港澳",
@@ -145343,6 +147029,12 @@
     ],
     "streamings": [
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-baa808f7-921a-4cee-8348-58b10d781602"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -145595,6 +147287,18 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GRP585ZQR/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-2fb425c7-89ec-4f22-bd98-c38aa44a7a16"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HN3DR2WB"
       },
       {
         "site": "unext",
@@ -146236,6 +147940,12 @@
       "超自然"
     ],
     "streamings": [
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0GXR7LK9T"
+      },
       {
         "site": "nicovideo",
         "name": "NicoNico",
@@ -147187,7 +148897,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/4C8VrpY7qjib"
+        "url": "https://www.disneyplus.com/browse/entity-078ed22e-62b4-4bfb-b83f-ad96f78583f6"
       },
       {
         "site": "nicovideo",
@@ -148071,7 +149781,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/5D0Qx5ecSvHm"
+        "url": "https://www.disneyplus.com/browse/entity-5172153f-67d2-4011-bd11-6bec28ba0470"
       },
       {
         "site": "prime",
@@ -148160,7 +149870,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/7f5nQmglu4HW"
+        "url": "https://www.disneyplus.com/browse/entity-5868581c-7bd9-474a-8db0-230ed71a890c"
       },
       {
         "site": "prime",
@@ -148734,6 +150444,12 @@
         "name": "愛奇藝",
         "region": "亞洲",
         "url": "https://www.iqiyi.com/a_19rrjwznfd.html"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-e805db24-828f-44db-86dd-2440bacbaded"
       },
       {
         "site": "nicovideo",
@@ -150586,6 +152302,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20615"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/143-44"
       },
       {
         "site": "bilibili",
@@ -152588,6 +154310,12 @@
     ],
     "streamings": [
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0F3MWGYJ1"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -153011,6 +154739,12 @@
         "name": "Netflix",
         "region": "全球",
         "url": "https://www.netflix.com/title/80198443"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-63ff7ebc-de10-4832-a27c-0b25572d7d58"
       },
       {
         "site": "unext",
@@ -154088,6 +155822,12 @@
         "url": "https://www.crunchyroll.com/series/GR49G9VP6/"
       },
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-a6ec5ad2-0cdf-4012-bcd8-06188bf3217a"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -154478,7 +156218,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3caNQEt8Sljs"
+        "url": "https://www.disneyplus.com/browse/entity-86fd402c-206b-410d-8750-3b7906943659"
       },
       {
         "site": "nicovideo",
@@ -154899,6 +156639,18 @@
         "name": "Crunchyroll",
         "region": "全球",
         "url": "https://www.crunchyroll.com/series/GRP585ZQR/"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-2fb425c7-89ec-4f22-bd98-c38aa44a7a16"
+      },
+      {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0HN3DR2WB"
       },
       {
         "site": "unext",
@@ -157910,6 +159662,12 @@
     ],
     "streamings": [
       {
+        "site": "prime",
+        "name": "Prime Video",
+        "region": "全球",
+        "url": "https://www.amazon.co.jp/gp/video/detail/B0F555V9Z1"
+      },
+      {
         "site": "nicovideo",
         "name": "NicoNico",
         "region": "日本",
@@ -158100,6 +159858,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10851"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/25-24ymbcanddfj"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -158247,6 +160011,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10850"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/203-26"
       },
       {
         "site": "bilibili",
@@ -159588,7 +161358,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3Aj1LKAFaZRJ"
+        "url": "https://www.disneyplus.com/browse/entity-899aafd3-36c1-42cc-91e4-2dd23c34c5e1"
       },
       {
         "site": "viu",
@@ -162053,6 +163823,12 @@
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10849"
       },
       {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/203-26"
+      },
+      {
         "site": "bilibili",
         "name": "Bilibili",
         "region": "中國",
@@ -162362,6 +164138,12 @@
         "name": "U-NEXT",
         "region": "日本",
         "url": "https://video.unext.jp/title/SID0016170"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/397-31"
       },
       {
         "site": "bilibili",
@@ -163249,6 +165031,12 @@
       "超能力"
     ],
     "streamings": [
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-9bf372ed-5b4c-45a1-bf55-436b89e2003e"
+      },
       {
         "site": "unext",
         "name": "U-NEXT",
@@ -164867,6 +166655,12 @@
     ],
     "streamings": [
       {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-b9f68c48-0d51-40d4-b9e5-21dc9d72e325"
+      },
+      {
         "site": "unext",
         "name": "U-NEXT",
         "region": "日本",
@@ -165268,7 +167062,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/oPxWI7yf6WHt"
+        "url": "https://www.disneyplus.com/browse/entity-75edff0d-f0b1-4f26-8ac0-e89ed788c0a6"
       },
       {
         "site": "prime",
@@ -165460,6 +167254,12 @@
         "name": "d動畫商城",
         "region": "日本",
         "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21220"
+      },
+      {
+        "site": "abema",
+        "name": "ABEMA",
+        "region": "日本",
+        "url": "https://abema.tv/video/title/143-43"
       }
     ]
   },
@@ -165673,6 +167473,12 @@
         "name": "Prime Video",
         "region": "全球",
         "url": "https://www.amazon.co.jp/gp/video/detail/B0H875M3RK"
+      },
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-d3ed819b-e026-4453-9875-809c42690ecf"
       },
       {
         "site": "unext",
@@ -166319,6 +168125,12 @@
       "音樂"
     ],
     "streamings": [
+      {
+        "site": "disneyplus",
+        "name": "Disney+",
+        "region": "全球",
+        "url": "https://www.disneyplus.com/browse/entity-c30b72f8-cbf3-4b86-a598-b9700ac29596"
+      },
       {
         "site": "unext",
         "name": "U-NEXT",
@@ -170529,7 +172341,7 @@
         "site": "disneyplus",
         "name": "Disney+",
         "region": "全球",
-        "url": "https://www.disneyplus.com/series/view/3Nyy9miRBMbI"
+        "url": "https://www.disneyplus.com/browse/entity-72d6abbc-576d-4022-8fa2-097ceb7efdc1"
       },
       {
         "site": "unext",

@@ -1,15 +1,15 @@
 =====================================
 AniSpace 每日任務完整執行 Log
-執行時間: 2026/12/25 下午5:34:49
+執行時間: 2026/12/26 下午5:09:21
 =====================================
 
 🚀 開始執行 AniSpace 完整每日自動化排程...
 
-▶ [下午5:34:49] 執行步驟: 1. 爬取最新動畫與洗滌 (anime_crawler)
+▶ [下午5:09:21] 執行步驟: 1. 爬取最新動畫與洗滌 (anime_crawler)
 -------------------------------------
 📦 正在下載 bangumi-data 字典檔...
 💾 已將 bangumi-data 完整字典檔寫入本地: /home/runner/work/AniSpace/AniSpace/public/bangumi_data.json
-✅ 字典檔載入完成，共建立 8289 筆 AniList ID 映射，8937 筆日文標題 100% 精確映射。
+✅ 字典檔載入完成，共建立 8341 筆 AniList ID 映射，8959 筆日文標題 100% 精確映射。
 
 🔍 正在爬取: 2010 年 WINTER 季 (Limit: 50)...
 🚀 取得 50 部動畫資料，進行本地超高速清洗...
@@ -218,17 +218,13 @@ AniSpace 每日任務完整執行 Log
 🔍 正在爬取: 2027 年 WINTER 季 (Limit: 60)...
 🚀 取得 60 部動畫資料，進行本地超高速清洗...
 
-🤖 發現 3 部近期動畫缺乏翻譯，開始呼叫 Gemini AI...
+🤖 發現 4 部近期動畫缺乏翻譯，開始呼叫 Gemini AI...
+✅ AI 翻譯完成，更新了 1 筆資料至 custom_override.json
 ✅ 已將所有動畫是否有對應 bangumi_data 資料之紀錄 (3841 筆) 寫入額外 JSON: public/bangumi_mapping_record.json
 
-⚡ 啟動本地程式化標題正規化對照引擎：針對 435 部無對應動畫，開始進行極速正規化比對...
+⚡ 啟動本地程式化標題正規化對照引擎：針對 423 部無對應動畫，開始進行極速正規化比對...
 ✨ 本地程式化正規化對照執行完畢！共成功對齊 0 部動畫 (耗時近乎 0 秒，零 Token 消耗)！
 
-🔄 [bangumiDataTitle 匯入翻譯] [anilist-204747] "一拳超人 第3季 Part 2" ➜ "一拳超人 第三季 第2部分"
-🔄 [bangumiDataTitle 匯入翻譯] [anilist-209980] "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～S2" ➜ "在異世界獲得超強能力的我，在現實世界照樣無敵～等級提升改變人生命運～ 第二季"
-🔄 [bangumiDataTitle 匯入翻譯] [anilist-183960] "異世界Munchkin ―保持HP1的最強最速地下城攻略―" ➜ "異世界小白玩家 －用 HP1 展開最強最快的迷宮攻略－"
-🔄 [bangumiDataTitle 匯入翻譯] [anilist-217011] "貓與龍 第2季" ➜ "貓與龍 第二季"
-🔄 [bangumiDataTitle 匯入翻譯] [anilist-214055] "虎鶇-TSUGUMI PROJECT-" ➜ "虎鶇 -TSUGUMI PROJECT-"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-213657] "夜櫻家大作戰 第二季 後篇" ➜ "夜櫻家大作戰 第二季 第2部分"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-178972] "GROTESQQQUE-怪誕-" ➜ "GROTESQQQUE -怪異-"
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-133124] "劇場版 Free!–the Final Stroke– 後編" ➜ "劇場版 Free! 男子游泳部 -the Final Stroke- 後篇"
@@ -256,17 +252,38 @@ AniSpace 每日任務完整執行 Log
 🔄 [bangumiDataTitle 匯入翻譯] [anilist-8619] "大小姐×執事！OVA" ➜ "管家後宮學園"
 
 🔍 開始執行增量式動畫瘋網址洗滌與快取檢查...
-📦 成功載入 bangumi-data 字典，映射 1721 筆 AniList ID 及 1803 筆 100% 精確日文標題。
-📦【動畫瘋洗滌檢驗】偵測到 18 筆尚未正確綁定為動畫瘋播放連結的項目，啟動溫和單線程平穩檢閱洗滌（間隔 1 秒，防封鎖）...
-⏳ 洗滌進度: 18 / 18 (本次成功轉換: 0)
-✅ 動畫瘋網址洗滌完成！本次新成功洗滌 0 筆作品。
+📦 成功載入 bangumi-data 字典，映射 1753 筆 AniList ID 及 1818 筆 100% 精確日文標題。
+📦【動畫瘋洗滌檢驗】偵測到 31 筆尚未正確綁定為動畫瘋播放連結的項目，啟動溫和單線程平穩檢閱洗滌（間隔 1 秒，防封鎖）...
+✏️ [繁中標題校正] 進入百科頁面第一件事，將繁體中文翻譯同步為巴哈百科官方標題 (僅寫入 custom_override.json，不覆蓋 anime_data.json): "隻狼：NO DEFEAT" ➜ "《隻狼：永不擊敗》"
+⏳ 洗滌進度: 25 / 31 (本次成功轉換: 0)
+⏳ 洗滌進度: 31 / 31 (本次成功轉換: 1)
+✅ 動畫瘋網址洗滌完成！本次新成功洗滌 1 筆作品。
 ✅ 已將 3841 筆 Bangumi 字典對應紀錄與回填統計寫入 public/bangumi_mapping_record.json！
 
 =====================================
 📋 本次爬蟲執行結果總結：
-【動畫爬蟲】完成。本次實際抓取 3540 筆，經 ID 比對合併後資料庫共 3841 筆，新增資料 0 筆，AI 翻譯 0 筆。
-📈 Bangumi 字典對應與授權回填：共 3406 部動畫成功對照字典並無條件整合去重播放授權！
-🔗 未對應 bangumi_data 動畫數量：435 部 (完整清單已隨信附帶)
+【動畫爬蟲】完成。本次實際抓取 3540 筆，經 ID 比對合併後資料庫共 3841 筆，新增資料 0 筆，AI 翻譯 1 筆。
+📈 Bangumi 字典對應與授權回填：共 3418 部動畫成功對照字典並無條件整合去重播放授權！
+🤖 AI 翻譯動畫：
+- 攻殼機動隊 THE GHOST IN THE SHELL
+🛡️ 洗滌成功的動畫 (共 1 部)：
+- 《青之蘆葦 第二季》
+  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=145035
+  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=51810
+🎉 新增對應 bangumi_data 的動畫清單 (共 12 部)：
+- 《香格里拉・開拓異境～糞作獵手挑戰神作～ 第三季》 ➜ 成功對應至字典：シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season (BGM ID: 548905)
+- 《隻狼：永不擊敗》 ➜ 成功對應至字典：SEKIRO: NO DEFEAT (BGM ID: 707262)
+- 《我是不才惡女～雛宮蝶鼠互換傳～ 第2部分》 ➜ 成功對應至字典：ふつつかな悪女ではございますが～雛宮蝶鼠とりかえ伝～(第2クール) (BGM ID: 705345)
+- 《一式警花動了戀心。》 ➜ 成功對應至字典：一式さんは恋を知りたい。 (BGM ID: 598013)
+- 《結界師的一輪華》 ➜ 成功對應至字典：結界師の一輪華 (BGM ID: 579425)
+- 《迪士尼扭曲仙境：動畫版 - 莽原之爪篇》 ➜ 成功對應至字典：ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～ (BGM ID: 524988)
+- 《我與悠哥哥！》 ➜ 成功對應至字典：俺と悠兄！ (BGM ID: 545967)
+- 《阿爾卡納蒂亞》 ➜ 成功對應至字典：アルカナディア (BGM ID: 529682)
+- 《狼與辛香料：MERCHANT MEETS THE WISE WOLF 第二季》 ➜ 成功對應至字典：狼と香辛料 MERCHANT MEETS THE WISE WOLF(第2期) (BGM ID: 514926)
+- 《青之蘆葦 第二季》 ➜ 成功對應至字典：アオアシ Season2 (BGM ID: 555605)
+- 《物語系列 外傳季&怪物季：業物語 火憐逢我》 ➜ 成功對應至字典：業物語 かれんオウガ (BGM ID: 567936)
+- 《鏢人》 ➜ 成功對應至字典：镖人 (BGM ID: 311673)
+🔗 未對應 bangumi_data 動畫數量：423 部 (完整清單已隨信附帶)
 =====================================
 
 🔄 正在建構全系列關聯圖 (Franchise Graph)...
@@ -276,11 +293,16 @@ AniSpace 每日任務完整執行 Log
 
 ✅ 步驟 [1. 爬取最新動畫與洗滌 (anime_crawler)] 執行成功完成。
 
-▶ [下午5:46:54] 執行步驟: 2. 後處理比對與 Override 清理 (post_process)
+▶ [下午5:22:53] 執行步驟: 2. 後處理比對與 Override 清理 (post_process)
 -------------------------------------
-No relevant translation changes detected.
+[Diff] 發現更官方譯名 anilist-189323: 舊譯名 "香格里拉·開拓異境 第三季" ➜ 新譯名 "香格里拉・開拓異境～糞作獵手挑戰神作～ 第三季"，清除過時的 Override: "香格里拉·開拓異境 第三季"
+[Diff] 發現更官方譯名 anilist-217070: 舊譯名 "雖說是卑劣的惡女～雛宮蝶鼠易身傳～ 第二幕" ➜ 新譯名 "我是不才惡女～雛宮蝶鼠互換傳～ 第2部分"，清除過時的 Override: "雖說是卑劣的惡女～雛宮蝶鼠易身傳～ 第二幕"
+[Diff] 發現更官方譯名 anilist-202282: 舊譯名 "迪士尼扭曲仙境 動畫版 第二季「Episode of Savanaclaw」" ➜ 新譯名 "迪士尼扭曲仙境：動畫版 - 莽原之爪篇"，清除過時的 Override: "迪士尼扭曲仙境 動畫版 第二季「Episode of Savanaclaw」"
+[Diff] 發現更官方譯名 anilist-181951: 舊譯名 "狼與香辛料 MERCHANT MEETS THE WISE WOLF 第二季" ➜ 新譯名 "狼與辛香料：MERCHANT MEETS THE WISE WOLF 第二季"，清除過時的 Override: "狼與香辛料 MERCHANT MEETS THE WISE WOLF 第二季"
+[Diff] 發現更官方譯名 anilist-195448: 舊譯名 "〈物語〉系列 Off & Monster Season 業物語 火憐食人魔" ➜ 新譯名 "物語系列 外傳季&怪物季：業物語 火憐逢我"，清除過時的 Override: "〈物語〉系列 Off & Monster Season 業物語 火憐食人魔"
+Updated custom_override.json based on translation diffs.
 Overwrote anime_data_old.json with latest data.
-Created daily backup: anime_data_backup_20261225.json
+Created daily backup: anime_data_backup_20261226.json
 Deleted old backup: anime_data_backup_20260718.json
 Deleted old backup: anime_data_backup_20260719.json
 Deleted old backup: anime_data_backup_20260720.json
@@ -433,30 +455,56 @@ Deleted old backup: anime_data_backup_20261215.json
 Deleted old backup: anime_data_backup_20261216.json
 Deleted old backup: anime_data_backup_20261217.json
 Deleted old backup: anime_data_backup_20261218.json
-Updated dataVersion in package.json and public/data_version.json to: 00259 (259)
+Deleted old backup: anime_data_backup_20261219.json
+Updated dataVersion in package.json and public/data_version.json to: 00260 (260)
 
 ✅ 步驟 [2. 後處理比對與 Override 清理 (post_process)] 執行成功完成。
 
-▶ [下午5:46:54] 執行步驟: 3. 劇情簡介多國語系抓取與 AI 翻譯 (fetch_synopsis)
+▶ [下午5:22:54] 執行步驟: 3. 劇情簡介多國語系抓取與 AI 翻譯 (fetch_synopsis)
 -------------------------------------
+📥 [anilist-189323] 已加入批次佇列: 香格里拉・開拓異境～糞作獵手挑戰神作～ 第三季 (佇列: 1/10)
+📥 [anilist-197620] 已加入批次佇列: 隻狼：永不擊敗 (佇列: 2/10)
+📥 [anilist-217070] 已加入批次佇列: 我是不才惡女～雛宮蝶鼠互換傳～ 第2部分 (佇列: 3/10)
+📥 [anilist-189121] 已加入批次佇列: BanG Dream! MyGO!!!!! // Ave Mujica (佇列: 4/10)
+📥 [anilist-200578] 已加入批次佇列: 一式警花動了戀心。 (佇列: 5/10)
+📥 [anilist-197619] 已加入批次佇列: 結界師的一輪華 (佇列: 6/10)
+📥 [anilist-188546] 已加入批次佇列: 我與悠哥哥！ (佇列: 7/10)
+📥 [anilist-185697] 已加入批次佇列: 阿爾卡納蒂亞 (佇列: 8/10)
+📥 [anilist-181951] 已加入批次佇列: 狼與辛香料：MERCHANT MEETS THE WISE WOLF 第二季 (佇列: 9/10)
+📥 [anilist-195448] 已加入批次佇列: 物語系列 外傳季&怪物季：業物語 火憐逢我 (佇列: 10/10)
 
-🎉 Synopsis fetching complete. Processed 0 animes.
+📦 準備進行 AI 翻譯 (批次: 10)...
+✅ [anilist-189323] AI 翻譯完成: 香格里拉・開拓異境～糞作獵手挑戰神作～ 第三季
+✅ [anilist-197620] AI 翻譯完成: 隻狼：永不擊敗
+✅ [anilist-217070] AI 翻譯完成: 我是不才惡女～雛宮蝶鼠互換傳～ 第2部分
+✅ [anilist-189121] AI 翻譯完成: BanG Dream! MyGO!!!!! // Ave Mujica
+✅ [anilist-200578] AI 翻譯完成: 一式警花動了戀心。
+✅ [anilist-197619] AI 翻譯完成: 結界師的一輪華
+✅ [anilist-188546] AI 翻譯完成: 我與悠哥哥！
+✅ [anilist-185697] AI 翻譯完成: 阿爾卡納蒂亞
+✅ [anilist-181951] AI 翻譯完成: 狼與辛香料：MERCHANT MEETS THE WISE WOLF 第二季
+✅ [anilist-195448] AI 翻譯完成: 物語系列 外傳季&怪物季：業物語 火憐逢我
+📥 [anilist-122508] 已加入批次佇列: 鏢人 (佇列: 1/10)
+
+📦 準備進行 AI 翻譯 (批次: 1)...
+✅ [anilist-122508] AI 翻譯完成: 鏢人
+
+🎉 Synopsis fetching complete. Processed 11 animes.
 
 📊 每日任務劇情簡介統計回報:
 - 當前動畫總數: 3841
-- 沒找到對應 bangumi_data 的數量: 435
+- 沒找到對應 bangumi_data 的數量: 423
 - 本次掃描發現對應資料為空的數量: 84
-- 有劇情簡介的動畫總數量: 3361
-- 本次新增 0 筆簡介
+- 有劇情簡介的動畫總數量: 3372
+- 本次新增 11 筆簡介
 
 ✅ 步驟 [3. 劇情簡介多國語系抓取與 AI 翻譯 (fetch_synopsis)] 執行成功完成。
 
-▶ [下午5:48:32] 執行步驟: 4. 蝦皮周邊比價監控與 AI 分析 (shopee_checker)
+▶ [下午5:57:02] 執行步驟: 4. 蝦皮周邊比價監控與 AI 分析 (shopee_checker)
 -------------------------------------
 ====================================
 啟動 Puppeteer 真實商品爬蟲系統...
 準備將 100 筆原始資料交由 Gemini AI 進行分析與篩選...
-✅ Gemini AI 分析完成！保留了 92 項高價值商品。
 ✔️ 正常: MUSE 木棉花官方旗艦店
 ✔️ 正常: 曼迪傳播動漫館
 ✔️ 正常: eslite 誠品
@@ -464,39 +512,71 @@ Updated dataVersion in package.json and public/data_version.json to: 00259 (259)
 ✔️ 正常: TOYeGO 玩具e哥
 
 ✅ 檢查與更新完成！已寫入 /home/runner/work/AniSpace/AniSpace/public/affiliates.json 與 /home/runner/work/AniSpace/AniSpace/public/product_images.json
+Gemini AI 過濾失敗，將退回傳統過濾模式: {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
 
 ✅ 步驟 [4. 蝦皮周邊比價監控與 AI 分析 (shopee_checker)] 執行成功完成。
 
-▶ [下午5:50:10] 執行步驟: 5. 每日總結 Email 寄送 (email_report)
+▶ [下午5:57:31] 執行步驟: 5. 每日總結 Email 寄送 (email_report)
 -------------------------------------
 
 =====================================
-📧 每日執行總結報告摘要 [v1.1.3 - (00259)] (同步印表)：
+📧 每日執行總結報告摘要 [v1.1.3 - (00260)] (同步印表)：
 📌 當前系統版本資訊
 ・應用程式版本號：v1.1.3
-・動畫資料庫版號：(00259)
+・動畫資料庫版號：(00260)
 -------------------------------------
 
-【動畫爬蟲】完成。本次實際抓取 3540 筆，經 ID 比對合併後資料庫共 3841 筆，新增資料 0 筆，AI 翻譯 0 筆。
-📈 Bangumi 字典對應與授權回填：共 3406 部動畫成功對照字典並無條件整合去重播放授權！
-🔗 未對應 bangumi_data 動畫數量：435 部 (完整清單已隨信附帶)
+【動畫爬蟲】完成。本次實際抓取 3540 筆，經 ID 比對合併後資料庫共 3841 筆，新增資料 0 筆，AI 翻譯 1 筆。
+📈 Bangumi 字典對應與授權回填：共 3418 部動畫成功對照字典並無條件整合去重播放授權！
+🤖 AI 翻譯動畫：
+- 攻殼機動隊 THE GHOST IN THE SHELL
+🛡️ 洗滌成功的動畫 (共 1 部)：
+- 《青之蘆葦 第二季》
+  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=145035
+  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=51810
+🎉 新增對應 bangumi_data 的動畫清單 (共 12 部)：
+- 《香格里拉・開拓異境～糞作獵手挑戰神作～ 第三季》 ➜ 成功對應至字典：シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season (BGM ID: 548905)
+- 《隻狼：永不擊敗》 ➜ 成功對應至字典：SEKIRO: NO DEFEAT (BGM ID: 707262)
+- 《我是不才惡女～雛宮蝶鼠互換傳～ 第2部分》 ➜ 成功對應至字典：ふつつかな悪女ではございますが～雛宮蝶鼠とりかえ伝～(第2クール) (BGM ID: 705345)
+- 《一式警花動了戀心。》 ➜ 成功對應至字典：一式さんは恋を知りたい。 (BGM ID: 598013)
+- 《結界師的一輪華》 ➜ 成功對應至字典：結界師の一輪華 (BGM ID: 579425)
+- 《迪士尼扭曲仙境：動畫版 - 莽原之爪篇》 ➜ 成功對應至字典：ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～ (BGM ID: 524988)
+- 《我與悠哥哥！》 ➜ 成功對應至字典：俺と悠兄！ (BGM ID: 545967)
+- 《阿爾卡納蒂亞》 ➜ 成功對應至字典：アルカナディア (BGM ID: 529682)
+- 《狼與辛香料：MERCHANT MEETS THE WISE WOLF 第二季》 ➜ 成功對應至字典：狼と香辛料 MERCHANT MEETS THE WISE WOLF(第2期) (BGM ID: 514926)
+- 《青之蘆葦 第二季》 ➜ 成功對應至字典：アオアシ Season2 (BGM ID: 555605)
+- 《物語系列 外傳季&怪物季：業物語 火憐逢我》 ➜ 成功對應至字典：業物語 かれんオウガ (BGM ID: 567936)
+- 《鏢人》 ➜ 成功對應至字典：镖人 (BGM ID: 311673)
+🔗 未對應 bangumi_data 動畫數量：423 部 (完整清單已隨信附帶)
 
 【蝦皮推廣連結】完成。正常店鋪: 5，失效店鋪: 0
-【AI 商品圖】分析與過濾完畢，精選保留 92 項高價值商品。
+【AI 商品圖】分析與過濾完畢，精選保留 100 項高價值商品。
 
 
 
 【劇情簡介狀態】
 總計收錄: 3841 部動畫
-缺乏簡介: 478 部
-本日新增: 0 筆簡介
+缺乏簡介: 467 部
+本日新增: 11 筆簡介
+新增清單：
+- [anilist-189323] 香格里拉・開拓異境～糞作獵手挑戰神作～ 第三季
+- [anilist-197620] 隻狼：永不擊敗
+- [anilist-217070] 我是不才惡女～雛宮蝶鼠互換傳～ 第2部分
+- [anilist-189121] BanG Dream! MyGO!!!!! // Ave Mujica
+- [anilist-200578] 一式警花動了戀心。
+- [anilist-197619] 結界師的一輪華
+- [anilist-188546] 我與悠哥哥！
+- [anilist-185697] 阿爾卡納蒂亞
+- [anilist-181951] 狼與辛香料：MERCHANT MEETS THE WISE WOLF 第二季
+- [anilist-195448] 物語系列 外傳季&怪物季：業物語 火憐逢我
+- [anilist-122508] 鏢人
 =====================================
 
-✅ 成功寄送每日執行總結報告 Email！（已隨信附帶附件：daily_run_2026-12-25.log, unlinked_anime_list.md）
+✅ 成功寄送每日執行總結報告 Email！（已隨信附帶附件：daily_run_2026-12-26.log, unlinked_anime_list.md）
 
 ✅ 步驟 [5. 每日總結 Email 寄送 (email_report)] 執行成功完成。
 
-▶ [下午5:50:11] 執行步驟: 6. 自動更新網站地圖 (sitemap)
+▶ [下午5:57:32] 執行步驟: 6. 自動更新網站地圖 (sitemap)
 -------------------------------------
 Successfully generated sitemap.xml with 3845 URLs.
 

@@ -32200,7 +32200,7 @@
     "id": "anilist-16934",
     "titleZh": "中二病也想談戀愛！ 閃耀的…聖爆誕祭（Slapstick Noel）",
     "titleJa": "中二病でも恋がしたい! 煌めきの... 聖爆誕祭（スラップステック・ノエル）",
-    "yearSeason": "2013 夏",
+    "yearSeason": "2013 春",
     "hasCorrespondingData": false,
     "matchedType": null,
     "matchedBgmTitle": null,
@@ -42249,5 +42249,27 @@
     "matchedBgmTitle": "メジャー 第1シリーズ",
     "bgmId": "2885",
     "streamingsCount": 5
+  },
+  "anilist-19697": {
+    "id": "anilist-19697",
+    "titleZh": "とある科學の超電磁砲S もっとまるっと超電磁砲",
+    "titleJa": "とある科学の超電磁砲S もっとまるっと超電磁砲",
+    "yearSeason": "2013 夏",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-219621": {
+    "id": "anilist-219621",
+    "titleZh": "迷途偶像地獄變",
+    "titleJa": "はぐれアイドル 地獄変",
+    "yearSeason": "2027 冬",
+    "hasCorrespondingData": true,
+    "matchedType": "A-AniListID",
+    "matchedBgmTitle": "はぐれアイドル地獄変",
+    "bgmId": "718899",
+    "streamingsCount": 1
   }
 }

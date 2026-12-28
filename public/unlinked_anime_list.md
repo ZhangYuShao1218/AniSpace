@@ -1,6 +1,6 @@
 # AniList 與 bangumi-data 尚未連結之動畫清單
 
-本清單列出當前資料庫 ([public/anime_data.json](file:///c:/Users/aaron/Documents/WorkSpace/Animation/public/anime_data.json)) 共 3841 部動畫中，尚未能與 `bangumi-data` 字典檔建立對應連結的 **423 部**動畫條目。
+本清單列出當前資料庫 ([public/anime_data.json](file:///c:/Users/aaron/Documents/WorkSpace/Animation/public/anime_data.json)) 共 3843 部動畫中，尚未能與 `bangumi-data` 字典檔建立對應連結的 **424 部**動畫條目。
 
 > [!NOTE]
 > 這些未連結的條目絕大多數為 **2025/2026 年之後播映的未來新番、續作企劃、OVA、特輯或短期宣傳片**。由於 `bangumi-data` 開源社區主要收錄已開播或當季之正片，對於尚未放送的企劃尚未建檔或標註 AniList ID，因此屬於正常現象。
@@ -265,7 +265,7 @@
 | 256 | `anilist-17641` | デート・ア・ライブ DATE TO DATE | デート・ア・ライブ DATE TO DATE | 2013 秋 |
 | 257 | `anilist-16762` | 未來日記 Redial | 未来日記リダイヤル | 2013 夏 |
 | 258 | `anilist-15037` | 屍體派對 Tortured Souls -受虐靈魂的詛咒- | コープスパーティー Tortured Souls -暴虐された魂の呪叫- | 2013 夏 |
-| 259 | `anilist-16934` | 中二病也想談戀愛！ 閃耀的…聖爆誕祭（Slapstick Noel） | 中二病でも恋がしたい! 煌めきの... 聖爆誕祭（スラップステック・ノエル） | 2013 夏 |
+| 259 | `anilist-16934` | 中二病也想談戀愛！ 閃耀的…聖爆誕祭（Slapstick Noel） | 中二病でも恋がしたい! 煌めきの... 聖爆誕祭（スラップステック・ノエル） | 2013 春 |
 | 260 | `anilist-18857` | 我的妹妹哪有這麼可愛。第二季 ONA特別篇 | 俺の妹がこんなに可愛いわけがない。(ONA) | 2013 夏 |
 | 261 | `anilist-18393` | FAIRY TAIL 魔導少年 × RAVE | FAIRY TAIL × RAVE | 2013 夏 |
 | 262 | `anilist-16444` | 問題兒童都來自異世界？ ～溫泉漫遊記～ | 問題児たちが異世界から来るそうですよ? ～温泉漫遊記～ | 2013 夏 |
@@ -430,3 +430,4 @@
 | 421 | `anilist-3674` | 再見了，絕望先生 序～絕望少女撰集～ | さよなら絶望先生 序〜絶望少女撰集〜 | 2008 冬 |
 | 422 | `anilist-2652` | 哆啦A夢 我出生的日子 | ドラえもん ぼくの生まれた日 | 2002 冬 |
 | 423 | `anilist-188` | 御先祖賛江 | 御先祖賛江 | 1998 秋 |
+| 424 | `anilist-19697` | とある科學の超電磁砲S もっとまるっと超電磁砲 | とある科学の超電磁砲S もっとまるっと超電磁砲 | 2013 夏 |

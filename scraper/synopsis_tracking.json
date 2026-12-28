@@ -20088,5 +20088,15 @@
     "zh": false,
     "ja": false,
     "en": false
+  },
+  "anilist-219621": {
+    "zh": true,
+    "ja": true,
+    "en": true
+  },
+  "anilist-19697": {
+    "zh": false,
+    "ja": false,
+    "en": false
   }
 }

@@ -2117,6 +2117,32 @@
     ]
   },
   {
+    "id": "anilist-219621",
+    "titleZh": "迷途偶像地獄變",
+    "titleEn": "Booty Royale: Never Go Down Without a Fight!",
+    "titleJa": "はぐれアイドル 地獄変",
+    "coverImageGamer": "",
+    "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219621-1Knelst55abX.jpg",
+    "startDate": {
+      "year": 2027,
+      "month": 1,
+      "day": 4
+    },
+    "yearSeason": "2027 冬",
+    "genres": [
+      "動作",
+      "福利"
+    ],
+    "streamings": [
+      {
+        "site": "nicovideo",
+        "name": "NicoNico",
+        "region": "日本",
+        "url": "https://ch.nicovideo.jp/hagureidol"
+      }
+    ]
+  },
+  {
     "id": "anilist-195516",
     "titleZh": "藥師少女的獨語 第三季",
     "titleEn": "The Apothecary Diaries Season 3",
@@ -2193,7 +2219,8 @@
     "yearSeason": "2026 秋",
     "genres": [
       "動作",
-      "奇幻"
+      "奇幻",
+      "超能力"
     ],
     "streamings": [
       {
@@ -4904,6 +4931,7 @@
     "yearSeason": "2026 秋",
     "genres": [
       "喜劇",
+      "後宮",
       "日常",
       "校園",
       "福利"
@@ -148134,25 +148162,6 @@
     ]
   },
   {
-    "id": "anilist-16934",
-    "titleZh": "中二病也想談戀愛！ 閃耀的…聖爆誕祭（Slapstick Noel）",
-    "titleEn": "Love, Chunibyo & Other Delusions: Glimmering...Explosive Festival (Slapstick Noel)",
-    "titleJa": "中二病でも恋がしたい! 煌めきの... 聖爆誕祭（スラップステック・ノエル）",
-    "coverImageGamer": "",
-    "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16934-tq1Ytb82cwwa.png",
-    "startDate": {
-      "year": 2013,
-      "month": 6,
-      "day": 19
-    },
-    "yearSeason": "2013 夏",
-    "genres": [
-      "喜劇",
-      "愛情",
-      "日常"
-    ]
-  },
-  {
     "id": "anilist-15039",
     "titleZh": "劇場版 我們仍未知道那天所看見的花的名字。",
     "titleEn": "Anohana the Movie: The Flower We Saw That Day",
@@ -149734,6 +149743,43 @@
         "region": "中國",
         "url": "https://www.bilibili.com/bangumi/media/md445/"
       }
+    ]
+  },
+  {
+    "id": "anilist-19697",
+    "titleZh": "とある科學の超電磁砲S もっとまるっと超電磁砲",
+    "titleEn": "A Certain Scientific Railgun S Specials",
+    "titleJa": "とある科学の超電磁砲S もっとまるっと超電磁砲",
+    "coverImageGamer": "",
+    "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx19697-0Apv7863NWeU.jpg",
+    "startDate": {
+      "year": 2013,
+      "month": 7,
+      "day": 24
+    },
+    "yearSeason": "2013 夏",
+    "genres": [
+      "喜劇",
+      "科幻"
+    ]
+  },
+  {
+    "id": "anilist-16934",
+    "titleZh": "中二病也想談戀愛！ 閃耀的…聖爆誕祭（Slapstick Noel）",
+    "titleEn": "Love, Chunibyo & Other Delusions: Glimmering...Explosive Festival (Slapstick Noel)",
+    "titleJa": "中二病でも恋がしたい! 煌めきの... 聖爆誕祭（スラップステック・ノエル）",
+    "coverImageGamer": "",
+    "coverImageAniList": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx16934-tq1Ytb82cwwa.png",
+    "startDate": {
+      "year": 2013,
+      "month": 6,
+      "day": 19
+    },
+    "yearSeason": "2013 春",
+    "genres": [
+      "喜劇",
+      "愛情",
+      "日常"
     ]
   },
   {

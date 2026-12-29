@@ -4931,7 +4931,6 @@
     "yearSeason": "2026 秋",
     "genres": [
       "喜劇",
-      "後宮",
       "日常",
       "校園",
       "福利"
@@ -6548,7 +6547,7 @@
   },
   {
     "id": "anilist-177699",
-    "titleZh": "攻殼機動隊 THE GHOST IN THE SHELL",
+    "titleZh": "攻殻機動隊 THE GHOST IN THE SHELL",
     "titleEn": "THE GHOST IN THE SHELL",
     "titleJa": "攻殻機動隊 THE GHOST IN THE SHELL",
     "coverImageGamer": "",
@@ -46570,6 +46569,7 @@
       "冒險",
       "動作",
       "奇幻",
+      "時空輪迴",
       "校園"
     ],
     "streamings": [

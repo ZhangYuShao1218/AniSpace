@@ -791,6 +791,17 @@
     "bgmId": null,
     "streamingsCount": 0
   },
+  "anilist-219621": {
+    "id": "anilist-219621",
+    "titleZh": "迷途偶像地獄變",
+    "titleJa": "はぐれアイドル 地獄変",
+    "yearSeason": "2027 冬",
+    "hasCorrespondingData": true,
+    "matchedType": "A-AniListID",
+    "matchedBgmTitle": "はぐれアイドル地獄変",
+    "bgmId": "718899",
+    "streamingsCount": 1
+  },
   "anilist-195516": {
     "id": "anilist-195516",
     "titleZh": "藥師少女的獨語 第三季",
@@ -1706,7 +1717,7 @@
   },
   "anilist-177699": {
     "id": "anilist-177699",
-    "titleZh": "攻殼機動隊 THE GHOST IN THE SHELL",
+    "titleZh": "攻殻機動隊 THE GHOST IN THE SHELL",
     "titleJa": "攻殻機動隊 THE GHOST IN THE SHELL",
     "yearSeason": "2026 夏",
     "hasCorrespondingData": true,
@@ -32196,17 +32207,6 @@
     "bgmId": null,
     "streamingsCount": 0
   },
-  "anilist-16934": {
-    "id": "anilist-16934",
-    "titleZh": "中二病也想談戀愛！ 閃耀的…聖爆誕祭（Slapstick Noel）",
-    "titleJa": "中二病でも恋がしたい! 煌めきの... 聖爆誕祭（スラップステック・ノエル）",
-    "yearSeason": "2013 春",
-    "hasCorrespondingData": false,
-    "matchedType": null,
-    "matchedBgmTitle": null,
-    "bgmId": null,
-    "streamingsCount": 0
-  },
   "anilist-15039": {
     "id": "anilist-15039",
     "titleZh": "劇場版 我們仍未知道那天所看見的花的名字。",
@@ -32646,6 +32646,28 @@
     "matchedBgmTitle": "翠星のガルガンティア",
     "bgmId": "56091",
     "streamingsCount": 2
+  },
+  "anilist-19697": {
+    "id": "anilist-19697",
+    "titleZh": "とある科學の超電磁砲S もっとまるっと超電磁砲",
+    "titleJa": "とある科学の超電磁砲S もっとまるっと超電磁砲",
+    "yearSeason": "2013 夏",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-16934": {
+    "id": "anilist-16934",
+    "titleZh": "中二病也想談戀愛！ 閃耀的…聖爆誕祭（Slapstick Noel）",
+    "titleJa": "中二病でも恋がしたい! 煌めきの... 聖爆誕祭（スラップステック・ノエル）",
+    "yearSeason": "2013 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
   },
   "anilist-16498": {
     "id": "anilist-16498",
@@ -42249,27 +42271,5 @@
     "matchedBgmTitle": "メジャー 第1シリーズ",
     "bgmId": "2885",
     "streamingsCount": 5
-  },
-  "anilist-19697": {
-    "id": "anilist-19697",
-    "titleZh": "とある科學の超電磁砲S もっとまるっと超電磁砲",
-    "titleJa": "とある科学の超電磁砲S もっとまるっと超電磁砲",
-    "yearSeason": "2013 夏",
-    "hasCorrespondingData": false,
-    "matchedType": null,
-    "matchedBgmTitle": null,
-    "bgmId": null,
-    "streamingsCount": 0
-  },
-  "anilist-219621": {
-    "id": "anilist-219621",
-    "titleZh": "迷途偶像地獄變",
-    "titleJa": "はぐれアイドル 地獄変",
-    "yearSeason": "2027 冬",
-    "hasCorrespondingData": true,
-    "matchedType": "A-AniListID",
-    "matchedBgmTitle": "はぐれアイドル地獄変",
-    "bgmId": "718899",
-    "streamingsCount": 1
   }
 }

@@ -1548,12 +1548,6 @@
     "yearSeason": "2013 夏"
   },
   {
-    "id": "anilist-16934",
-    "titleZh": "中二病也想談戀愛！ 閃耀的…聖爆誕祭（Slapstick Noel）",
-    "titleJa": "中二病でも恋がしたい! 煌めきの... 聖爆誕祭（スラップステック・ノエル）",
-    "yearSeason": "2013 春"
-  },
-  {
     "id": "anilist-18857",
     "titleZh": "我的妹妹哪有這麼可愛。第二季 ONA特別篇",
     "titleJa": "俺の妹がこんなに可愛いわけがない。(ONA)",
@@ -1588,6 +1582,18 @@
     "titleZh": "只要妳說妳喜歡我。某個人",
     "titleJa": "好きっていいなよ。誰かが",
     "yearSeason": "2013 夏"
+  },
+  {
+    "id": "anilist-19697",
+    "titleZh": "とある科學の超電磁砲S もっとまるっと超電磁砲",
+    "titleJa": "とある科学の超電磁砲S もっとまるっと超電磁砲",
+    "yearSeason": "2013 夏"
+  },
+  {
+    "id": "anilist-16934",
+    "titleZh": "中二病也想談戀愛！ 閃耀的…聖爆誕祭（Slapstick Noel）",
+    "titleJa": "中二病でも恋がしたい! 煌めきの... 聖爆誕祭（スラップステック・ノエル）",
+    "yearSeason": "2013 春"
   },
   {
     "id": "anilist-14893",
@@ -2536,11 +2542,5 @@
     "titleZh": "御先祖賛江",
     "titleJa": "御先祖賛江",
     "yearSeason": "1998 秋"
-  },
-  {
-    "id": "anilist-19697",
-    "titleZh": "とある科學の超電磁砲S もっとまるっと超電磁砲",
-    "titleJa": "とある科学の超電磁砲S もっとまるっと超電磁砲",
-    "yearSeason": "2013 夏"
   }
 ]

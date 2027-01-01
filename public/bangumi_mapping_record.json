@@ -8,7 +8,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
     "bgmId": "496391",
-    "streamingsCount": 1
+    "streamingsCount": 3
   },
   "anilist-189323": {
     "id": "anilist-189323",
@@ -19,28 +19,28 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
     "bgmId": "548905",
-    "streamingsCount": 4
+    "streamingsCount": 5
   },
   "anilist-169579": {
     "id": "anilist-169579",
-    "titleZh": "世界頂尖的暗殺者轉生為異世界貴族 Season2",
+    "titleZh": "世界頂尖的暗殺者轉生為異世界貴族 第二季",
     "titleJa": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン",
     "yearSeason": "2027 冬",
     "hasCorrespondingData": true,
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "世界最高の暗殺者、異世界貴族に転生する Season2",
     "bgmId": "456077",
-    "streamingsCount": 1
+    "streamingsCount": 5
   },
   "anilist-171630": {
     "id": "anilist-171630",
     "titleZh": "航海王",
     "titleJa": "THE ONE PIECE",
     "yearSeason": "2027 冬",
-    "hasCorrespondingData": false,
-    "matchedType": null,
-    "matchedBgmTitle": null,
-    "bgmId": null,
+    "hasCorrespondingData": true,
+    "matchedType": "C-ExactTitleJa",
+    "matchedBgmTitle": "THE ONE PIECE",
+    "bgmId": "470667",
     "streamingsCount": 0
   },
   "anilist-204363": {
@@ -63,7 +63,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "気になってる人が男じゃなかった",
     "bgmId": "538296",
-    "streamingsCount": 0
+    "streamingsCount": 2
   },
   "anilist-197620": {
     "id": "anilist-197620",
@@ -74,7 +74,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "SEKIRO: NO DEFEAT",
     "bgmId": "707262",
-    "streamingsCount": 1
+    "streamingsCount": 3
   },
   "anilist-213752": {
     "id": "anilist-213752",
@@ -85,18 +85,18 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "マリッジトキシン -下呂家篇-",
     "bgmId": "664921",
-    "streamingsCount": 2
+    "streamingsCount": 4
   },
   "anilist-202564": {
     "id": "anilist-202564",
-    "titleZh": "既然要畫戀愛漫畫",
+    "titleZh": "要畫就要來真的",
     "titleJa": "描くなるうえは",
     "yearSeason": "2027 冬",
     "hasCorrespondingData": true,
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "描くなるうえは",
     "bgmId": "609634",
-    "streamingsCount": 1
+    "streamingsCount": 4
   },
   "anilist-188892": {
     "id": "anilist-188892",
@@ -239,7 +239,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "BanG Dream! MyGO!!!!! // Ave Mujica",
     "bgmId": "548133",
-    "streamingsCount": 2
+    "streamingsCount": 3
   },
   "anilist-207251": {
     "id": "anilist-207251",
@@ -250,7 +250,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "魔入りました！入間くん if Episode of 魔フィア",
     "bgmId": "625303",
-    "streamingsCount": 2
+    "streamingsCount": 5
   },
   "anilist-200578": {
     "id": "anilist-200578",
@@ -261,7 +261,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "一式さんは恋を知りたい。",
     "bgmId": "598013",
-    "streamingsCount": 2
+    "streamingsCount": 3
   },
   "anilist-197619": {
     "id": "anilist-197619",
@@ -272,7 +272,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "結界師の一輪華",
     "bgmId": "579425",
-    "streamingsCount": 0
+    "streamingsCount": 1
   },
   "anilist-210199": {
     "id": "anilist-210199",
@@ -294,7 +294,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "電撃デイジー",
     "bgmId": "658909",
-    "streamingsCount": 1
+    "streamingsCount": 2
   },
   "anilist-174427": {
     "id": "anilist-174427",
@@ -349,7 +349,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "すだちの魔王城",
     "bgmId": "663525",
-    "streamingsCount": 3
+    "streamingsCount": 7
   },
   "anilist-207782": {
     "id": "anilist-207782",
@@ -371,7 +371,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
     "bgmId": "609035",
-    "streamingsCount": 1
+    "streamingsCount": 3
   },
   "anilist-187303": {
     "id": "anilist-187303",
@@ -382,7 +382,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ジャイアントお嬢様",
     "bgmId": "541410",
-    "streamingsCount": 3
+    "streamingsCount": 4
   },
   "anilist-194030": {
     "id": "anilist-194030",
@@ -415,7 +415,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "風を継ぐもの",
     "bgmId": "584910",
-    "streamingsCount": 3
+    "streamingsCount": 4
   },
   "anilist-197095": {
     "id": "anilist-197095",
@@ -437,7 +437,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "茉莉花官吏伝",
     "bgmId": "590392",
-    "streamingsCount": 2
+    "streamingsCount": 3
   },
   "anilist-209221": {
     "id": "anilist-209221",
@@ -536,7 +536,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "悠久の愚者アズリーの、賢者のすゝめ",
     "bgmId": "625669",
-    "streamingsCount": 4
+    "streamingsCount": 6
   },
   "anilist-209224": {
     "id": "anilist-209224",
@@ -584,14 +584,14 @@
   },
   "anilist-217433": {
     "id": "anilist-217433",
-    "titleZh": "メラ×デス 死神と僕の異常な戀",
+    "titleZh": "至燃×至死 死神與我的異常之戀",
     "titleJa": "メラ×デス 死神と僕の異常な恋",
     "yearSeason": "2027 冬",
     "hasCorrespondingData": true,
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "メラ×デス 死神と僕の異常な恋",
     "bgmId": "708167",
-    "streamingsCount": 0
+    "streamingsCount": 2
   },
   "anilist-215695": {
     "id": "anilist-215695",
@@ -609,10 +609,10 @@
     "titleZh": "小春與小元 ～70歲，首次育兒～",
     "titleJa": "ハルとゲン ～70歳、はじめての子育て～",
     "yearSeason": "2027 冬",
-    "hasCorrespondingData": false,
-    "matchedType": null,
-    "matchedBgmTitle": null,
-    "bgmId": null,
+    "hasCorrespondingData": true,
+    "matchedType": "A-AniListID",
+    "matchedBgmTitle": "ハルとゲン ～70歳、はじめての子育て～",
+    "bgmId": "701566",
     "streamingsCount": 0
   },
   "anilist-217129": {
@@ -635,7 +635,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "真の聖女である私は追放されました。だからこの国はもう終わりです",
     "bgmId": "677162",
-    "streamingsCount": 1
+    "streamingsCount": 3
   },
   "anilist-206798": {
     "id": "anilist-206798",
@@ -668,7 +668,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ワンパンマン(第3期第2クール)",
     "bgmId": "618527",
-    "streamingsCount": 0
+    "streamingsCount": 1
   },
   "anilist-190244": {
     "id": "anilist-190244",
@@ -701,7 +701,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
     "bgmId": "619614",
-    "streamingsCount": 0
+    "streamingsCount": 2
   },
   "anilist-209980": {
     "id": "anilist-209980",
@@ -712,7 +712,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
     "bgmId": "638290",
-    "streamingsCount": 4
+    "streamingsCount": 6
   },
   "anilist-219548": {
     "id": "anilist-219548",
@@ -723,7 +723,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "スピリットサークル",
     "bgmId": "718694",
-    "streamingsCount": 3
+    "streamingsCount": 6
   },
   "anilist-183960": {
     "id": "anilist-183960",
@@ -734,7 +734,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "異世界マンチキン －HP1のままで最強最速ダンジョン攻略－",
     "bgmId": "523074",
-    "streamingsCount": 2
+    "streamingsCount": 3
   },
   "anilist-181951": {
     "id": "anilist-181951",
@@ -745,7 +745,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "狼と香辛料 MERCHANT MEETS THE WISE WOLF(第2期)",
     "bgmId": "514926",
-    "streamingsCount": 1
+    "streamingsCount": 3
   },
   "anilist-217011": {
     "id": "anilist-217011",
@@ -756,7 +756,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "猫と竜(第2期)",
     "bgmId": "703539",
-    "streamingsCount": 0
+    "streamingsCount": 2
   },
   "anilist-214055": {
     "id": "anilist-214055",
@@ -808,7 +808,7 @@
     "titleJa": "薬屋のひとりごと 第3期",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "B-bangumiDataTitle",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "薬屋のひとりごと(第3期)",
     "bgmId": "568244",
     "streamingsCount": 7
@@ -914,14 +914,14 @@
   },
   "anilist-172192": {
     "id": "anilist-172192",
-    "titleZh": "歸還者的魔法特別優異 第二季",
+    "titleZh": "重生者的魔法一定要特別 第二季",
     "titleJa": "帰還者の魔法は特別です 第2期",
     "yearSeason": "2026 秋",
-    "hasCorrespondingData": false,
-    "matchedType": null,
-    "matchedBgmTitle": null,
-    "bgmId": null,
-    "streamingsCount": 0
+    "hasCorrespondingData": true,
+    "matchedType": "A-AniListID",
+    "matchedBgmTitle": "帰還者の魔法は特別です(第二期)",
+    "bgmId": "471844",
+    "streamingsCount": 7
   },
   "anilist-200929": {
     "id": "anilist-200929",
@@ -951,7 +951,7 @@
     "titleJa": "転生貴族、鑑定スキルで成り上がる 第3期",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "B-bangumiDataTitle",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "転生貴族、鑑定スキルで成り上がる(第3期)",
     "bgmId": "530104",
     "streamingsCount": 9
@@ -1028,7 +1028,7 @@
     "titleJa": "冰剣の魔術師が世界を統べるⅡ",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "C-ExactTitleJa",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "冰剣の魔術師が世界を統べるⅡ",
     "bgmId": "654294",
     "streamingsCount": 9
@@ -1204,7 +1204,7 @@
     "titleJa": "夜桜さんちの大作戦 第2期 第2クール",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "B-bangumiDataTitle",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "夜桜さんちの大作戦(第2期)第2クール",
     "bgmId": "664389",
     "streamingsCount": 8
@@ -1214,10 +1214,10 @@
     "titleZh": "怪獸 8 號 原創短篇動畫 鳴海的平日",
     "titleJa": "怪獣８号 鳴海の平日",
     "yearSeason": "2026 秋",
-    "hasCorrespondingData": false,
-    "matchedType": null,
-    "matchedBgmTitle": null,
-    "bgmId": null,
+    "hasCorrespondingData": true,
+    "matchedType": "A-AniListID",
+    "matchedBgmTitle": "鳴海の平日",
+    "bgmId": "616694",
     "streamingsCount": 0
   },
   "anilist-197543": {
@@ -1270,7 +1270,7 @@
     "titleJa": "世界最強の魔女、始めました",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "C-ExactTitleJa",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "世界最強の魔女、始めました",
     "bgmId": "646154",
     "streamingsCount": 9
@@ -1292,7 +1292,7 @@
     "titleJa": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "C-ExactTitleJa",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
     "bgmId": "596771",
     "streamingsCount": 6
@@ -1303,7 +1303,7 @@
     "titleJa": "ホテル・インヒューマンズ 第2期",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "B-bangumiDataTitle",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "ホテル・インヒューマンズ(第2期)",
     "bgmId": "589775",
     "streamingsCount": 8
@@ -1325,7 +1325,7 @@
     "titleJa": "恐怖コレクター",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "C-ExactTitleJa",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "恐怖コレクター",
     "bgmId": "613256",
     "streamingsCount": 4
@@ -1347,7 +1347,7 @@
     "titleJa": "貸した魔力は【リボ払い】で強制徴収",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "C-ExactTitleJa",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "貸した魔力は【リボ払い】で強制徴収",
     "bgmId": "606716",
     "streamingsCount": 5
@@ -1358,7 +1358,7 @@
     "titleJa": "氷の城壁 第2期",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "B-bangumiDataTitle",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "氷の城壁(第2期)",
     "bgmId": "665390",
     "streamingsCount": 6
@@ -1376,11 +1376,11 @@
   },
   "anilist-178972": {
     "id": "anilist-178972",
-    "titleZh": "GROTESQQQUE-怪誕-",
+    "titleZh": "GROTESQQQUE -怪異-",
     "titleJa": "GROTESQQQUE-グロテスク-",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "B-bangumiDataTitle",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "GROTESQQQUE -グロテスク-",
     "bgmId": "502499",
     "streamingsCount": 1
@@ -1424,7 +1424,7 @@
     "titleJa": "ダイヤのA actⅡ -Second Season- 第2クール",
     "yearSeason": "2026 秋",
     "hasCorrespondingData": true,
-    "matchedType": "B-bangumiDataTitle",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "ダイヤのA actII -Second Season-(第2クール)",
     "bgmId": "664395",
     "streamingsCount": 5
@@ -1581,7 +1581,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "業物語 かれんオウガ",
     "bgmId": "567936",
-    "streamingsCount": 1
+    "streamingsCount": 3
   },
   "anilist-218039": {
     "id": "anilist-218039",
@@ -1717,7 +1717,7 @@
   },
   "anilist-177699": {
     "id": "anilist-177699",
-    "titleZh": "攻殼機動隊 THE GHOST IN THE SHELL",
+    "titleZh": "攻殻機動隊 THE GHOST IN THE SHELL",
     "titleJa": "攻殻機動隊 THE GHOST IN THE SHELL",
     "yearSeason": "2026 夏",
     "hasCorrespondingData": true,
@@ -3561,7 +3561,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "穏やか貴族の休暇のすすめ。",
     "bgmId": "517561",
-    "streamingsCount": 2
+    "streamingsCount": 5
   },
   "anilist-176509": {
     "id": "anilist-176509",
@@ -3635,7 +3635,7 @@
     "titleJa": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女",
     "yearSeason": "2026 冬",
     "hasCorrespondingData": true,
-    "matchedType": "C-ExactTitleJa",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "機動戦士ガンダム 閃光のハサウェイ キルケーの魔女",
     "bgmId": "243430",
     "streamingsCount": 2
@@ -3869,7 +3869,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "味方が弱すぎて補助魔法に徹していた宮廷魔法師、追放されて最強を目指す",
     "bgmId": "545842",
-    "streamingsCount": 6
+    "streamingsCount": 7
   },
   "anilist-187663": {
     "id": "anilist-187663",
@@ -4155,7 +4155,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "Let's Play クエストだらけのマイライフ",
     "bgmId": "460183",
-    "streamingsCount": 7
+    "streamingsCount": 6
   },
   "anilist-162890": {
     "id": "anilist-162890",
@@ -5006,14 +5006,14 @@
   },
   "anilist-137667": {
     "id": "anilist-137667",
-    "titleZh": "詭秘之主 小丑篇​",
+    "titleZh": "詭秘之主 小丑篇",
     "titleJa": "诡秘之主 小丑篇​",
     "yearSeason": "2025 夏",
-    "hasCorrespondingData": false,
-    "matchedType": null,
-    "matchedBgmTitle": null,
-    "bgmId": null,
-    "streamingsCount": 0
+    "hasCorrespondingData": true,
+    "matchedType": "A-AniListID",
+    "matchedBgmTitle": "ロード・オブ・ミステリーズ -謎めきの主-",
+    "bgmId": "345824",
+    "streamingsCount": 3
   },
   "anilist-157692": {
     "id": "anilist-157692",
@@ -6630,7 +6630,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ONE PIECE FAN LETTER",
     "bgmId": "518519",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-177104": {
     "id": "anilist-177104",
@@ -7136,7 +7136,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "神之塔 -Tower of God- 王子の帰還",
     "bgmId": "394996",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-175977": {
     "id": "anilist-175977",
@@ -7521,7 +7521,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "僕の妻は感情がない",
     "bgmId": "482776",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-163077": {
     "id": "anilist-163077",
@@ -8016,7 +8016,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ザ・ファブル",
     "bgmId": "444339",
-    "streamingsCount": 5
+    "streamingsCount": 6
   },
   "anilist-166372": {
     "id": "anilist-166372",
@@ -8874,7 +8874,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "アンデッドアンラック",
     "bgmId": "397808",
-    "streamingsCount": 8
+    "streamingsCount": 7
   },
   "anilist-162694": {
     "id": "anilist-162694",
@@ -8896,7 +8896,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ゴブリンスレイヤーⅡ",
     "bgmId": "326867",
-    "streamingsCount": 8
+    "streamingsCount": 7
   },
   "anilist-146493": {
     "id": "anilist-146493",
@@ -9160,7 +9160,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "SHY",
     "bgmId": "403722",
-    "streamingsCount": 8
+    "streamingsCount": 7
   },
   "anilist-154384": {
     "id": "anilist-154384",
@@ -9952,7 +9952,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "マッシュル-MASHLE-",
     "bgmId": "389571",
-    "streamingsCount": 9
+    "streamingsCount": 10
   },
   "anilist-155783": {
     "id": "anilist-155783",
@@ -10469,7 +10469,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "下の階には澪がいる",
     "bgmId": "406472",
-    "streamingsCount": 3
+    "streamingsCount": 2
   },
   "anilist-122508": {
     "id": "anilist-122508",
@@ -10477,7 +10477,7 @@
     "titleJa": "镖人",
     "yearSeason": "2023 春",
     "hasCorrespondingData": true,
-    "matchedType": "C-ExactTitleJa",
+    "matchedType": "A-AniListID",
     "matchedBgmTitle": "镖人",
     "bgmId": "311673",
     "streamingsCount": 1
@@ -11140,7 +11140,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "すずめの戸締まり",
     "bgmId": "362577",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-141949": {
     "id": "anilist-141949",
@@ -11657,7 +11657,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "リコリス・リコイル",
     "bgmId": "364450",
-    "streamingsCount": 8
+    "streamingsCount": 7
   },
   "anilist-133844": {
     "id": "anilist-133844",
@@ -11690,7 +11690,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "メイドインアビス 烈日の黄金郷",
     "bgmId": "298477",
-    "streamingsCount": 10
+    "streamingsCount": 9
   },
   "anilist-124410": {
     "id": "anilist-124410",
@@ -12728,14 +12728,14 @@
   },
   "anilist-140842": {
     "id": "anilist-140842",
-    "titleZh": "吉伊卡哇",
+    "titleZh": "吉伊卡哇 第3期",
     "titleJa": "ちいかわ",
     "yearSeason": "2022 春",
     "hasCorrespondingData": true,
     "matchedType": "A-AniListID",
-    "matchedBgmTitle": "ちいかわ",
-    "bgmId": "354700",
-    "streamingsCount": 9
+    "matchedBgmTitle": "ちいかわ 第3期",
+    "bgmId": "712545",
+    "streamingsCount": 1
   },
   "anilist-114108": {
     "id": "anilist-114108",
@@ -13021,7 +13021,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "東京24区",
     "bgmId": "354176",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-124060": {
     "id": "anilist-124060",
@@ -13032,7 +13032,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "薔薇王の葬列",
     "bgmId": "315060",
-    "streamingsCount": 4
+    "streamingsCount": 3
   },
   "anilist-143846": {
     "id": "anilist-143846",
@@ -13659,7 +13659,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "吸血鬼すぐ死ぬ",
     "bgmId": "305579",
-    "streamingsCount": 4
+    "streamingsCount": 3
   },
   "anilist-134710": {
     "id": "anilist-134710",
@@ -13670,7 +13670,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ギヴン うらがわの存在",
     "bgmId": "337433",
-    "streamingsCount": 4
+    "streamingsCount": 3
   },
   "anilist-139449": {
     "id": "anilist-139449",
@@ -13824,7 +13824,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "境界戦機",
     "bgmId": "330894",
-    "streamingsCount": 4
+    "streamingsCount": 3
   },
   "anilist-136829": {
     "id": "anilist-136829",
@@ -14110,7 +14110,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "竜とそばかすの姫",
     "bgmId": "322535",
-    "streamingsCount": 3
+    "streamingsCount": 2
   },
   "anilist-117989": {
     "id": "anilist-117989",
@@ -14154,7 +14154,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "平穏世代の韋駄天達",
     "bgmId": "312723",
-    "streamingsCount": 3
+    "streamingsCount": 4
   },
   "anilist-122441": {
     "id": "anilist-122441",
@@ -14330,7 +14330,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "Obey Me!",
     "bgmId": "341513",
-    "streamingsCount": 3
+    "streamingsCount": 1
   },
   "anilist-118743": {
     "id": "anilist-118743",
@@ -15144,7 +15144,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "SK∞ エスケーエイト",
     "bgmId": "315456",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-109261": {
     "id": "anilist-109261",
@@ -15485,7 +15485,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "バック・アロウ",
     "bgmId": "297396",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-114473": {
     "id": "anilist-114473",
@@ -15936,7 +15936,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "いわかける！ -Sport Climbing Girls-",
     "bgmId": "305114",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-113970": {
     "id": "anilist-113970",
@@ -15969,7 +15969,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "デート・ア・バレット　ナイトメア・オア・クイーン",
     "bgmId": "310178",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-122137": {
     "id": "anilist-122137",
@@ -16288,7 +16288,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "やはり俺の青春ラブコメはまちがっている。完",
     "bgmId": "277954",
-    "streamingsCount": 9
+    "streamingsCount": 10
   },
   "anilist-103047": {
     "id": "anilist-103047",
@@ -16453,7 +16453,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "デート・ア・バレット　デッド・オア・バレット",
     "bgmId": "291171",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-109125": {
     "id": "anilist-109125",
@@ -16926,7 +16926,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "フルーツバスケット 2nd season",
     "bgmId": "291039",
-    "streamingsCount": 10
+    "streamingsCount": 9
   },
   "anilist-114888": {
     "id": "anilist-114888",
@@ -17377,7 +17377,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "遊☆戯☆王SEVENS",
     "bgmId": "286967",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-118125": {
     "id": "anilist-118125",
@@ -17465,7 +17465,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "百妖譜",
     "bgmId": "269545",
-    "streamingsCount": 4
+    "streamingsCount": 3
   },
   "anilist-106625": {
     "id": "anilist-106625",
@@ -17729,7 +17729,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "へやキャン△",
     "bgmId": "266070",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-101350": {
     "id": "anilist-101350",
@@ -17762,7 +17762,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "number24",
     "bgmId": "278757",
-    "streamingsCount": 3
+    "streamingsCount": 2
   },
   "anilist-111951": {
     "id": "anilist-111951",
@@ -18015,7 +18015,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ACCA13区監察課 Regards",
     "bgmId": "279087",
-    "streamingsCount": 3
+    "streamingsCount": 2
   },
   "anilist-114121": {
     "id": "anilist-114121",
@@ -18103,7 +18103,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "僕のヒーローアカデミア THE MOVIE ヒーローズ：ライジング",
     "bgmId": "278429",
-    "streamingsCount": 7
+    "streamingsCount": 6
   },
   "anilist-107693": {
     "id": "anilist-107693",
@@ -18378,7 +18378,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ラディアン(第2シリーズ)",
     "bgmId": "276051",
-    "streamingsCount": 4
+    "streamingsCount": 5
   },
   "anilist-101317": {
     "id": "anilist-101317",
@@ -18631,7 +18631,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "天気の子",
     "bgmId": "269235",
-    "streamingsCount": 4
+    "streamingsCount": 3
   },
   "anilist-101167": {
     "id": "anilist-101167",
@@ -19214,7 +19214,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "フルーツバスケット(2019)",
     "bgmId": "266455",
-    "streamingsCount": 10
+    "streamingsCount": 9
   },
   "anilist-104157": {
     "id": "anilist-104157",
@@ -19753,7 +19753,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "盾の勇者の成り上がり",
     "bgmId": "217660",
-    "streamingsCount": 11
+    "streamingsCount": 10
   },
   "anilist-101338": {
     "id": "anilist-101338",
@@ -20644,7 +20644,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "火ノ丸相撲",
     "bgmId": "234059",
-    "streamingsCount": 5
+    "streamingsCount": 6
   },
   "anilist-101505": {
     "id": "anilist-101505",
@@ -21139,7 +21139,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "未来のミライ",
     "bgmId": "215231",
-    "streamingsCount": 2
+    "streamingsCount": 1
   },
   "anilist-98658": {
     "id": "anilist-98658",
@@ -22327,7 +22327,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "衛宮さんちの今日のごはん",
     "bgmId": "234349",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-98389": {
     "id": "anilist-98389",
@@ -22558,7 +22558,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "弱虫ペダル GLORY LINE",
     "bgmId": "217629",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-100518": {
     "id": "anilist-100518",
@@ -22745,7 +22745,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "進撃の巨人 LOST GIRLS",
     "bgmId": "221781",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-98820": {
     "id": "anilist-98820",
@@ -23218,7 +23218,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "メイドインアビス",
     "bgmId": "203526",
-    "streamingsCount": 10
+    "streamingsCount": 9
   },
   "anilist-21875": {
     "id": "anilist-21875",
@@ -23977,7 +23977,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "GRANBLUE FANTASY The Animation",
     "bgmId": "146732",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-21191": {
     "id": "anilist-21191",
@@ -24329,7 +24329,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "幼女戦記",
     "bgmId": "167655",
-    "streamingsCount": 9
+    "streamingsCount": 8
   },
   "anilist-21857": {
     "id": "anilist-21857",
@@ -24472,7 +24472,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ACCA13区監察課",
     "bgmId": "183492",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-21425": {
     "id": "anilist-21425",
@@ -25187,7 +25187,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "好きになるその瞬間を。～告白実行委員会～",
     "bgmId": "175543",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-21631": {
     "id": "anilist-21631",
@@ -26188,7 +26188,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ずっと前から好きでした。～告白実行委員会～",
     "bgmId": "140020",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-21445": {
     "id": "anilist-21445",
@@ -26386,7 +26386,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "遊☆戯☆王 THE DARK SIDE OF DIMENSIONS",
     "bgmId": "106329",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-21321": {
     "id": "anilist-21321",
@@ -26738,7 +26738,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "デュラララ!!×2 結",
     "bgmId": "114968",
-    "streamingsCount": 7
+    "streamingsCount": 6
   },
   "anilist-21416": {
     "id": "anilist-21416",
@@ -27838,7 +27838,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "バケモノの子",
     "bgmId": "119795",
-    "streamingsCount": 3
+    "streamingsCount": 2
   },
   "anilist-21220": {
     "id": "anilist-21220",
@@ -27871,7 +27871,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "デュラララ!!×2 転",
     "bgmId": "114967",
-    "streamingsCount": 7
+    "streamingsCount": 6
   },
   "anilist-20984": {
     "id": "anilist-20984",
@@ -28894,7 +28894,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "デュラララ!!×2 承",
     "bgmId": "99941",
-    "streamingsCount": 7
+    "streamingsCount": 6
   },
   "anilist-20801": {
     "id": "anilist-20801",
@@ -29411,7 +29411,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "トリニティセブン",
     "bgmId": "96977",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-20602": {
     "id": "anilist-20602",
@@ -29796,7 +29796,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "弱虫ペダル GRANDE ROAD",
     "bgmId": "104468",
-    "streamingsCount": 3
+    "streamingsCount": 2
   },
   "anilist-13391": {
     "id": "anilist-13391",
@@ -29961,7 +29961,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "月刊少女野崎くん",
     "bgmId": "100449",
-    "streamingsCount": 8
+    "streamingsCount": 7
   },
   "anilist-20722": {
     "id": "anilist-20722",
@@ -30115,7 +30115,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "スペース☆ダンディ シーズン2",
     "bgmId": "100501",
-    "streamingsCount": 2
+    "streamingsCount": 1
   },
   "anilist-20889": {
     "id": "anilist-20889",
@@ -30225,7 +30225,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "DRAMAtical Murder",
     "bgmId": "100557",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-20575": {
     "id": "anilist-20575",
@@ -30467,7 +30467,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "ノーゲーム・ノーライフ",
     "bgmId": "79227",
-    "streamingsCount": 7
+    "streamingsCount": 8
   },
   "anilist-20474": {
     "id": "anilist-20474",
@@ -30907,7 +30907,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "遊☆戯☆王ARC‐V",
     "bgmId": "92161",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-20446": {
     "id": "anilist-20446",
@@ -31039,7 +31039,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "未確認で進行形",
     "bgmId": "83869",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-20057": {
     "id": "anilist-20057",
@@ -31050,7 +31050,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "スペース☆ダンディ",
     "bgmId": "80864",
-    "streamingsCount": 3
+    "streamingsCount": 2
   },
   "anilist-20031": {
     "id": "anilist-20031",
@@ -31633,7 +31633,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "進撃の巨人 OAD",
     "bgmId": "80993",
-    "streamingsCount": 7
+    "streamingsCount": 6
   },
   "anilist-18277": {
     "id": "anilist-18277",
@@ -31776,7 +31776,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "DIABOLIK LOVERS",
     "bgmId": "64993",
-    "streamingsCount": 4
+    "streamingsCount": 3
   },
   "anilist-17247": {
     "id": "anilist-17247",
@@ -31864,7 +31864,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "弱虫ペダル",
     "bgmId": "59583",
-    "streamingsCount": 4
+    "streamingsCount": 3
   },
   "anilist-19291": {
     "id": "anilist-19291",
@@ -33624,7 +33624,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "あいまいみー",
     "bgmId": "53890",
-    "streamingsCount": 5
+    "streamingsCount": 4
   },
   "anilist-15591": {
     "id": "anilist-15591",
@@ -33822,7 +33822,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "さくら荘のペットな彼女",
     "bgmId": "41488",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-14227": {
     "id": "anilist-14227",
@@ -34460,7 +34460,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "キングダム",
     "bgmId": "27568",
-    "streamingsCount": 7
+    "streamingsCount": 6
   },
   "anilist-10357": {
     "id": "anilist-10357",
@@ -34944,7 +34944,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "おおかみこどもの雨と雪",
     "bgmId": "28440",
-    "streamingsCount": 3
+    "streamingsCount": 2
   },
   "anilist-11759": {
     "id": "anilist-11759",
@@ -34955,7 +34955,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "アクセル・ワールド",
     "bgmId": "23685",
-    "streamingsCount": 9
+    "streamingsCount": 8
   },
   "anilist-11499": {
     "id": "anilist-11499",
@@ -38585,7 +38585,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "薄桜鬼 碧血録",
     "bgmId": "7350",
-    "streamingsCount": 4
+    "streamingsCount": 3
   },
   "anilist-9201": {
     "id": "anilist-9201",
@@ -39509,7 +39509,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "薄桜鬼",
     "bgmId": "4315",
-    "streamingsCount": 6
+    "streamingsCount": 5
   },
   "anilist-8410": {
     "id": "anilist-8410",
@@ -40048,7 +40048,7 @@
     "matchedType": "A-AniListID",
     "matchedBgmTitle": "10thアニバーサリー 劇場版 遊☆戯☆王 〜超融合!時空を越えた絆〜",
     "bgmId": "23303",
-    "streamingsCount": 3
+    "streamingsCount": 2
   },
   "anilist-8023": {
     "id": "anilist-8023",
@@ -42271,5 +42271,621 @@
     "matchedBgmTitle": "メジャー 第1シリーズ",
     "bgmId": "2885",
     "streamingsCount": 5
+  },
+  "anilist-171952": {
+    "id": "anilist-171952",
+    "titleZh": "劇場版 陰の実力者になりたくて！ 殘響編",
+    "titleJa": "劇場版 陰の実力者になりたくて！ 残響編",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-211496": {
+    "id": "anilist-211496",
+    "titleZh": "カグラバチ",
+    "titleJa": "カグラバチ",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-174871": {
+    "id": "anilist-174871",
+    "titleZh": "ハイキュー!! VS 小さな巨人",
+    "titleJa": "ハイキュー!! VS 小さな巨人",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-185657": {
+    "id": "anilist-185657",
+    "titleZh": "スキップとローファー 2nd season",
+    "titleJa": "スキップとローファー 2nd season",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-200927": {
+    "id": "anilist-200927",
+    "titleZh": "薬屋のひとりごと 第3期 第2クール",
+    "titleJa": "薬屋のひとりごと 第3期 第2クール",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-209247": {
+    "id": "anilist-209247",
+    "titleZh": "僕の心のヤバイやつ 第3期",
+    "titleJa": "僕の心のヤバイやつ 第3期",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-185543": {
+    "id": "anilist-185543",
+    "titleZh": "望まぬ不死の冒険者 第2期",
+    "titleJa": "望まぬ不死の冒険者 第2期",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-211495": {
+    "id": "anilist-211495",
+    "titleZh": "暴食のベルセルク第2期",
+    "titleJa": "暴食のベルセルク第2期",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-199597": {
+    "id": "anilist-199597",
+    "titleZh": "幼稚園WARS",
+    "titleJa": "幼稚園WARS",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-213131": {
+    "id": "anilist-213131",
+    "titleZh": "戀せよまやかし天使ども",
+    "titleJa": "恋せよまやかし天使ども",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-184072": {
+    "id": "anilist-184072",
+    "titleZh": "ゆるキャン△ SEASON４",
+    "titleJa": "ゆるキャン△ SEASON４",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-211304": {
+    "id": "anilist-211304",
+    "titleZh": "メガネ、時々、ヤンキーくん",
+    "titleJa": "メガネ、時々、ヤンキーくん",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-199152": {
+    "id": "anilist-199152",
+    "titleZh": "ガールズバンドクライ THE MOVIE",
+    "titleJa": "ガールズバンドクライ THE MOVIE",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-214368": {
+    "id": "anilist-214368",
+    "titleZh": "楠木さんは高校デビューに失敗している",
+    "titleJa": "楠木さんは高校デビューに失敗している",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-210945": {
+    "id": "anilist-210945",
+    "titleZh": "魔女と傭兵",
+    "titleJa": "魔女と傭兵",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-213655": {
+    "id": "anilist-213655",
+    "titleZh": "LONA",
+    "titleJa": "LONA",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-221350": {
+    "id": "anilist-221350",
+    "titleZh": "アオアシ 第2期第2クール",
+    "titleJa": "アオアシ 第2期第2クール",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-98476": {
+    "id": "anilist-98476",
+    "titleZh": "ビブリア古書堂の事件手帖",
+    "titleJa": "ビブリア古書堂の事件手帖",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-187918": {
+    "id": "anilist-187918",
+    "titleZh": "放課後帰宅びより",
+    "titleJa": "放課後帰宅びより",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-217330": {
+    "id": "anilist-217330",
+    "titleZh": "転生したらスライムだった件 クレイマンREVENGE",
+    "titleJa": "転生したらスライムだった件 クレイマンREVENGE",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-215791": {
+    "id": "anilist-215791",
+    "titleZh": "Maiden Blood",
+    "titleJa": "Maiden Blood",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-219243": {
+    "id": "anilist-219243",
+    "titleZh": "ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜 第IIクール",
+    "titleJa": "ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜 第IIクール",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-184141": {
+    "id": "anilist-184141",
+    "titleZh": "忘卻バッテリー (TV) 第2期",
+    "titleJa": "忘却バッテリー (TV) 第2期",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-217457": {
+    "id": "anilist-217457",
+    "titleZh": "放課後のアイドルには秘密がある",
+    "titleJa": "放課後のアイドルには秘密がある",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-213106": {
+    "id": "anilist-213106",
+    "titleZh": "最強魔法師の隠遁計畫",
+    "titleJa": "最強魔法師の隠遁計画",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-195787": {
+    "id": "anilist-195787",
+    "titleZh": "運命の巻戻士",
+    "titleJa": "運命の巻戻士",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-207692": {
+    "id": "anilist-207692",
+    "titleZh": "涙雨とセレナーデ",
+    "titleJa": "涙雨とセレナーデ",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-221292": {
+    "id": "anilist-221292",
+    "titleZh": "桃源暗鬼 日光・華厳の滝編 二クール",
+    "titleJa": "桃源暗鬼 日光・華厳の滝編 二クール",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-208369": {
+    "id": "anilist-208369",
+    "titleZh": "稅金で買った本",
+    "titleJa": "税金で買った本",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-216312": {
+    "id": "anilist-216312",
+    "titleZh": "ぼくの好きな人が好きな人",
+    "titleJa": "ぼくの好きな人が好きな人",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-214380": {
+    "id": "anilist-214380",
+    "titleZh": "機動戦士ガンダムRG XARX-ZERO",
+    "titleJa": "機動戦士ガンダムRG XARX-ZERO",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-218439": {
+    "id": "anilist-218439",
+    "titleZh": "幸せカナコの殺し屋生活",
+    "titleJa": "幸せカナコの殺し屋生活",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-213929": {
+    "id": "anilist-213929",
+    "titleZh": "7人の眠り姫",
+    "titleJa": "7人の眠り姫",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-193296": {
+    "id": "anilist-193296",
+    "titleZh": "テンカイチ　日本最強武芸者決定戦",
+    "titleJa": "テンカイチ　日本最強武芸者決定戦",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-214725": {
+    "id": "anilist-214725",
+    "titleZh": "デジモンアオノアカシ",
+    "titleJa": "デジモンアオノアカシ",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-179088": {
+    "id": "anilist-179088",
+    "titleZh": "みなみけ これから",
+    "titleJa": "みなみけ これから",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-188889": {
+    "id": "anilist-188889",
+    "titleZh": "魔のものたちは企てる",
+    "titleJa": "魔のものたちは企てる",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-220167": {
+    "id": "anilist-220167",
+    "titleZh": "緋弾のアリア Corto",
+    "titleJa": "緋弾のアリア Corto",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-213020": {
+    "id": "anilist-213020",
+    "titleZh": "重兵裝型女子高生",
+    "titleJa": "重兵装型女子高生",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-221650": {
+    "id": "anilist-221650",
+    "titleZh": "硃色の仮面 第2クール",
+    "titleJa": "朱色の仮面 第2クール",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-187361": {
+    "id": "anilist-187361",
+    "titleZh": "フリーファイア デイブレイク",
+    "titleJa": "フリーファイア デイブレイク",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-214484": {
+    "id": "anilist-214484",
+    "titleZh": "千戀＊萬花",
+    "titleJa": "千恋＊万花",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-141922": {
+    "id": "anilist-141922",
+    "titleZh": "尚善",
+    "titleJa": "尚善",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-220599": {
+    "id": "anilist-220599",
+    "titleZh": "名探偵コナン ふたりの名探偵",
+    "titleJa": "名探偵コナン ふたりの名探偵",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-214246": {
+    "id": "anilist-214246",
+    "titleZh": "ゆらゆらＱ",
+    "titleJa": "ゆらゆらＱ",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-221444": {
+    "id": "anilist-221444",
+    "titleZh": "推しの一途すぎる執著を、私はまだ知らない",
+    "titleJa": "推しの一途すぎる執着を、私はまだ知らない",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-214483": {
+    "id": "anilist-214483",
+    "titleZh": "踴る千年家族",
+    "titleJa": "踊る千年家族",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-221491": {
+    "id": "anilist-221491",
+    "titleZh": "これってぷろせか？",
+    "titleJa": "これってぷろせか？",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-204361": {
+    "id": "anilist-204361",
+    "titleZh": "新こちら葛飾區亀有公園前派出所",
+    "titleJa": "新こちら葛飾区亀有公園前派出所",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-220722": {
+    "id": "anilist-220722",
+    "titleZh": "來る日もねこめ～わく",
+    "titleJa": "来る日もねこめ～わく",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-216623": {
+    "id": "anilist-216623",
+    "titleZh": "ドラえもん のび太の蒸気時間車",
+    "titleJa": "ドラえもん のび太の蒸気時間車",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-195881": {
+    "id": "anilist-195881",
+    "titleZh": "凡人修仙傳之瀚海迷蹤",
+    "titleJa": "凡人修仙传之瀚海迷踪",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-220877": {
+    "id": "anilist-220877",
+    "titleZh": "すみだペンギン戀愛白書",
+    "titleJa": "すみだペンギン恋愛白書",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-221274": {
+    "id": "anilist-221274",
+    "titleZh": "みどりのマキバオー (2027)",
+    "titleJa": "みどりのマキバオー (2027)",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-221794": {
+    "id": "anilist-221794",
+    "titleZh": "Battle Spirits [Re] 絶界の空 第二部",
+    "titleJa": "Battle Spirits [Re] 絶界の空 第二部",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
+  },
+  "anilist-221647": {
+    "id": "anilist-221647",
+    "titleZh": "死神さんは餘命半年",
+    "titleJa": "死神さんは余命半年",
+    "yearSeason": "2027 春",
+    "hasCorrespondingData": false,
+    "matchedType": null,
+    "matchedBgmTitle": null,
+    "bgmId": null,
+    "streamingsCount": 0
   }
 }

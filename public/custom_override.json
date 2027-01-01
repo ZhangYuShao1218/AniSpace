@@ -2425,7 +2425,6 @@
     "bangumiDataTitle": "劇場総集編ぼっち・ざ・ろっく！ Re:Re:"
   },
   "anilist-172192": {
-    "titleZh": "歸還者的魔法特別優異 第二季",
     "source": "ai"
   },
   "anilist-176314": {
@@ -5696,7 +5695,8 @@
     "source": "ai"
   },
   "anilist-169579": {
-    "source": "ai"
+    "source": "gamer",
+    "titleZh": "世界頂尖的暗殺者轉生為異世界貴族 Season2"
   },
   "anilist-171630": {
     "titleZh": "航海王",
@@ -5931,7 +5931,6 @@
     "bangumiDataTitle": "猫と竜(第2期)"
   },
   "anilist-177699": {
-    "source": "ai",
-    "titleZh": "攻殼機動隊 THE GHOST IN THE SHELL"
+    "source": "ai"
   }
 }

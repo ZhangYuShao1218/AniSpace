@@ -1,11 +1,5 @@
 [
   {
-    "id": "anilist-171630",
-    "titleZh": "航海王",
-    "titleJa": "THE ONE PIECE",
-    "yearSeason": "2027 冬"
-  },
-  {
     "id": "anilist-194213",
     "titleZh": "ghost／夜的盡頭",
     "titleJa": "ghost／夜の果て",
@@ -45,12 +39,6 @@
     "id": "anilist-215695",
     "titleZh": "知更鳥 毛茸茸巡遊",
     "titleJa": "こまどり モフモフパレード",
-    "yearSeason": "2027 冬"
-  },
-  {
-    "id": "anilist-216858",
-    "titleZh": "小春與小元 ～70歲，首次育兒～",
-    "titleJa": "ハルとゲン ～70歳、はじめての子育て～",
     "yearSeason": "2027 冬"
   },
   {
@@ -96,12 +84,6 @@
     "yearSeason": "2026 秋"
   },
   {
-    "id": "anilist-172192",
-    "titleZh": "歸還者的魔法特別優異 第二季",
-    "titleJa": "帰還者の魔法は特別です 第2期",
-    "yearSeason": "2026 秋"
-  },
-  {
     "id": "anilist-200929",
     "titleZh": "藥師少女的獨語 亡妃的秘寶",
     "titleJa": "薬屋のひとりごと 亡妃の秘宝",
@@ -129,12 +111,6 @@
     "id": "anilist-194116",
     "titleZh": "最終樂章 吹響吧！上低音號 後篇",
     "titleJa": "最終楽章 響け！ユーフォニアム後編",
-    "yearSeason": "2026 秋"
-  },
-  {
-    "id": "anilist-204431",
-    "titleZh": "怪獸 8 號 原創短篇動畫 鳴海的平日",
-    "titleJa": "怪獣８号 鳴海の平日",
     "yearSeason": "2026 秋"
   },
   {
@@ -226,12 +202,6 @@
     "titleZh": "スターウォーズビジョンズ Volume 3",
     "titleJa": "スターウォーズビジョンズ Volume 3",
     "yearSeason": "2025 秋"
-  },
-  {
-    "id": "anilist-137667",
-    "titleZh": "詭秘之主 小丑篇​",
-    "titleJa": "诡秘之主 小丑篇​",
-    "yearSeason": "2025 夏"
   },
   {
     "id": "anilist-181244",
@@ -2542,5 +2512,341 @@
     "titleZh": "御先祖賛江",
     "titleJa": "御先祖賛江",
     "yearSeason": "1998 秋"
+  },
+  {
+    "id": "anilist-171952",
+    "titleZh": "劇場版 陰の実力者になりたくて！ 殘響編",
+    "titleJa": "劇場版 陰の実力者になりたくて！ 残響編",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-211496",
+    "titleZh": "カグラバチ",
+    "titleJa": "カグラバチ",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-174871",
+    "titleZh": "ハイキュー!! VS 小さな巨人",
+    "titleJa": "ハイキュー!! VS 小さな巨人",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-185657",
+    "titleZh": "スキップとローファー 2nd season",
+    "titleJa": "スキップとローファー 2nd season",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-200927",
+    "titleZh": "薬屋のひとりごと 第3期 第2クール",
+    "titleJa": "薬屋のひとりごと 第3期 第2クール",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-209247",
+    "titleZh": "僕の心のヤバイやつ 第3期",
+    "titleJa": "僕の心のヤバイやつ 第3期",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-185543",
+    "titleZh": "望まぬ不死の冒険者 第2期",
+    "titleJa": "望まぬ不死の冒険者 第2期",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-211495",
+    "titleZh": "暴食のベルセルク第2期",
+    "titleJa": "暴食のベルセルク第2期",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-199597",
+    "titleZh": "幼稚園WARS",
+    "titleJa": "幼稚園WARS",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-213131",
+    "titleZh": "戀せよまやかし天使ども",
+    "titleJa": "恋せよまやかし天使ども",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-184072",
+    "titleZh": "ゆるキャン△ SEASON４",
+    "titleJa": "ゆるキャン△ SEASON４",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-211304",
+    "titleZh": "メガネ、時々、ヤンキーくん",
+    "titleJa": "メガネ、時々、ヤンキーくん",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-199152",
+    "titleZh": "ガールズバンドクライ THE MOVIE",
+    "titleJa": "ガールズバンドクライ THE MOVIE",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-214368",
+    "titleZh": "楠木さんは高校デビューに失敗している",
+    "titleJa": "楠木さんは高校デビューに失敗している",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-210945",
+    "titleZh": "魔女と傭兵",
+    "titleJa": "魔女と傭兵",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-213655",
+    "titleZh": "LONA",
+    "titleJa": "LONA",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-221350",
+    "titleZh": "アオアシ 第2期第2クール",
+    "titleJa": "アオアシ 第2期第2クール",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-98476",
+    "titleZh": "ビブリア古書堂の事件手帖",
+    "titleJa": "ビブリア古書堂の事件手帖",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-187918",
+    "titleZh": "放課後帰宅びより",
+    "titleJa": "放課後帰宅びより",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-217330",
+    "titleZh": "転生したらスライムだった件 クレイマンREVENGE",
+    "titleJa": "転生したらスライムだった件 クレイマンREVENGE",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-215791",
+    "titleZh": "Maiden Blood",
+    "titleJa": "Maiden Blood",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-219243",
+    "titleZh": "ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜 第IIクール",
+    "titleJa": "ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜 第IIクール",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-184141",
+    "titleZh": "忘卻バッテリー (TV) 第2期",
+    "titleJa": "忘却バッテリー (TV) 第2期",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-217457",
+    "titleZh": "放課後のアイドルには秘密がある",
+    "titleJa": "放課後のアイドルには秘密がある",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-213106",
+    "titleZh": "最強魔法師の隠遁計畫",
+    "titleJa": "最強魔法師の隠遁計画",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-195787",
+    "titleZh": "運命の巻戻士",
+    "titleJa": "運命の巻戻士",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-207692",
+    "titleZh": "涙雨とセレナーデ",
+    "titleJa": "涙雨とセレナーデ",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-221292",
+    "titleZh": "桃源暗鬼 日光・華厳の滝編 二クール",
+    "titleJa": "桃源暗鬼 日光・華厳の滝編 二クール",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-208369",
+    "titleZh": "稅金で買った本",
+    "titleJa": "税金で買った本",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-216312",
+    "titleZh": "ぼくの好きな人が好きな人",
+    "titleJa": "ぼくの好きな人が好きな人",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-214380",
+    "titleZh": "機動戦士ガンダムRG XARX-ZERO",
+    "titleJa": "機動戦士ガンダムRG XARX-ZERO",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-218439",
+    "titleZh": "幸せカナコの殺し屋生活",
+    "titleJa": "幸せカナコの殺し屋生活",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-213929",
+    "titleZh": "7人の眠り姫",
+    "titleJa": "7人の眠り姫",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-193296",
+    "titleZh": "テンカイチ　日本最強武芸者決定戦",
+    "titleJa": "テンカイチ　日本最強武芸者決定戦",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-214725",
+    "titleZh": "デジモンアオノアカシ",
+    "titleJa": "デジモンアオノアカシ",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-179088",
+    "titleZh": "みなみけ これから",
+    "titleJa": "みなみけ これから",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-188889",
+    "titleZh": "魔のものたちは企てる",
+    "titleJa": "魔のものたちは企てる",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-220167",
+    "titleZh": "緋弾のアリア Corto",
+    "titleJa": "緋弾のアリア Corto",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-213020",
+    "titleZh": "重兵裝型女子高生",
+    "titleJa": "重兵装型女子高生",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-221650",
+    "titleZh": "硃色の仮面 第2クール",
+    "titleJa": "朱色の仮面 第2クール",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-187361",
+    "titleZh": "フリーファイア デイブレイク",
+    "titleJa": "フリーファイア デイブレイク",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-214484",
+    "titleZh": "千戀＊萬花",
+    "titleJa": "千恋＊万花",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-141922",
+    "titleZh": "尚善",
+    "titleJa": "尚善",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-220599",
+    "titleZh": "名探偵コナン ふたりの名探偵",
+    "titleJa": "名探偵コナン ふたりの名探偵",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-214246",
+    "titleZh": "ゆらゆらＱ",
+    "titleJa": "ゆらゆらＱ",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-221444",
+    "titleZh": "推しの一途すぎる執著を、私はまだ知らない",
+    "titleJa": "推しの一途すぎる執着を、私はまだ知らない",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-214483",
+    "titleZh": "踴る千年家族",
+    "titleJa": "踊る千年家族",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-221491",
+    "titleZh": "これってぷろせか？",
+    "titleJa": "これってぷろせか？",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-204361",
+    "titleZh": "新こちら葛飾區亀有公園前派出所",
+    "titleJa": "新こちら葛飾区亀有公園前派出所",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-220722",
+    "titleZh": "來る日もねこめ～わく",
+    "titleJa": "来る日もねこめ～わく",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-216623",
+    "titleZh": "ドラえもん のび太の蒸気時間車",
+    "titleJa": "ドラえもん のび太の蒸気時間車",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-195881",
+    "titleZh": "凡人修仙傳之瀚海迷蹤",
+    "titleJa": "凡人修仙传之瀚海迷踪",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-220877",
+    "titleZh": "すみだペンギン戀愛白書",
+    "titleJa": "すみだペンギン恋愛白書",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-221274",
+    "titleZh": "みどりのマキバオー (2027)",
+    "titleJa": "みどりのマキバオー (2027)",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-221794",
+    "titleZh": "Battle Spirits [Re] 絶界の空 第二部",
+    "titleJa": "Battle Spirits [Re] 絶界の空 第二部",
+    "yearSeason": "2027 春"
+  },
+  {
+    "id": "anilist-221647",
+    "titleZh": "死神さんは餘命半年",
+    "titleJa": "死神さんは余命半年",
+    "yearSeason": "2027 春"
   }
 ]

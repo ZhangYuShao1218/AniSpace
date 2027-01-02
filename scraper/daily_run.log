@@ -1,11 +1,11 @@
 =====================================
 AniSpace 每日任務完整執行 Log
-執行時間: 2027/1/1 下午6:20:11
+執行時間: 2027/1/2 下午5:39:46
 =====================================
 
 🚀 開始執行 AniSpace 完整每日自動化排程...
 
-▶ [下午6:20:11] 執行步驟: 1. 爬取最新動畫與洗滌 (anime_crawler)
+▶ [下午5:39:46] 執行步驟: 1. 爬取最新動畫與洗滌 (anime_crawler)
 -------------------------------------
 📦 正在下載 bangumi-data 字典檔...
 💾 已將 bangumi-data 完整字典檔寫入本地: /home/runner/work/AniSpace/AniSpace/public/bangumi_data.json
@@ -222,6 +222,7 @@ AniSpace 每日任務完整執行 Log
 🚀 取得 56 部動畫資料，進行本地超高速清洗...
 
 🤖 發現 43 部近期動畫缺乏翻譯，開始呼叫 Gemini AI...
+✅ AI 翻譯完成，更新了 42 筆資料至 custom_override.json
 ✅ 已將所有動畫是否有對應 bangumi_data 資料之紀錄 (3899 筆) 寫入額外 JSON: public/bangumi_mapping_record.json
 
 ⚡ 啟動本地程式化標題正規化對照引擎：針對 475 部無對應動畫，開始進行極速正規化比對...
@@ -253,122 +254,78 @@ AniSpace 每日任務完整執行 Log
 
 🔍 開始執行增量式動畫瘋網址洗滌與快取檢查...
 📦 成功載入 bangumi-data 字典，映射 1728 筆 AniList ID 及 1775 筆 100% 精確日文標題。
-📦【動畫瘋洗滌檢驗】偵測到 37 筆尚未正確綁定為動畫瘋播放連結的項目，啟動溫和單線程平穩檢閱洗滌（間隔 1 秒，防封鎖）...
-✏️ [繁中標題校正] 進入百科頁面第一件事，將繁體中文翻譯同步為巴哈百科官方標題 (僅寫入 custom_override.json，不覆蓋 anime_data.json): "世界頂尖的暗殺者轉生為異世界貴族 第二季" ➜ "世界頂尖的暗殺者轉生為異世界貴族 Season2"
-⏳ 洗滌進度: 25 / 37 (本次成功轉換: 1)
-⏳ 洗滌進度: 37 / 37 (本次成功轉換: 4)
-✅ 動畫瘋網址洗滌完成！本次新成功洗滌 4 筆作品。
+📦【動畫瘋洗滌檢驗】偵測到 33 筆尚未正確綁定為動畫瘋播放連結的項目，啟動溫和單線程平穩檢閱洗滌（間隔 1 秒，防封鎖）...
+⏳ 洗滌進度: 25 / 33 (本次成功轉換: 1)
+⏳ 洗滌進度: 33 / 33 (本次成功轉換: 1)
+✅ 動畫瘋網址洗滌完成！本次新成功洗滌 1 筆作品。
 ✅ 已將 3899 筆 Bangumi 字典對應紀錄與回填統計寫入 public/bangumi_mapping_record.json！
 
 =====================================
 📋 本次爬蟲執行結果總結：
-【動畫爬蟲】完成。本次實際抓取 3586 筆，經 ID 比對合併後資料庫共 3899 筆，新增資料 56 筆，AI 翻譯 0 筆。
+【動畫爬蟲】完成。本次實際抓取 3586 筆，經 ID 比對合併後資料庫共 3899 筆，新增資料 0 筆，AI 翻譯 42 筆。
 📈 Bangumi 字典對應與授權回填：共 3424 部動畫成功對照字典並無條件整合去重播放授權！
-🌟 新增動畫：
-- 劇場版 陰の実力者になりたくて！ 殘響編
-- カグラバチ
-- ハイキュー!! VS 小さな巨人
-- スキップとローファー 2nd season
-- 薬屋のひとりごと 第3期 第2クール
-- 僕の心のヤバイやつ 第3期
-- 望まぬ不死の冒険者 第2期
-- 暴食のベルセルク第2期
+🤖 AI 翻譯動畫：
+- 攻殼機動隊 THE GHOST IN THE SHELL
+- 神樂鉢
+- 排球少年！！ VS 小巨人
+- 躍動青春 第二季
+- 藥師少女的獨語 第三季 第2季度
+- 我內心深處的壞東西 第三季
+- 事與願違的不死冒險者 第二季
+- 暴食狂戰士 第二季
 - 幼稚園WARS
-- 戀せよまやかし天使ども
-- ゆるキャン△ SEASON４
-- メガネ、時々、ヤンキーくん
-- ガールズバンドクライ THE MOVIE
-- 楠木さんは高校デビューに失敗している
-- 魔女と傭兵
+- 搖曳露營△ 第四季
+- 眼鏡、偶爾、不良少年
+- GIRLS BAND CRY 劇場版
+- 楠木同學的高中出道失敗了
 - LONA
-- アオアシ 第2期第2クール
-- ビブリア古書堂の事件手帖
-- 放課後帰宅びより
-- 転生したらスライムだった件 クレイマンREVENGE
+- 魔女與傭兵
+- 青之蘆葦 第二季第2季度
+- 古書堂事件手帖
+- 放學後回家日和
+- 關於我轉生變成史萊姆這檔事 克雷曼復仇記
 - Maiden Blood
-- ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜 第IIクール
-- 忘卻バッテリー (TV) 第2期
-- 放課後のアイドルには秘密がある
-- 最強魔法師の隠遁計畫
-- 運命の巻戻士
-- 涙雨とセレナーデ
-- 桃源暗鬼 日光・華厳の滝編 二クール
-- 稅金で買った本
-- ぼくの好きな人が好きな人
-- 機動戦士ガンダムRG XARX-ZERO
-- 幸せカナコの殺し屋生活
-- 7人の眠り姫
-- テンカイチ　日本最強武芸者決定戦
-- デジモンアオノアカシ
-- みなみけ これから
-- 魔のものたちは企てる
-- 緋弾のアリア Corto
-- 重兵裝型女子高生
-- 硃色の仮面 第2クール
-- フリーファイア デイブレイク
-- 千戀＊萬花
+- 蘿梅莉亞戰記 ～打倒魔王後人類看起來還是很危險所以組織了軍隊～ 第2季度
+- 放學後的偶像有秘密
+- 命運倒轉士
+- 淚雨與小夜曲
+- 桃源暗鬼 日光・華嚴瀑布篇 第2季度
+- 我喜歡的人所喜歡的人
+- 機動戰士鋼彈 RG XARX-ZERO
+- 幸福加奈子的殺手生活
+- 7位睡美人
+- TENKAICHI 日本最強武藝者決定戰
+- 數碼寶貝 青之證
+- 南家三姊妹 從今以後
+- 魔物們有所企圖
+- 緋彈的亞莉亞 Corto
+- Free Fire 破曉
 - 尚善
-- 名探偵コナン ふたりの名探偵
-- ゆらゆらＱ
-- 推しの一途すぎる執著を、私はまだ知らない
-- 踴る千年家族
-- これってぷろせか？
-- 新こちら葛飾區亀有公園前派出所
-- 來る日もねこめ～わく
-- ドラえもん のび太の蒸気時間車
-- 凡人修仙傳之瀚海迷蹤
-- すみだペンギン戀愛白書
-- みどりのマキバオー (2027)
-- Battle Spirits [Re] 絶界の空 第二部
-- 死神さんは餘命半年
-🛡️ 洗滌成功的動畫 (共 4 部)：
-- 《啟程的魔王城》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=152722
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=53567
-- 《重生者的魔法一定要特別 第二季》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=137069
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=51871
-- 《火之丸相撲》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=95242
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=10906
-- 《NO GAME NO LIFE 遊戲人生》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=63284
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=7944
-🎉 新增對應 bangumi_data 的動畫清單 (共 5 部)：
-- 《航海王》 ➜ 成功對應至字典：THE ONE PIECE (BGM ID: 470667)
-- 《小春與小元 ～70歲，首次育兒～》 ➜ 成功對應至字典：ハルとゲン ～70歳、はじめての子育て～ (BGM ID: 701566)
-- 《重生者的魔法一定要特別 第二季》 ➜ 成功對應至字典：帰還者の魔法は特別です(第二期) (BGM ID: 471844)
-- 《怪獸 8 號 原創短篇動畫 鳴海的平日》 ➜ 成功對應至字典：鳴海の平日 (BGM ID: 616694)
-- 《詭秘之主 小丑篇》 ➜ 成功對應至字典：ロード・オブ・ミステリーズ -謎めきの主- (BGM ID: 345824)
+- 名偵探柯南 兩位名偵探
+- 搖搖晃晃Q
+- 這就是PJSK嗎？
+- 哆啦A夢 大雄的蒸氣時間車
+- 熱鬥小馬 (2027)
+- Battle Spirits [Re] 絕界之空 第二部
+🛡️ 洗滌成功的動畫 (共 1 部)：
+- 《末世孤雄》
+  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=152717
+  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=53562
 🔗 未對應 bangumi_data 動畫數量：475 部 (完整清單已隨信附帶)
 =====================================
 
 🔄 正在建構全系列關聯圖 (Franchise Graph)...
-✅ 建構完成！共整理出 1910 個系列，更新了 2235 筆 Metadata 關聯檔案。
+✅ 建構完成！共整理出 1910 個系列，更新了 2250 筆 Metadata 關聯檔案。
 
 ✨ 抓取與清洗完成！極速處理完畢。共 3899 筆資料已儲存至 /home/runner/work/AniSpace/AniSpace/public/anime_data.json
-⚠️ Gemini API 請求遇到暫時性忙碌 (Attempt 1/5)，等待 5 秒後重試...
-⚠️ Gemini API 請求遇到暫時性忙碌 (Attempt 2/5)，等待 5 秒後重試...
-⚠️ Gemini API 請求遇到暫時性忙碌 (Attempt 3/5)，等待 5 秒後重試...
-⚠️ Gemini API 請求遇到暫時性忙碌 (Attempt 4/5)，等待 5 秒後重試...
-❌ AI 翻譯失敗: ApiError: {"error":{"code":503,"message":"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.","status":"UNAVAILABLE"}}
-    at throwErrorIfNotOK (file:///home/runner/work/AniSpace/AniSpace/node_modules/@google/genai/dist/node/index.mjs:13651:30)
-    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at async file:///home/runner/work/AniSpace/AniSpace/node_modules/@google/genai/dist/node/index.mjs:13351:13
-    at async Models.generateContent (file:///home/runner/work/AniSpace/AniSpace/node_modules/@google/genai/dist/node/index.mjs:14759:24)
-    at async main (file:///home/runner/work/AniSpace/AniSpace/scraper/anime_crawler.js:521:22) {
-  status: 503
-}
 
 ✅ 步驟 [1. 爬取最新動畫與洗滌 (anime_crawler)] 執行成功完成。
 
-▶ [下午6:31:19] 執行步驟: 2. 後處理比對與 Override 清理 (post_process)
+▶ [下午5:53:17] 執行步驟: 2. 後處理比對與 Override 清理 (post_process)
 -------------------------------------
-[Diff] 發現更官方譯名 anilist-172192: 舊譯名 "歸還者的魔法特別優異 第二季" ➜ 新譯名 "重生者的魔法一定要特別 第二季"，清除過時的 Override: "歸還者的魔法特別優異 第二季"
-[Diff] 發現更官方譯名 anilist-177699: 舊譯名 "攻殼機動隊 THE GHOST IN THE SHELL" ➜ 新譯名 "攻殻機動隊 THE GHOST IN THE SHELL"，清除過時的 Override: "攻殼機動隊 THE GHOST IN THE SHELL"
-Updated custom_override.json based on translation diffs.
+No relevant translation changes detected.
 Overwrote anime_data_old.json with latest data.
-Created daily backup: anime_data_backup_20270101.json
+Created daily backup: anime_data_backup_20270102.json
 Deleted old backup: anime_data_backup_20260718.json
 Deleted old backup: anime_data_backup_20260719.json
 Deleted old backup: anime_data_backup_20260720.json
@@ -528,39 +485,31 @@ Deleted old backup: anime_data_backup_20261222.json
 Deleted old backup: anime_data_backup_20261223.json
 Deleted old backup: anime_data_backup_20261224.json
 Deleted old backup: anime_data_backup_20261225.json
-Updated dataVersion in package.json and public/data_version.json to: 00266 (266)
+Deleted old backup: anime_data_backup_20261226.json
+Updated dataVersion in package.json and public/data_version.json to: 00267 (267)
 
 ✅ 步驟 [2. 後處理比對與 Override 清理 (post_process)] 執行成功完成。
 
-▶ [下午6:31:19] 執行步驟: 3. 劇情簡介多國語系抓取與 AI 翻譯 (fetch_synopsis)
+▶ [下午5:53:18] 執行步驟: 3. 劇情簡介多國語系抓取與 AI 翻譯 (fetch_synopsis)
 -------------------------------------
-📥 [anilist-171630] 已加入批次佇列: 航海王 (佇列: 1/10)
-📥 [anilist-216858] 已加入批次佇列: 小春與小元 ～70歲，首次育兒～ (佇列: 2/10)
-📥 [anilist-137667] 已加入批次佇列: 詭秘之主 小丑篇 (佇列: 3/10)
 
-📦 準備進行 AI 翻譯 (批次: 3)...
-⚠️ AI 觸發頻率限制或發生錯誤，強制冷卻 60 秒後重試 (第 1/3 次)...
-⚠️ AI 觸發頻率限制或發生錯誤，強制冷卻 60 秒後重試 (第 2/3 次)...
-✅ [anilist-171630] AI 翻譯完成: 航海王
-✅ [anilist-216858] AI 翻譯完成: 小春與小元 ～70歲，首次育兒～
-✅ [anilist-137667] AI 翻譯完成: 詭秘之主 小丑篇
-
-🎉 Synopsis fetching complete. Processed 3 animes.
+🎉 Synopsis fetching complete. Processed 0 animes.
 
 📊 每日任務劇情簡介統計回報:
 - 當前動畫總數: 3899
 - 沒找到對應 bangumi_data 的數量: 475
 - 本次掃描發現對應資料為空的數量: 84
 - 有劇情簡介的動畫總數量: 3376
-- 本次新增 3 筆簡介
+- 本次新增 0 筆簡介
 
 ✅ 步驟 [3. 劇情簡介多國語系抓取與 AI 翻譯 (fetch_synopsis)] 執行成功完成。
 
-▶ [下午6:42:58] 執行步驟: 4. 蝦皮周邊比價監控與 AI 分析 (shopee_checker)
+▶ [下午5:54:56] 執行步驟: 4. 蝦皮周邊比價監控與 AI 分析 (shopee_checker)
 -------------------------------------
 ====================================
 啟動 Puppeteer 真實商品爬蟲系統...
 準備將 105 筆原始資料交由 Gemini AI 進行分析與篩選...
+✅ Gemini AI 分析完成！保留了 101 項高價值商品。
 ✔️ 正常: MUSE 木棉花官方旗艦店
 ✔️ 正常: 曼迪傳播動漫館
 ✔️ 正常: eslite 誠品
@@ -568,120 +517,86 @@ Updated dataVersion in package.json and public/data_version.json to: 00266 (266)
 ✔️ 正常: TOYeGO 玩具e哥
 
 ✅ 檢查與更新完成！已寫入 /home/runner/work/AniSpace/AniSpace/public/affiliates.json 與 /home/runner/work/AniSpace/AniSpace/public/product_images.json
-Gemini AI 過濾失敗，將退回傳統過濾模式: terminated
 
 ✅ 步驟 [4. 蝦皮周邊比價監控與 AI 分析 (shopee_checker)] 執行成功完成。
 
-▶ [下午6:46:41] 執行步驟: 5. 每日總結 Email 寄送 (email_report)
+▶ [下午5:57:06] 執行步驟: 5. 每日總結 Email 寄送 (email_report)
 -------------------------------------
 
 =====================================
-📧 每日執行總結報告摘要 [v1.1.3 - (00266)] (同步印表)：
+📧 每日執行總結報告摘要 [v1.1.3 - (00267)] (同步印表)：
 📌 當前系統版本資訊
 ・應用程式版本號：v1.1.3
-・動畫資料庫版號：(00266)
+・動畫資料庫版號：(00267)
 -------------------------------------
 
-【動畫爬蟲】完成。本次實際抓取 3586 筆，經 ID 比對合併後資料庫共 3899 筆，新增資料 56 筆，AI 翻譯 0 筆。
+【動畫爬蟲】完成。本次實際抓取 3586 筆，經 ID 比對合併後資料庫共 3899 筆，新增資料 0 筆，AI 翻譯 42 筆。
 📈 Bangumi 字典對應與授權回填：共 3424 部動畫成功對照字典並無條件整合去重播放授權！
-🌟 新增動畫：
-- 劇場版 陰の実力者になりたくて！ 殘響編
-- カグラバチ
-- ハイキュー!! VS 小さな巨人
-- スキップとローファー 2nd season
-- 薬屋のひとりごと 第3期 第2クール
-- 僕の心のヤバイやつ 第3期
-- 望まぬ不死の冒険者 第2期
-- 暴食のベルセルク第2期
+🤖 AI 翻譯動畫：
+- 攻殼機動隊 THE GHOST IN THE SHELL
+- 神樂鉢
+- 排球少年！！ VS 小巨人
+- 躍動青春 第二季
+- 藥師少女的獨語 第三季 第2季度
+- 我內心深處的壞東西 第三季
+- 事與願違的不死冒險者 第二季
+- 暴食狂戰士 第二季
 - 幼稚園WARS
-- 戀せよまやかし天使ども
-- ゆるキャン△ SEASON４
-- メガネ、時々、ヤンキーくん
-- ガールズバンドクライ THE MOVIE
-- 楠木さんは高校デビューに失敗している
-- 魔女と傭兵
+- 搖曳露營△ 第四季
+- 眼鏡、偶爾、不良少年
+- GIRLS BAND CRY 劇場版
+- 楠木同學的高中出道失敗了
 - LONA
-- アオアシ 第2期第2クール
-- ビブリア古書堂の事件手帖
-- 放課後帰宅びより
-- 転生したらスライムだった件 クレイマンREVENGE
+- 魔女與傭兵
+- 青之蘆葦 第二季第2季度
+- 古書堂事件手帖
+- 放學後回家日和
+- 關於我轉生變成史萊姆這檔事 克雷曼復仇記
 - Maiden Blood
-- ロメリア戦記 〜魔王を倒した後も人類やばそうだから軍隊組織した〜 第IIクール
-- 忘卻バッテリー (TV) 第2期
-- 放課後のアイドルには秘密がある
-- 最強魔法師の隠遁計畫
-- 運命の巻戻士
-- 涙雨とセレナーデ
-- 桃源暗鬼 日光・華厳の滝編 二クール
-- 稅金で買った本
-- ぼくの好きな人が好きな人
-- 機動戦士ガンダムRG XARX-ZERO
-- 幸せカナコの殺し屋生活
-- 7人の眠り姫
-- テンカイチ　日本最強武芸者決定戦
-- デジモンアオノアカシ
-- みなみけ これから
-- 魔のものたちは企てる
-- 緋弾のアリア Corto
-- 重兵裝型女子高生
-- 硃色の仮面 第2クール
-- フリーファイア デイブレイク
-- 千戀＊萬花
+- 蘿梅莉亞戰記 ～打倒魔王後人類看起來還是很危險所以組織了軍隊～ 第2季度
+- 放學後的偶像有秘密
+- 命運倒轉士
+- 淚雨與小夜曲
+- 桃源暗鬼 日光・華嚴瀑布篇 第2季度
+- 我喜歡的人所喜歡的人
+- 機動戰士鋼彈 RG XARX-ZERO
+- 幸福加奈子的殺手生活
+- 7位睡美人
+- TENKAICHI 日本最強武藝者決定戰
+- 數碼寶貝 青之證
+- 南家三姊妹 從今以後
+- 魔物們有所企圖
+- 緋彈的亞莉亞 Corto
+- Free Fire 破曉
 - 尚善
-- 名探偵コナン ふたりの名探偵
-- ゆらゆらＱ
-- 推しの一途すぎる執著を、私はまだ知らない
-- 踴る千年家族
-- これってぷろせか？
-- 新こちら葛飾區亀有公園前派出所
-- 來る日もねこめ～わく
-- ドラえもん のび太の蒸気時間車
-- 凡人修仙傳之瀚海迷蹤
-- すみだペンギン戀愛白書
-- みどりのマキバオー (2027)
-- Battle Spirits [Re] 絶界の空 第二部
-- 死神さんは餘命半年
-🛡️ 洗滌成功的動畫 (共 4 部)：
-- 《啟程的魔王城》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=152722
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=53567
-- 《重生者的魔法一定要特別 第二季》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=137069
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=51871
-- 《火之丸相撲》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=95242
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=10906
-- 《NO GAME NO LIFE 遊戲人生》
-  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=63284
-  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=7944
-🎉 新增對應 bangumi_data 的動畫清單 (共 5 部)：
-- 《航海王》 ➜ 成功對應至字典：THE ONE PIECE (BGM ID: 470667)
-- 《小春與小元 ～70歲，首次育兒～》 ➜ 成功對應至字典：ハルとゲン ～70歳、はじめての子育て～ (BGM ID: 701566)
-- 《重生者的魔法一定要特別 第二季》 ➜ 成功對應至字典：帰還者の魔法は特別です(第二期) (BGM ID: 471844)
-- 《怪獸 8 號 原創短篇動畫 鳴海的平日》 ➜ 成功對應至字典：鳴海の平日 (BGM ID: 616694)
-- 《詭秘之主 小丑篇》 ➜ 成功對應至字典：ロード・オブ・ミステリーズ -謎めきの主- (BGM ID: 345824)
+- 名偵探柯南 兩位名偵探
+- 搖搖晃晃Q
+- 這就是PJSK嗎？
+- 哆啦A夢 大雄的蒸氣時間車
+- 熱鬥小馬 (2027)
+- Battle Spirits [Re] 絕界之空 第二部
+🛡️ 洗滌成功的動畫 (共 1 部)：
+- 《末世孤雄》
+  ・洗滌前：https://acg.gamer.com.tw/acgDetail.php?s=152717
+  ・洗滌後：https://ani.gamer.com.tw/animeVideo.php?sn=53562
 🔗 未對應 bangumi_data 動畫數量：475 部 (完整清單已隨信附帶)
 
 【蝦皮推廣連結】完成。正常店鋪: 5，失效店鋪: 0
-【AI 商品圖】分析與過濾完畢，精選保留 105 項高價值商品。
+【AI 商品圖】分析與過濾完畢，精選保留 101 項高價值商品。
 
 
 
 【劇情簡介狀態】
 總計收錄: 3899 部動畫
 缺乏簡介: 521 部
-本日新增: 3 筆簡介
-新增清單：
-- [anilist-171630] 航海王
-- [anilist-216858] 小春與小元 ～70歲，首次育兒～
-- [anilist-137667] 詭秘之主 小丑篇
+本日新增: 0 筆簡介
 =====================================
 
-✅ 成功寄送每日執行總結報告 Email！（已隨信附帶附件：daily_run_2027-1-1.log, unlinked_anime_list.md）
+✅ 成功寄送每日執行總結報告 Email！（已隨信附帶附件：daily_run_2027-1-2.log, unlinked_anime_list.md）
 
 ✅ 步驟 [5. 每日總結 Email 寄送 (email_report)] 執行成功完成。
 
-▶ [下午6:46:43] 執行步驟: 6. 自動更新網站地圖 (sitemap)
+▶ [下午5:57:08] 執行步驟: 6. 自動更新網站地圖 (sitemap)
 -------------------------------------
 Successfully generated sitemap.xml with 3903 URLs.
 
